@@ -648,7 +648,8 @@ def run_news_aggregation(save_snapshot=False, quiet=False, top_signals=8, max_ag
     tasks = []
     for region_name, feeds in REGIONAL_FEEDS.items():
         for source_name, url in feeds.items():
-            tasks.append((region_name, source_name, url, 8, max_age_days))
+            eff_url = re.sub(r"when:\d+d", f"when:{max_age_days}d", url) if "news.google.com" in url else url
+            tasks.append((region_name, source_name, eff_url, 8, max_age_days))
 
     raw_candidates = []
     gate_stats = {"raw_fetched": 0, "expired_dropped": 0, "noise_dropped": 0}

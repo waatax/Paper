@@ -50,13 +50,13 @@ def find_latest_issue(lang="zh"):
     if not files:
         files = glob.glob(os.path.join(SCRIPT_DIR, "PaperLuz-*.html"))
     if not files:
-        return "014", "2026-10-30"
+        return "018", "2026-11-27"
     files.sort()
     latest_file = files[-1]
     m = re.search(r"PaperLuz-(\d{3})_([0-9-]+)", os.path.basename(latest_file))
     if m:
         return m.group(1), m.group(2)
-    return "014", "2026-10-30"
+    return "018", "2026-11-27"
 
 
 def load_subscribers(csv_path):
@@ -239,10 +239,10 @@ def build_newsletter_html_zh(issue_num, publish_date):
 
     intel = extract_issue_intelligence(issue_num, publish_date, lang="zh")
     theme_text = intel["theme"] or (
-        "北美箱板紙龍頭 PCA Q3 財報獲利超預期（驗證 $840 歷史峰頂利差轉化現金流）× "
-        "歐盟 PFHxA 全氟己酸禁令 10/18 正式強制生效開罰 × 售價走揚 華紙逆勢強漲 × "
-        "陸工紙龍頭兩輪提漲（+100元）全面落地 × 台灣老紙廠蕉麻紙紗躍登巴黎世家供應鏈 × "
-        "布蘭特原油於 $74 築底、台廠生質能替代率升至 49.0% 鎖定蒸氣成本 NT$718"
+        "International Paper (IP) 董事會 11/23 正式拍板分拆 DS Smith 並鎖定 $20 億減債 × "
+        "中國山鷹國際獲白衣騎士 3.66 億溢價 28% 要約解圍 11/26 復牌漲停 × "
+        "印尼 APRIL 捍衛 33.85 萬公頃營運、生意社 11/26 針葉漿強彈至 4,867 元 / 闊葉漿 4,640 元 × "
+        "BDI 破三千收 3,107 點、布蘭特原油彈至 $94.61 × 台廠 SRF 首破 50.2% 穩鎖蒸氣 NT$735 × 歐盟 EUDR 最後 33 天倒數"
     )
     kpi_grid_html = _render_kpi_grid_html(intel["kpis"])
     takeaways_html = _render_takeaways_html(intel["takeaways"])
@@ -345,28 +345,28 @@ def build_newsletter_html_zh(issue_num, publish_date):
               <tbody>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc;">
                   <td style="padding:9px 12px; font-weight:700;">長纖漂針漿 (NBSK)</td>
-                  <td style="padding:9px 12px; color:#60a5fa; font-weight:800;">USD 700 / 噸 <span style="color:#94a3b8; font-weight:600;">(RMB 4,960)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">+20元 · 港口庫存連16週去化至201.8萬噸</td>
+                  <td style="padding:9px 12px; color:#60a5fa; font-weight:800;">USD 730 / 噸 <span style="color:#94a3b8; font-weight:600;">(RMB 4,867)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">+52元 · 11/26 生意社止跌反彈、港存連三降至 213.5 萬噸</td>
                 </tr>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc; background-color:#13203f;">
                   <td style="padding:9px 12px; font-weight:700;">短纖漂闊漿 (BHKP)</td>
-                  <td style="padding:9px 12px; color:#38bdf8; font-weight:800;">USD 632 / 噸 <span style="color:#94a3b8; font-weight:600;">(RMB 4,490)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">+15元 · Suzano宣告11月歐美再漲+$50(牌價$1,410)</td>
+                  <td style="padding:9px 12px; color:#38bdf8; font-weight:800;">USD 696 / 噸 <span style="color:#94a3b8; font-weight:600;">(RMB 4,640)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">+30元 · APRIL 33.85 萬公頃撤照震撼，針闊價差僅 227 元</td>
                 </tr>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc;">
-                  <td style="padding:9px 12px; font-weight:700;">美廢 11# OCC 出口</td>
-                  <td style="padding:9px 12px; color:#fbbf24; font-weight:800;">USD 136 / 短噸 <span style="color:#94a3b8; font-weight:600;">(FAS)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">高檔持平 · 雙十一高峰推升國廢 A 級至 RMB 2,050</td>
+                  <td style="padding:9px 12px; font-weight:700;">美廢 11# OCC / 中國國廢</td>
+                  <td style="padding:9px 12px; color:#fbbf24; font-weight:800;">USD 130 / 短噸 <span style="color:#94a3b8; font-weight:600;">(國廢 RMB 1,554)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">國廢探底築底 · 山鷹白衣騎士要約解圍 11/26 漲停穩信心</td>
                 </tr>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc; background-color:#13203f;">
                   <td style="padding:9px 12px; font-weight:700;">北美工紙 Raw Spread</td>
-                  <td style="padding:9px 12px; color:#a78bfa; font-weight:800;">USD 839 / 短噸 <span style="color:#94a3b8; font-weight:600;">(業績分化)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">PCA(93%稼動率)強勁變現 vs SW成本通膨重挫10%</td>
+                  <td style="padding:9px 12px; color:#a78bfa; font-weight:800;">USD 845 / 短噸 <span style="color:#94a3b8; font-weight:600;">(IP 分拆拍板)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">IP 拍板分拆 DS Smith 減債 $20 億；DOJ 傳票制約 2027 喊漲</td>
                 </tr>
                 <tr style="color:#f8fafc;">
-                  <td style="padding:9px 12px; font-weight:700;">布蘭特原油 / 台廠蒸氣</td>
-                  <td style="padding:9px 12px; color:#34d399; font-weight:800;">$73.80 / 桶 <span style="color:#94a3b8; font-weight:600;">(蒸氣 NT$718)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">低油價維持助劑紅利 · SRF 替代率升至 49.2%</td>
+                  <td style="padding:9px 12px; font-weight:700;">布蘭特原油 / BDI / 蒸氣</td>
+                  <td style="padding:9px 12px; color:#34d399; font-weight:800;">$94.61 / 桶 <span style="color:#94a3b8; font-weight:600;">(BDI 3,107 · 蒸氣 NT$735)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">沙國遇襲油價單日彈 3.5% · 台廠 SRF 首破 50.2% 鎖成本</td>
                 </tr>
               </tbody>
             </table>
@@ -383,11 +383,11 @@ def build_newsletter_html_zh(issue_num, publish_date):
                 🍱 第六章特別專欄焦點：全球與台灣食品包裝（紙袋 · 紙杯 · 紙模塑 · 折疊盒）
               </div>
               <div style="color:#ffffff; font-size:14px; font-weight:800; margin-bottom:6px;">
-                歐盟 PFHxA 零日開罰全面接管 × 華紙「益利疊」無氟食安紙爆單 × 埔里蕉麻紙紗進軍巴黎世家
+                PFAS-Free 阻隔塗層市場年複合成長 9.7% × 澳洲成立紙基包裝協會 × 芬蘭 Boreal 推木質生物基無氟塗層
               </div>
               <div style="color:#cbd5e1; font-size:12.5px; line-height:1.6;">
-                • <b>台灣與歐洲合規</b>：歐盟 Regulation (EU) 2024/2462 自 10/18 強制抽檢 25 ppb 總氟限值，華紙益利疊水性塗層卡紙與台灣中部防油紙袋廠外銷訂單滿載；埔里老紙廠以馬尼拉麻抄造高韌性「紙紗」打入 Balenciaga 萬元丹寧供應鏈。<br>
-                • <b>六國連動掃描</b>：中國白卡紙（USD 639 / RMB 4,485）挺價與眾鑫印尼 5 萬噸紙模塑擴廠、日本製紙無鋁內側印刷紙盒商用化、美國緬因州起訴紙廠 PFAS 污染加速 QSR 水性塗層替換。
+                • <b>台灣與歐洲合規</b>：歐盟 PFHxA 執法第 40 天、EUDR 剩 33 天，正隆碳排強度年減 5.63% 連五年奪 TCSA 雙獎、永豐餘獲 BSI 淨零十強，華紙「益利疊」無氟卡紙排單直達 2027Q1。<br>
+                • <b>六國連動掃描</b>：澳洲 11/25 成立國家紙基包裝產業協會、上海發布紙杯餐飲具新標、日本紙袋王 The Pack Q3 利益暴增 37%、Sealed Air × Lenovo 量產稻草基紙模塑筆電緩衝材、Boreal × Emulco 發表木質生物基無氟阻隔塗層。
               </div>
             </div>
 
@@ -406,18 +406,18 @@ def build_newsletter_html_zh(issue_num, publish_date):
               <tbody>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc;">
                   <td style="padding:8px 10px; font-weight:700;">長短纖木漿 (NBSK/BHKP)</td>
-                  <td style="padding:8px 10px;"><span style="background:#064e3b; color:#34d399; padding:2px 6px; border-radius:4px; font-weight:700;">分批鎖價</span></td>
-                  <td style="padding:8px 10px; color:#cbd5e1;">港口庫存連降15週＋Suzano提價落地，建議鎖定 Q4 至明年初 60% 剛需長約</td>
+                  <td style="padding:8px 10px;"><span style="background:#064e3b; color:#34d399; padding:2px 6px; border-radius:4px; font-weight:700;">增配長纖</span></td>
+                  <td style="padding:8px 10px; color:#cbd5e1;">針闊價差壓至 227 元極窄值＋APRIL 撤照風險，優先拉高長纖配比並鎖定 2027Q1 合約</td>
                 </tr>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc; background-color:#13203f;">
-                  <td style="padding:8px 10px; font-weight:700;">瓦楞箱板原紙 / 紙箱</td>
-                  <td style="padding:8px 10px;"><span style="background:#78350f; color:#fcd34d; padding:2px 6px; border-radius:4px; font-weight:700;">提前備庫</span></td>
-                  <td style="padding:8px 10px; color:#cbd5e1;">大陸兩輪提漲 +100元已落地，二級紙器廠宜拉高安全庫存至 35–40 天</td>
+                  <td style="padding:8px 10px; font-weight:700;">瓦楞箱板原紙 / 國廢</td>
+                  <td style="padding:8px 10px;"><span style="background:#78350f; color:#fcd34d; padding:2px 6px; border-radius:4px; font-weight:700;">逢低備庫</span></td>
+                  <td style="padding:8px 10px; color:#cbd5e1;">國廢探底 1,554 元且山鷹脫險，春節備貨前分批建倉至 35–40 天；善用 SCFI 回檔鎖歐美運約</td>
                 </tr>
                 <tr style="color:#f8fafc;">
-                  <td style="padding:8px 10px; font-weight:700;">食品卡紙 / 防油紙袋</td>
-                  <td style="padding:8px 10px;"><span style="background:#7f1d1d; color:#fca5a5; padding:2px 6px; border-radius:4px; font-weight:700;">強制無氟</span></td>
-                  <td style="padding:8px 10px; color:#cbd5e1;">銷歐美包材須取得 &lt;25 ppb 無氟證明並全面切換水性阻隔塗層 (Aqueous Barrier)</td>
+                  <td style="padding:8px 10px; font-weight:700;">食品卡紙 / 出口歐盟包材</td>
+                  <td style="padding:8px 10px;"><span style="background:#7f1d1d; color:#fca5a5; padding:2px 6px; border-radius:4px; font-weight:700;">EUDR 33天</span></td>
+                  <td style="padding:8px 10px; color:#cbd5e1;">12/30 EUDR 倒數 33 天須完成全批 GPS 零毀林 DDS 驗證，併檢核 &lt;25 ppb 無氟 COA 證明</td>
                 </tr>
               </tbody>
             </table>
@@ -454,7 +454,7 @@ def build_newsletter_html_zh(issue_num, publish_date):
           <!-- Email Footer -->
           <div style="background-color:#0b1329; border-top:1px solid #24355a; padding:22px 28px; text-align:center; color:#64748b; font-size:12px; line-height:1.65;">
             <div style="color:#cbd5e1; font-weight:800; font-size:13px;">Paperluz · 全球與台灣紙業產業情報平台</div>
-            <div style="margin-top:4px;"><b>產出時間</b>：{publish_date}　·　<b>系統版本</b>：Paperluz Engine v14.0　·　<b>發行機構</b>：光網資訊 Luznet ∕ Paperluz 產業情報</div>
+            <div style="margin-top:4px;"><b>產出時間</b>：{publish_date}　·　<b>系統版本</b>：Paperluz Engine v16.4　·　<b>發行機構</b>：光網資訊 Luznet ∕ Paperluz 產業情報</div>
             <div style="margin-top:8px;">
               官方門戶：<a href="{portal_url}" style="color:#60a5fa; text-decoration:none; font-weight:600;">waatax.github.io/Paper/</a> ｜
               <a href="{portal_url}EN/" style="color:#60a5fa; text-decoration:none; font-weight:600;">English Edition</a> ｜
@@ -484,10 +484,10 @@ def build_newsletter_html_en(issue_num, publish_date):
 
     intel = extract_issue_intelligence(issue_num, publish_date, lang="en")
     theme_text = intel["theme"] or (
-        "North American Packaging Leader PCA Q3 Earnings Beat Across the Board (Validating $840/ST Record Raw Spread Cash Conversion) × "
-        "EU PFHxA Ban Enters Mandatory Enforcement on Oct 18 (Zero Day Passed) × Chung Hwa Pulp (1905) Surges on Strong Paper & Pulp Pricing × "
-        "China Containerboard Two-Wave Hikes (+RMB 100/MT) Fully Implemented × Historic Puli Mill Supplies Abaca Paper Yarn to Balenciaga × "
-        "Brent Crude Consolidates at $74/bbl; Taiwan Mills Lock Steam at NT$718/t (49% Biomass)"
+        "International Paper Board Formally Approves DS Smith Spin-Off & $2B Debt Cut × "
+        "White-Knight RMB 366M (+28%) Tender Offer Rescues China's Shanying International (Limit-Up Nov 26) × "
+        "APRIL Defends Riau Operations as SunSirs China NBSK Rebounds to RMB 4,867 & BHKP Hits RMB 4,640 × "
+        "BDI Surges Past 3,100 (3,107 pts) & Brent Jumps +3.5% to $94.61 × Taiwan SRF Tops 50.2% (NT$735 Steam) × EU EUDR Final 33-Day Countdown"
     )
     kpi_grid_html = _render_kpi_grid_html(intel["kpis"])
     takeaways_html = _render_takeaways_html(intel["takeaways"])
@@ -590,28 +590,28 @@ def build_newsletter_html_en(issue_num, publish_date):
               <tbody>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc;">
                   <td style="padding:9px 12px; font-weight:700;">China NBSK Softwood</td>
-                  <td style="padding:9px 12px; color:#60a5fa; font-weight:800;">USD 700 / MT <span style="color:#94a3b8; font-weight:600;">(RMB 4,960)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">+20 RMB · Port stocks down 16 wks to 2.018M MT</td>
+                  <td style="padding:9px 12px; color:#60a5fa; font-weight:800;">USD 730 / MT <span style="color:#94a3b8; font-weight:600;">(RMB 4,867)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">+52 RMB · Nov 26 SunSirs rebound; port stocks down to 2.135M MT</td>
                 </tr>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc; background-color:#13203f;">
                   <td style="padding:9px 12px; font-weight:700;">China BHKP Hardwood</td>
-                  <td style="padding:9px 12px; color:#38bdf8; font-weight:800;">USD 632 / MT <span style="color:#94a3b8; font-weight:600;">(RMB 4,490)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">+15 RMB · Suzano Nov +$50 hike (EU list $1,410)</td>
+                  <td style="padding:9px 12px; color:#38bdf8; font-weight:800;">USD 696 / MT <span style="color:#94a3b8; font-weight:600;">(RMB 4,640)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">+30 RMB · APRIL 338.5k-ha permit shock keeps spread narrow at RMB 227</td>
                 </tr>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc;">
-                  <td style="padding:9px 12px; font-weight:700;">US OCC #11 Export FAS</td>
-                  <td style="padding:9px 12px; color:#fbbf24; font-weight:800;">USD 136 / ST <span style="color:#94a3b8; font-weight:600;">(FAS)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">Firm · China Grade-A domestic OCC rises to RMB 2,050</td>
+                  <td style="padding:9px 12px; font-weight:700;">US OCC #11 / China OCC</td>
+                  <td style="padding:9px 12px; color:#fbbf24; font-weight:800;">USD 130 / ST <span style="color:#94a3b8; font-weight:600;">(China RMB 1,554)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">China OCC bottoms as Shanying white-knight tender sparks +2.16% rally</td>
                 </tr>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc; background-color:#13203f;">
                   <td style="padding:9px 12px; font-weight:700;">US Containerboard Spread</td>
-                  <td style="padding:9px 12px; color:#a78bfa; font-weight:800;">USD 839 / ST <span style="color:#94a3b8; font-weight:600;">(Divergence)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">PCA 93% rate beat vs. Smurfit Westrock -10% Q3 miss</td>
+                  <td style="padding:9px 12px; color:#a78bfa; font-weight:800;">USD 845 / ST <span style="color:#94a3b8; font-weight:600;">(IP Spin-Off Set)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">IP approves DS Smith spin-off (-$2B debt); DOJ subpoenas cap 2027 hikes</td>
                 </tr>
                 <tr style="color:#f8fafc;">
-                  <td style="padding:9px 12px; font-weight:700;">Brent Crude / Mill Steam</td>
-                  <td style="padding:9px 12px; color:#34d399; font-weight:800;">$73.80 / bbl <span style="color:#94a3b8; font-weight:600;">(NT$718 Steam)</span></td>
-                  <td style="padding:9px 12px; color:#cbd5e1;">Low chemical costs · 49.2% SRF biomass substitution</td>
+                  <td style="padding:9px 12px; font-weight:700;">Brent / BDI / Mill Steam</td>
+                  <td style="padding:9px 12px; color:#34d399; font-weight:800;">$94.61 / bbl <span style="color:#94a3b8; font-weight:600;">(BDI 3,107 · NT$735)</span></td>
+                  <td style="padding:9px 12px; color:#cbd5e1;">Saudi attack fears lift oil +3.5%; Taiwan SRF tops 50.2% milestone</td>
                 </tr>
               </tbody>
             </table>
@@ -628,11 +628,11 @@ def build_newsletter_html_en(issue_num, publish_date):
                 🍱 Section 6 Special Column: Global &amp; Taiwan Food Packaging (Bags · Cups · Molded Fiber · Cartons)
               </div>
               <div style="color:#ffffff; font-size:14px; font-weight:800; margin-bottom:6px;">
-                EU PFHxA Zero-Day Enforcement Active × CHP CircuWell Non-Fluorinated Boom × Puli Abaca Yarn in Balenciaga
+                PFAS-Free Barrier Market Projected at 9.7% CAGR × Australia Launches Paper Packaging Body × Boreal Wood-Based Bio-Barriers
               </div>
               <div style="color:#cbd5e1; font-size:12.5px; line-height:1.6;">
-                • <b>EU &amp; Taiwan Transition</b>: Regulation (EU) 2024/2462 enforces a strict 25 ppb total fluorine limit at EU customs as of Oct 18, driving full-capacity shipments for CHP's CircuWell aqueous barrier board; Puli heritage mill commercializes Manila hemp "Paper Yarn" for Balenciaga luxury denim.<br>
-                • <b>6-Country Cross-Scan</b>: China FBB holds USD 639/MT (RMB 4,485) alongside Zhongxin's 50k-ton Indonesia molded fiber expansion; Nippon Paper debuts aluminum-free inner-printed cartons; Maine PFAS federal suit accelerates US QSR aqueous barrier adoption.
+                • <b>EU &amp; Taiwan Transition</b>: At EU PFHxA Enforcement Day 40 and EUDR T-33 days, Cheng Loong cut carbon intensity -5.63% (5th TCSA dual win), YFY won BSI Net-Zero Top 10, and CHP CircuWell stays booked through 2027Q1.<br>
+                • <b>6-Country Cross-Scan</b>: Australia launched a national paper packaging industry body (Nov 25); Shanghai debuted its paper cup standard; Japan's The Pack posted +37% Q3 profit; Sealed Air × Lenovo scaled straw molded pulp laptop cushions; Boreal × Emulco launched bio-based PFAS-free coatings.
               </div>
             </div>
 
@@ -651,18 +651,18 @@ def build_newsletter_html_en(issue_num, publish_date):
               <tbody>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc;">
                   <td style="padding:8px 10px; font-weight:700;">Virgin Wood Pulp (NBSK/BHKP)</td>
-                  <td style="padding:8px 10px;"><span style="background:#064e3b; color:#34d399; padding:2px 6px; border-radius:4px; font-weight:700;">Lock Contracts</span></td>
-                  <td style="padding:8px 10px; color:#cbd5e1;">15-week port destocking + Suzano hikes realized; lock 60% Q4–Q1 contract volume</td>
+                  <td style="padding:8px 10px;"><span style="background:#064e3b; color:#34d399; padding:2px 6px; border-radius:4px; font-weight:700;">Overweight NBSK</span></td>
+                  <td style="padding:8px 10px; color:#cbd5e1;">With spread compressed to RMB 227 &amp; APRIL woodchip risk active, favor NBSK &amp; lock 2027Q1 contracts</td>
                 </tr>
                 <tr style="border-bottom:1px solid #1e2f53; color:#f8fafc; background-color:#13203f;">
-                  <td style="padding:8px 10px; font-weight:700;">Containerboard &amp; Boxes</td>
-                  <td style="padding:8px 10px;"><span style="background:#78350f; color:#fcd34d; padding:2px 6px; border-radius:4px; font-weight:700;">Build Buffer</span></td>
-                  <td style="padding:8px 10px; color:#cbd5e1;">China +RMB 100 hikes enacted &amp; US $840 spread solid; raise box safety stock to 35–40 days</td>
+                  <td style="padding:8px 10px; font-weight:700;">Containerboard &amp; OCC</td>
+                  <td style="padding:8px 10px;"><span style="background:#78350f; color:#fcd34d; padding:2px 6px; border-radius:4px; font-weight:700;">Scale Into Lows</span></td>
+                  <td style="padding:8px 10px; color:#cbd5e1;">China OCC at RMB 1,554 bottom post-Shanying rescue; build 35–40 day stock pre-LNY &amp; lock lower SCFI</td>
                 </tr>
                 <tr style="color:#f8fafc;">
-                  <td style="padding:8px 10px; font-weight:700;">Food Board &amp; Greaseproof Bags</td>
-                  <td style="padding:8px 10px;"><span style="background:#7f1d1d; color:#fca5a5; padding:2px 6px; border-radius:4px; font-weight:700;">100% PFAS-Free</span></td>
-                  <td style="padding:8px 10px; color:#cbd5e1;">Mandate &lt;25 ppb total fluorine COA and switch EU/US exports to aqueous dispersion barriers</td>
+                  <td style="padding:8px 10px; font-weight:700;">Food Board &amp; EU Exports</td>
+                  <td style="padding:8px 10px;"><span style="background:#7f1d1d; color:#fca5a5; padding:2px 6px; border-radius:4px; font-weight:700;">EUDR 33 Days</span></td>
+                  <td style="padding:8px 10px; color:#cbd5e1;">Complete GPS polygon DDS checks before Dec 30 EUDR deadline alongside &lt;25 ppb total fluorine COA</td>
                 </tr>
               </tbody>
             </table>
@@ -699,7 +699,7 @@ def build_newsletter_html_en(issue_num, publish_date):
           <!-- Email Footer -->
           <div style="background-color:#0b1329; border-top:1px solid #24355a; padding:22px 28px; text-align:center; color:#64748b; font-size:12px; line-height:1.65;">
             <div style="color:#cbd5e1; font-weight:800; font-size:13px;">Paperluz · Global Pulp &amp; Paper Industry Intelligence Hub</div>
-            <div style="margin-top:4px;"><b>Published</b>: {publish_date}　·　<b>Engine</b>: Paperluz Engine v14.0　·　<b>Publisher</b>: Luznet / Paperluz Intelligence</div>
+            <div style="margin-top:4px;"><b>Published</b>: {publish_date}　·　<b>Engine</b>: Paperluz Engine v16.4　·　<b>Publisher</b>: Luznet / Paperluz Intelligence</div>
             <div style="margin-top:8px;">
               Official Portal: <a href="{portal_url}" style="color:#60a5fa; text-decoration:none; font-weight:600;">waatax.github.io/Paper/EN/</a> ｜
               <a href="{BASE_URL}/" style="color:#60a5fa; text-decoration:none; font-weight:600;">繁體中文版</a> ｜
@@ -947,7 +947,7 @@ def main():
     target_email = args.test_email or args.email
 
     detected_issue, detected_date = find_latest_issue("zh")
-    issue_num = args.issue or detected_issue or "014"
+    issue_num = args.issue or detected_issue or "018"
     if args.date:
         publish_date = args.date
     elif args.issue and args.issue != detected_issue:
@@ -959,7 +959,7 @@ def main():
         else:
             publish_date = detected_date
     else:
-        publish_date = detected_date or "2026-10-30"
+        publish_date = detected_date or "2026-11-27"
 
     if args.onboard:
         mode_title = f"新讀者入會即時雙發 (① 歡迎信 + ② 最新第 {issue_num} 期週報)"

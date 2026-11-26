@@ -4,7 +4,7 @@
 > 官方即時入口網站：[https://waatax.github.io/Paper/](https://waatax.github.io/Paper/) ｜ [English Edition](https://waatax.github.io/Paper/EN/)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online%20Active-brightgreen.svg)](https://waatax.github.io/Paper/)
-[![Weekly Issues](https://img.shields.io/badge/Weekly%20Reports-Issue%20001--014%20Published-blue.svg)](./Reports/)
+[![Weekly Issues](https://img.shields.io/badge/Weekly%20Reports-Issue%20001--018%20Published-blue.svg)](./Reports/)
 [![Formats](https://img.shields.io/badge/Formats-HTML%20%7C%20Markdown%20%7C%20A4%20PDF-orange.svg)](./Reports/)
 [![Bilingual](https://img.shields.io/badge/Language-繁體中文%20%7C%20English-purple.svg)](./EN/)
 [![Zero-Gap PDF](https://img.shields.io/badge/PDF-A4%20Zero--Gap%20Print-success.svg)](./Reports/)
@@ -30,7 +30,7 @@
    - 支援即時關鍵字搜尋與分類標籤過濾。
    - 內建 In-App Modal Reader，一鍵在線閱讀 HTML 完整報告、下載 A4 Zero-Gap 專業 PDF 或檢視 Markdown 原文。
 5. **大宗產業鏈六大核心連續動態雷達 (Continuous Market Radar)**：
-   - 連續時序追蹤涵蓋：1. 國際紙漿價格與長短纖價差走勢 (NBSK/BHKP/Spread)、2. 全球紙品價格與原料利差 ($840 極值變現與陸工紙兩輪提價)、3. 地緣能源與台廠蒸氣成本 (布蘭特 $74 築底 / 生質能替代 49% 鎖定 NT$718)、4. 全球海運運價指數 (SCFI 貨櫃與 BDI 散裝)、5. 核心外匯匯率走勢 (USD/TWD, USD/CNY, EUR/USD)、6. 台灣四大紙廠月營收與年增率 (1~9月全員營收揭曉迎 Q4 旺季)。
+   - 連續時序追蹤涵蓋：1. 國際紙漿價格與長短纖價差走勢 (NBSK 4,867 / BHKP 4,640 / 價差急縮至 227 元)、2. 全球紙品價格與原料利差 ($845 極值 × IP 分拆 DS Smith × 山鷹白衣騎士要約解圍)、3. 地緣能源與台廠蒸氣成本 (布蘭特原油彈至 $94.61 / 台廠生質能 SRF 首破 50.2% 穩鎖 NT$735)、4. 全球海運運價指數 (SCFI 3,465 與 BDI 破三千至 3,107 點)、5. 核心外匯匯率走勢 (USD/TWD 33.10, USD/CNY 6.664, EUR/USD 1.098)、6. 台灣四大紙廠月營收與前三季財報 (10 月營收與 Q3 獲利全員出爐：正隆 EPS 1.86、永豐餘 1.33、華紙 27.8 億售廠拚轉盈)。
 6. **毛利敏感度動態試算器 (Sensitivity Simulator)**：
    - 即時模擬美廢進價、工紙售價與每噸蒸汽能耗成本對毛利率的影響。
 7. **全球法規倒數雷達 (Regulatory Milestones)**：
@@ -101,7 +101,15 @@ Paperluz/
     ├── PaperLuz-013_2026-10-23.{html,md,pdf}
     ├── PaperLuz-013_2026-10-23_EN.{html,md,pdf}
     ├── PaperLuz-014_2026-10-30.{html,md,pdf}
-    └── PaperLuz-014_2026-10-30_EN.{html,md,pdf}
+    ├── PaperLuz-014_2026-10-30_EN.{html,md,pdf}
+    ├── PaperLuz-015_2026-11-06.{html,md,pdf}
+    ├── PaperLuz-015_2026-11-06_EN.{html,md,pdf}
+    ├── PaperLuz-016_2026-11-13.{html,md,pdf}
+    ├── PaperLuz-016_2026-11-13_EN.{html,md,pdf}
+    ├── PaperLuz-017_2026-11-20.{html,md,pdf}
+    ├── PaperLuz-017_2026-11-20_EN.{html,md,pdf}
+    ├── PaperLuz-018_2026-11-27.{html,md,pdf}
+    └── PaperLuz-018_2026-11-27_EN.{html,md,pdf}
 ```
 
 ---
@@ -110,6 +118,10 @@ Paperluz/
 
 | 期數 | 出刊日期 | 中文版 (HTML / PDF / MD) | 英文版 (HTML / PDF / MD) | 主題焦點 |
 |:---:|:---:|:---:|:---:|:---|
+| **018** | 2026-11-27 | [HTML](./Reports/PaperLuz-018_2026-11-27.html) · [PDF](./Reports/PaperLuz-018_2026-11-27.pdf) · [MD](./Reports/PaperLuz-018_2026-11-27.md) | [HTML](./Reports/PaperLuz-018_2026-11-27_EN.html) · [PDF](./Reports/PaperLuz-018_2026-11-27_EN.pdf) · [MD](./Reports/PaperLuz-018_2026-11-27_EN.md) | IP 董事會拍板分拆 DS Smith 並鎖定 $20 億減債 × 山鷹國際獲白衣騎士 3.66 億溢價 28% 要約解圍 11/26 漲停 × APRIL 捍衛營運、生意社 11/26 針葉漿強彈至 4,867 元 / 闊葉漿 4,640 元 × BDI 破三千收 3,107 點、布蘭特原油彈至 $94.61 × Copec 淨利 +45.6% / Arauco $4.7 億售林 × 正隆與永豐餘奪 TCSA/BSI 淨零大獎（台廠 SRF 首破 50.2%）× 歐盟 EUDR 最後 33 天倒數 |
+| **017** | 2026-11-20 | [HTML](./Reports/PaperLuz-017_2026-11-20.html) · [PDF](./Reports/PaperLuz-017_2026-11-20.pdf) · [MD](./Reports/PaperLuz-017_2026-11-20.md) | [HTML](./Reports/PaperLuz-017_2026-11-20_EN.html) · [PDF](./Reports/PaperLuz-017_2026-11-20_EN.pdf) · [MD](./Reports/PaperLuz-017_2026-11-20_EN.md) | 印尼震撼撤銷 APRIL 旗下 PT RAPP 338,536 公頃林地許可（針闊價差急縮至 205 元）× 巴西 Klabin 35 萬噸牛皮紙廠鍋爐爆炸急停工 × 正隆越南平陽廠突破百萬噸產能里程碑 × 永豐餘/華紙聯合法說警示大陸工紙無漲價空間 × 山鷹國際跌破 1 元緊急停牌 × CMPC 巴西廠 $6.7 億竣工、Arauco $4.7 億售林 × SCFI 美東失守 $9,000 |
+| **016** | 2026-11-13 | [HTML](./Reports/PaperLuz-016_2026-11-13.html) · [PDF](./Reports/PaperLuz-016_2026-11-13.pdf) · [MD](./Reports/PaperLuz-016_2026-11-13.md) | [HTML](./Reports/PaperLuz-016_2026-11-13_EN.html) · [PDF](./Reports/PaperLuz-016_2026-11-13_EN.pdf) · [MD](./Reports/PaperLuz-016_2026-11-13_EN.md) | 華紙 27.8 億元出售觀音廠予元太（估 Q4 處分利益 13.3 億拚全年轉盈）× 台廠 10 月營收與 Q3 財報全員出爐：正隆 EPS 1.86 (+994%)、永豐餘 EPS 1.33 (+53.5%) × Suzano 11/11 正式調漲中國與亞洲闊葉漿（價差縮至 270 元）× CMPC 揭露 $7.85 億資產剝離計畫 × 日本大王製紙 H1 營益超預期 73%、The Pack Q3 利益 +37% × 歐盟 CEN 核准 PPWR 生物可降解新標 |
+| **015** | 2026-11-06 | [HTML](./Reports/PaperLuz-015_2026-11-06.html) · [PDF](./Reports/PaperLuz-015_2026-11-06.pdf) · [MD](./Reports/PaperLuz-015_2026-11-06.md) | [HTML](./Reports/PaperLuz-015_2026-11-06_EN.html) · [PDF](./Reports/PaperLuz-015_2026-11-06_EN.pdf) · [MD](./Reports/PaperLuz-015_2026-11-06_EN.md) | 美國司法部 (DOJ) 向 IP / SW / PCA / Cascades 發出反壟斷大陪審團傳票 × IP 倫敦資本市場日揭曉 DS Smith 分拆藍圖（€80 億營收、€4.8 億綜效）× Mercer 啟動 $12.75 億債轉股重組獲注資 $4 億 × 布蘭特原油飆逼百元 ($98.32)，王子砍營益 25%、日本製紙永久停八代線認損 151 億日圓 × Suzano Q3 營收 +36% × 榮成前 10 月轉盈 6.06 億 |
 | **014** | 2026-10-30 | [HTML](./Reports/PaperLuz-014_2026-10-30.html) · [PDF](./Reports/PaperLuz-014_2026-10-30.pdf) · [MD](./Reports/PaperLuz-014_2026-10-30.md) | [HTML](./Reports/PaperLuz-014_2026-10-30_EN.html) · [PDF](./Reports/PaperLuz-014_2026-10-30_EN.pdf) · [MD](./Reports/PaperLuz-014_2026-10-30_EN.md) | 全球漿王 Suzano 宣告 11 月起歐美闊葉漿再漲 $50/噸（歐洲牌價衝上 $1,410/噸）× 陸龍頭太陽紙業前三季歸母淨利大增 16.88%（Q3 淨利 9.21 億元）× 北美包裝雙雄業績分化：Smurfit Westrock Q3 因成本通膨重挫 10% 對比 PCA 93% 稼動率強勁變現 × 國際紙業 IP Q3 法說會證實加速推進 EMEA 業務倫敦分拆或 60 億美元出售 × 歐盟 PFHxA 禁令執法邁入常態化、華紙「益利疊」與眾鑫印尼 5 萬噸紙模塑外銷爆單 × 布蘭特原油於 $73.80 築底、台廠生質能替代率升至 49.2% 穩鎖蒸氣成本 NT$718 |
 | **013** | 2026-10-23 | [HTML](./Reports/PaperLuz-013_2026-10-23.html) · [PDF](./Reports/PaperLuz-013_2026-10-23.pdf) · [MD](./Reports/PaperLuz-013_2026-10-23.md) | [HTML](./Reports/PaperLuz-013_2026-10-23_EN.html) · [PDF](./Reports/PaperLuz-013_2026-10-23_EN.pdf) · [MD](./Reports/PaperLuz-013_2026-10-23_EN.md) | 北美箱板紙龍頭 PCA Q3 財報獲利超預期（驗證 $840 歷史峰頂利差轉化現金流）× 歐盟 PFHxA 全氟己酸禁令 10/18 正式強制生效開罰 × 售價走揚 華紙逆勢強漲 × 陸工紙龍頭兩輪提漲（+100元）全面落地雙十一補貨引爆國廢回升 × 台灣老紙廠以蕉麻紙紗躍登巴黎世家精品供應鏈 × 布蘭特原油於 $74 築底、台廠生質能替代率升至 49.0% 鎖定蒸氣成本 NT$718 |
 | **012** | 2026-10-16 | [HTML](./Reports/PaperLuz-012_2026-10-16.html) · [PDF](./Reports/PaperLuz-012_2026-10-16.pdf) · [MD](./Reports/PaperLuz-012_2026-10-16.md) | [HTML](./Reports/PaperLuz-012_2026-10-16_EN.html) · [PDF](./Reports/PaperLuz-012_2026-10-16_EN.pdf) · [MD](./Reports/PaperLuz-012_2026-10-16_EN.md) | 歐盟 PFHxA 禁令最後 48 小時生效 × 美緬因州控告 Huhtamaki 與 Sappi 污染水源 × 台灣四大紙廠 9 月營收全員出爐與雙 11 二輪提價 × IP 啟動 DS Smith 歐洲業務分拆或 60 億美元出售雙軌評估 × 日本製紙無鋁無塑內側印刷紙盒問世 |
@@ -156,10 +168,10 @@ Paperluz 支援將最新發布之產業情報自動寄送至訂閱者信箱（�
 
 ```bash
 # 本地 Dry-Run 模擬生成 HTML 預覽與檢查派送名冊 (不發送郵件)
-python Reports/send_newsletter.py --issue 014 --dry-run
+python Reports/send_newsletter.py --issue 018 --dry-run
 
 # 單一信箱測試寄送
-python Reports/send_newsletter.py --issue 014 --test-email user@example.com --lang zh
+python Reports/send_newsletter.py --issue 018 --test-email user@example.com --lang zh
 
 # 檢視目前資料庫訂閱者名冊
 python Reports/data/manage_db.py list-subscribers

@@ -1,0 +1,1189 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Paperluz 紙業產業情報週報｜第 017 期 (2026-11-20)</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #0f172a;
+    --muted: #475569;
+    --line: #cbd5e1;
+    --soft: #f8fafc;
+    --card-bg: #ffffff;
+    --accent: #1e40af;
+    --accent-light: #dbeafe;
+    --warn: #b45309;
+    --warn-light: #fef3c7;
+    --danger: #b91c1c;
+    --danger-light: #fee2e2;
+    --ok: #047857;
+    --ok-light: #d1fae5;
+    --c1: #2563eb;
+    --c2: #d97706;
+    --c3: #059669;
+    --c4: #7c3aed;
+    --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --line: #334155;
+      --soft: #1e293b;
+      --card-bg: #1e293b;
+      --accent: #60a5fa;
+      --accent-light: #1e3a8a;
+      --warn: #fbbf24;
+      --warn-light: #78350f;
+      --danger: #f87171;
+      --danger-light: #7f1d1d;
+      --ok: #34d399;
+      --ok-light: #064e3b;
+      --c1: #60a5fa;
+      --c2: #fbbf24;
+      --c3: #34d399;
+      --c4: #a78bfa;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 28px 20px;
+    font-size: 14.5px;
+  }
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  header {
+    border-bottom: 2px solid var(--fg);
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+  }
+  .brand {
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: .18em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 8px 0 10px;
+    color: var(--fg);
+    letter-spacing: -.02em;
+    font-weight: 800;
+    line-height: 1.3;
+  }
+  .meta {
+    font-size: 13.5px;
+    color: var(--muted);
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .theme-box {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    padding: 12px 16px;
+    margin-top: 14px;
+    font-size: 14.5px;
+    font-weight: 600;
+    border-radius: 0 8px 8px 0;
+    color: var(--fg);
+  }
+
+  /* 3x2 KPI Grid (Balanced Top Cards) */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 22px 0 26px;
+  }
+  @media (max-width: 768px) {
+    .kpi-grid {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+  }
+  .kpi-card {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  }
+  .kpi-card .k-title {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .kpi-card .k-val {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 4px 0 6px;
+    letter-spacing: -.03em;
+    font-variant-numeric: tabular-nums;
+  }
+  .kpi-card .k-desc {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  h2 {
+    font-size: 19px;
+    border-bottom: 2px solid var(--fg);
+    padding-bottom: 6px;
+    margin: 36px 0 16px;
+    color: var(--fg);
+    font-weight: 800;
+    letter-spacing: -.01em;
+  }
+  h3 {
+    font-size: 15.5px;
+    margin: 24px 0 12px;
+    color: var(--fg);
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+    font-weight: 700;
+  }
+
+  /* Tables */
+  .scroll { overflow-x: auto; margin: 14px 0 20px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    text-align: left;
+  }
+  th, td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  th {
+    background: var(--soft);
+    font-weight: 700;
+    color: var(--fg);
+    white-space: nowrap;
+  }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:hover td { background: rgba(241,245,249,.6); }
+  td.hot { font-weight: 800; color: var(--danger); }
+
+  /* Badges & Alerts */
+  /* Badges & Alerts */
+  .badge {
+    display: inline-block;
+    padding: 2.5px 8px;
+    border-radius: 5px;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+  .badge-red { background: var(--danger-light); color: var(--danger); }
+  .badge-amber { background: var(--warn-light); color: var(--warn); }
+  .badge-green { background: var(--ok-light); color: var(--ok); }
+  .badge-blue { background: var(--accent-light); color: var(--accent); }
+  .badge-purple { background: #ede9fe; color: var(--c4); }
+
+  .lede {
+    background: var(--soft);
+    border-left: 4px solid var(--accent);
+    padding: 14px 18px;
+    margin: 18px 0;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .note {
+    border-left: 4px solid var(--warn);
+    background: var(--soft);
+    padding: 12px 16px;
+    margin: 16px 0;
+    font-size: 13.5px;
+    border-radius: 0 8px 8px 0;
+  }
+  .gap {
+    border-left: 4px solid var(--danger);
+    background: var(--soft);
+    padding: 12px 16px;
+    margin: 16px 0;
+    font-size: 13.5px;
+    border-radius: 0 8px 8px 0;
+  }
+
+  /* Forecast Section Components */
+  .forecast-box {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 18px 0;
+    background: var(--soft);
+    box-shadow: var(--shadow);
+  }
+  .forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 14px 0;
+  }
+  @media (max-width: 768px) {
+    .forecast-grid { grid-template-columns: 1fr; }
+  }
+  .forecast-card {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px 14px;
+    box-shadow: var(--shadow);
+  }
+  .forecast-card .f-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .forecast-card .f-tag { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+  .forecast-card .f-val { font-size: 17px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+  .forecast-card .f-sub { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+
+  ol.sum { padding-left: 22px; margin: 14px 0; }
+  ol.sum li { margin: 10px 0; line-height: 1.65; }
+
+  /* Chart Container */
+  .chart {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px;
+    margin: 22px 0;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+  }
+  .chart figcaption {
+    font-size: 13px;
+    color: var(--fg);
+    padding-top: 10px;
+    line-height: 1.6;
+    border-top: 1px solid var(--line);
+    margin-top: 8px;
+  }
+  .chart svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 0 0 10px;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .sw {
+    width: 14px;
+    height: 4px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+
+  .grid-line { stroke: var(--line); stroke-width: 1; stroke-dasharray: 4 4; opacity: 0.7; }
+  .axis-line { stroke: var(--muted); stroke-width: 1.2; }
+  .lbl { fill: var(--muted); font-size: 11px; font-family: inherit; }
+  .vlbl { fill: var(--fg); font-size: 11px; font-family: inherit; font-variant-numeric: tabular-nums; font-weight: 700; }
+
+  /* TOC */
+  .toc {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 22px 0;
+    background: var(--soft);
+    box-shadow: var(--shadow);
+  }
+  .toc h4 {
+    margin: 0 0 12px;
+    font-size: 12.5px;
+    letter-spacing: .2em;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: 800;
+  }
+  .toc ol {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    columns: 2;
+    column-gap: 36px;
+  }
+  .toc li { margin: 0 0 8px; font-size: 14px; break-inside: avoid; }
+  .toc a { text-decoration: none; color: var(--fg); font-weight: 600; transition: color 0.15s ease; }
+  .toc a:hover { color: var(--accent); }
+  .toc .n { display: inline-block; min-width: 2.2em; color: var(--accent); font-weight: 800; }
+
+  /* Timeline Flow Box */
+  .flow-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 18px 0;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .flow-step {
+    flex: 1;
+    min-width: 160px;
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 12px;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .flow-step .f-title { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; }
+  .flow-step .f-name { font-size: 13.5px; font-weight: 700; margin: 3px 0; color: var(--fg); }
+  .flow-step .f-lag { font-size: 11.5px; color: var(--accent); font-weight: 700; }
+
+  footer {
+    margin-top: 40px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12.5px;
+    text-align: center;
+  }
+  a { color: var(--accent); }
+
+  /* ── A4 Print & PDF Styles (Strict No-Blank-Gap Optimization) ── */
+  @media print {
+    body {
+      background: #fff !important;
+      color: #000 !important;
+      padding: 0 !important;
+      font-size: 9pt;
+      line-height: 1.52;
+    }
+    .wrap { max-width: 100% !important; margin: 0 !important; }
+    header { margin-bottom: 10pt; padding-bottom: 8pt; border-bottom-width: 1.2pt; }
+    h1 { font-size: 18pt; margin: 4pt 0 6pt; }
+    .brand { font-size: 8pt; }
+    .meta { font-size: 8pt; gap: 10pt; }
+    .theme-box { font-size: 9pt; padding: 6pt 10pt; margin-top: 6pt; }
+    
+    .kpi-grid { gap: 6pt; margin: 10pt 0 12pt; }
+    .kpi-card { padding: 7pt 9pt; border-radius: 4pt; box-shadow: none !important; }
+    .kpi-card .k-val { font-size: 14.5pt; margin: 1pt 0; }
+    .kpi-card .k-title { font-size: 7.5pt; }
+    .kpi-card .k-desc { font-size: 7.5pt; line-height: 1.35; }
+
+    h2 {
+      font-size: 11.5pt;
+      margin: 12pt 0 5pt;
+      padding-bottom: 3pt;
+      border-bottom: 1.4pt solid #0f172a;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    h3 {
+      font-size: 9.5pt;
+      margin: 8pt 0 3pt;
+      padding-left: 5pt;
+      border-left: 2.2pt solid var(--accent);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    table { font-size: 8pt; margin: 6pt 0; break-inside: avoid; page-break-inside: avoid; }
+    th, td { padding: 3.8pt 5pt; }
+    th { background: #f1f5f9 !important; color: #0f172a !important; font-weight: 700; }
+    
+    /* Avoid Component Slice, but Allow Continuous Flow (No Forced Page-Break Whitespace) */
+    .chart, .toc, .lede, .note, .gap, .flow-box, .forecast-box, .forecast-card, .forecast-grid {
+      break-inside: avoid;
+      page-break-inside: avoid;
+      box-shadow: none !important;
+    }
+    .chart { padding: 8pt; margin: 8pt 0; }
+    .chart svg { max-height: 80mm; }
+    .legend { padding-bottom: 4pt; font-size: 7.5pt; }
+    .forecast-box { padding: 6pt 8pt; margin: 6pt 0; }
+    .forecast-grid { gap: 5pt; margin: 5pt 0; }
+    .forecast-card { padding: 5pt 7pt; }
+    
+    footer { margin-top: 10pt; padding-top: 6pt; border-top: 1pt solid #0f172a; font-size: 7.5pt; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">Paperluz Intelligence · 產業情報週報</div>
+  <h1>Paperluz 紙業產業情報週報　第 017 期</h1>
+  <div class="meta">
+    <span><b>情報週期</b>：2026-11-14 ～ 2026-11-20（2026年 第 47 週 每週五 出刊）</span>
+    <span><b>發布日期</b>：2026-11-20</span>
+    <span><b>發行機構</b>：光網資訊 Luznet ∕ Paperluz 產業情報</span>
+  </div>
+  <div class="theme-box">
+    <b>本期主軸</b>　印尼政府震撼撤銷金鷹集團 APRIL 旗下 PT RAPP 廖內省 338,536 公頃林地許可（亞洲闊葉漿最大供給黑天鵝）× 巴西巨頭 Klabin 35 萬噸牛皮紙廠鍋爐爆炸釀傷急停工 × 正隆 (1904) 越南平陽廠年產能突破百萬噸里程碑（寧平紙器廠 2027H1 投產）× 永豐餘/華紙聯合法說警示大陸紙漿兩年暴增 1,600 萬噸「工紙完全無漲價空間」× 中國山鷹國際跌破 1 元觸發退市警報緊急停牌 × CMPC 處分資產破 $9.5 億且 $6.7 億巴西 Guaíba 廠升級竣工、Arauco $4.7 億售智利林地 × SCFI 連三跌美東失守 $9,000 大關
+  </div>
+</header>
+
+<!-- 6 KPI Grid (Balanced Top Cards) -->
+<div class="kpi-grid">
+  <div class="kpi-card">
+    <div class="k-title">印尼撤銷 APRIL 林地許可</div>
+    <div class="k-val" style="color:var(--danger)">338,536 公頃遭收歸</div>
+    <div class="k-desc">11/20 第 971 號令撤銷 PT RAPP 廖內省森林許可 · BHKP 升至 RMB 4,610，針闊價差壓至 205 元歷史極值</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">巴西 Klabin 鍋爐爆炸停工</div>
+    <div class="k-val" style="color:var(--danger)">35 萬噸牛皮紙廠急停</div>
+    <div class="k-desc">11/18 聖卡塔琳娜州 Otacílio Costa 廠回收鍋爐爆炸釀 10–11 傷 · 收緊美洲牛皮箱板紙供給</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">正隆越南平陽破百萬噸</div>
+    <div class="k-val" style="color:var(--c3)">工紙年產能 >100 萬噸</div>
+    <div class="k-desc">11/20 董座鄭人銘宣布東南亞一條龍里程碑 · 北越寧平紙器廠預計 2027H1 投產全力搶攻東協市場</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">永豐餘 / 華紙警示陸內捲</div>
+    <div class="k-val" style="color:var(--c2)">林漿紙虧損 14.42 億</div>
+    <div class="k-desc">11/16 法說直指大陸紙漿兩年暴增 1,600 萬噸、工紙無漲價空間 · 永豐餘沼氣發電跨出造紙廠搶攻綠金</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">山鷹國際跌破 1 元停牌</div>
+    <div class="k-val" style="color:var(--danger)">面值退市警報 (11/19)</div>
+    <div class="k-desc">11/16–18 連破 1 元人民幣紅線緊急停牌籌劃重組 · 國廢續挫至 RMB 1,620/噸，中國工紙加速洗牌</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">南美巨頭資本大重組</div>
+    <div class="k-val" style="color:var(--c4)">CMPC $6.7億竣工 · Arauco $4.7億售林</div>
+    <div class="k-desc">CMPC 巴西廠增產 35 萬噸降本 21% 且資產處分破 $9.5 億 · Arauco 發 $4.1 億混合債並 $4.7 億售林予 PSP</div>
+  </div>
+</div>
+
+<!-- SECTION 1 -->
+<h2 id="s1">一、本期十行摘要與關鍵洞察</h2>
+<ol style="margin-left:20px; line-height:1.75; font-size:14.5px;">
+  <li><span class="badge badge-red">供給黑天鵝</span> <b>印尼林業部 11/20 震撼撤銷 APRIL 集團 PT RAPP 高達 338,536 公頃森林許可，衝擊全球闊葉漿鏈</b>：印尼森林區域執法工作組 (Satgas PKH) 依 2026 年第 971 號部長令，以泥炭地火災、違規 1.8 萬公頃油棕及威脅國家公園大象棲地為由，撤銷金鷹集團 (RGE) 旗下 PT RAPP 在廖內省 33.85 萬公頃林業利用許可 (PBPH) 並勒令停業收歸國有，推升中國 BHKP 漲至 RMB 4,610/噸 (USD 692/噸)，針闊價差急縮至僅 RMB 205/噸 (USD 31/噸)！</li>
+  <li><span class="badge badge-red">重大工安</span> <b>巴西紙業巨頭 Klabin 年產 35 萬噸牛皮紙廠 11/18 發生回收鍋爐爆炸，釀 10–11 傷全面停工</b>：拉丁美洲最大包裝紙廠 Klabin 位於巴西南部聖卡塔琳娜州之 Otacílio Costa 牛皮箱板紙廠於 11 月 18 日發生回收鍋爐爆炸事故，造成 10 至 11 名員工受傷送醫，廠方隨即向監管機關通報全面暫停營運展開安全檢修，成為本週全球漿紙第二起供給震撼彈。</li>
+  <li><span class="badge badge-green">越南里程碑</span> <b>正隆 (1904) 11/20 宣布越南平陽廠工紙產能突破 100 萬噸大關，北越寧平紙器廠明年 H1 投產</b>：正隆董事長鄭人銘宣布平陽造紙廠跨過百萬噸年產能門檻，成為越南規模最大之現代化工紙一條龍基地；隨北越寧平紙器廠預計於 2027 年上半年投產，正隆將完整串聯南北越包裝走廊，全面承接去中化跨國製造外銷箱板需求。</li>
+  <li><span class="badge badge-amber">法說警示</span> <b>永豐餘 (1907) 與華紙 (1905) 11/16 聯合法說：大陸紙漿兩年暴增 1,600 萬噸、工紙毫無漲價空間</b>：永豐餘法說揭示雖前三季靠業外與元太賺 22.05 億 (EPS 1.33)，但林漿紙事業部虧損擴大至 14.42 億元；華紙總座直言數位化衝擊文化紙且大陸內捲劇烈，所幸華紙承作國內九合一選舉公報半數用紙並轉攻特殊紙，永豐餘則宣布沼氣發電正式跨出造紙廠搶攻綠金商機。</li>
+  <li><span class="badge badge-red">退市警報</span> <b>中國工紙巨頭山鷹國際 (600567.SH) 股價連破 1 元人民幣，11/19 起緊急停牌籌劃重大事項</b>：受前三季大虧 11 億元與董事長遭立案雙重打擊，山鷹國際於 11/16–18 連續收盤跌破 1 元觸發 A 股面值退市紅線，11/19 起緊急停牌尋求解圍方案；在陸廠洗牌與需求疲軟下，中國國廢基準價本週再挫 100 元至 RMB 1,620/噸 (USD 243/噸)。</li>
+  <li><span class="badge badge-purple">南美資本週</span> <b>CMPC $6.7 億巴西 Guaíba 廠升級竣工（降本 21%）且賣阿根廷林地；Arauco 賣林 $4.7 億並發債 $4.1 億</b>：CMPC 11/17 出售阿根廷林地使累計資產處分突破 9.5 億美元，11/20 再宣告巴西 Guaíba 漿廠 6.7 億美元現代化工程完工（二號線擴增 35 萬噸/年、一號線成本降 21%）；智利 Arauco 則於 11/18 發行 4.1 億美元混合債券並宣布以 4.7 億美元出售 5.9 萬公頃智利林地予加拿大 PSP 基金。</li>
+  <li><span class="badge badge-blue">北歐木片漲</span> <b>歐洲木片通膨再起：奧地利雲杉紙漿材價年增 21%、挪威 Viken Skog 11 月調漲漿木收購價</b>：據 Fordaq 11/17–18 披露，奧地利雲杉紙漿原木生產者價格年增高達 21%，挪威最大林業合作社 Viken Skog 亦自 11 月起調升漿木與鋸木收購價；同週葡萄牙 Altri 憑溶解漿漲價 Q3 EBITDA 暴增 2.5 倍，歐盟並推進 Billerud 醫用直封紙與 Stora Enso 木質素新營收。</li>
+  <li><span class="badge badge-purple">IP 敲融資</span> <b>International Paper 11/16 敲定 €29 億信貸與過橋融資推進 DS Smith 分拆；Graphic Packaging 高層改組</b>：IP 宣布為 DS Smith 獨立分拆安排 13.5 億歐元優先融資與 15.5 億歐元過橋貸款，確保 12 月順利落地；北美折疊盒巨頭 Graphic Packaging 11/17 延攬前 Georgia-Pacific 高管並改組北美兩大執行副總架構；Fastmarkets 11/20 發表《2027 箱板紙價格展望》。</li>
+  <li><span class="badge badge-green">標準與食安</span> <b>上海發布「紙杯餐飲具上海標準」× 歐盟細化 2030 蔬果減塑 × 台灣衛福部承諾即刻公開 PFAS 報告</b>：上海市 11/16 正式推出「紙杯餐飲具上海標準」接軌國際；歐盟 PPWR 實施滿百日並於 11/20 進一步細化 2030 年起限制 1.5 公斤以下生鮮蔬果塑膠包裝；台灣衛福部長石崇良 11/19 承諾立即公開 PFAS 檢測報告；眾鑫股份單季營收同增近 50% 強勢重返高成長。</li>
+  <li><span class="badge badge-blue">美東運價崩</span> <b>SCFI 連三跌至 3,503.78 點（美東暴跌 6.5% 失守 $9,000 大關），四大船商喊漲 12/1 歐地線</b>：11/20 SCFI 續跌 68.55 點 (-1.92%) 至 3,503.78 點，其中遠東至美東線大跌 611 美元 (-6.50%) 至 $8,776/FEU 跌破九千大關、美西線跌 5.62% 至 $6,711/FEU，MSC/馬士基等已預告 12/1 調漲歐地線撐盤；中國主流港口紙漿庫存週減 4.2 萬噸至 216.8 萬噸，布蘭特原油微回至 $92.83/桶。</li>
+</ol>
+
+<!-- SECTION 2 -->
+<h2 id="s2">二、關鍵指標儀表板</h2>
+
+<h3>2.1 原料端（木漿市場）</h3>
+<table>
+  <thead>
+    <tr>
+      <th>指標</th>
+      <th>最新值 (USD為主/在地貨幣附註)</th>
+      <th>取價日</th>
+      <th>變動</th>
+      <th>產業解讀與趨勢</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>中國進口針葉漿現貨均價 (NBSK)</td>
+      <td><b>USD 722／噸 (RMB 4,815)</b></td>
+      <td>2026-11-20</td>
+      <td>-RMB 35</td>
+      <td>長纖探低 4,815 元築底，受北歐木片漲 21% 與巴西 Klabin 爆炸事件漸見支撐</td>
+    </tr>
+    <tr>
+      <td>中國進口闊葉漿現貨均價 (BHKP)</td>
+      <td><b>USD 692／噸 (RMB 4,610)</b></td>
+      <td>2026-11-20</td>
+      <td>+RMB 30</td>
+      <td>印尼 11/20 撤銷 APRIL/RAPP 33.85 萬公頃許可引爆供給警訊，短纖續升至 4,610 元</td>
+    </tr>
+    <tr>
+      <td>上期所漂針漿期貨主力結算 (SP2701)</td>
+      <td><b>USD 692／噸 (RMB 4,610)</b></td>
+      <td>2026-11-20</td>
+      <td>-RMB 14</td>
+      <td>主力 SP2701 於 4,610 元窄幅整理，靜待印尼林業撤照對 12 月外盤之實質傳導</td>
+    </tr>
+    <tr>
+      <td>中國主流港口紙漿庫存</td>
+      <td><b>216.8 萬噸</b></td>
+      <td>2026-11-20</td>
+      <td>-4.2 萬噸</td>
+      <td>截至 11/20 主流港口週去庫 4.2 萬噸，延續溫和去化但總量仍處中高檔</td>
+    </tr>
+    <tr>
+      <td>長短纖現貨價差 (BSKP-BHKP)</td>
+      <td><b>USD 31／噸 (RMB 205)</b></td>
+      <td>2026-11-20</td>
+      <td>-RMB 65</td>
+      <td>印尼黑天鵝拉高短纖，針闊價差壓縮至 205 元/噸 (USD 31) 史上罕見極低值</td>
+    </tr>
+    <tr>
+      <td>歐洲闊葉漿參考牌價 (BHKP CIF)</td>
+      <td><b>USD 1,410／噸</b></td>
+      <td>2026-11-20</td>
+      <td>供給趨緊</td>
+      <td>印尼 APRIL 撤照＋奧地利木片 +21% 強化全球漿廠 12 月底挺價籌碼</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.2 回收纖維端（廢紙市場）</h3>
+<table>
+  <thead>
+    <tr>
+      <th>指標</th>
+      <th>最新值 (USD為主/在地貨幣附註)</th>
+      <th>取價日</th>
+      <th>變動</th>
+      <th>產業解讀</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>美國 11 號 OCC 出口價（美西 FAS）</td>
+      <td><b>USD 130–132／美噸 (約 RMB 873)</b></td>
+      <td>2026-11-20</td>
+      <td>-USD 2</td>
+      <td>亞洲紙廠去庫使美西出口 FAS 續降至 $131/短噸，利好台越工紙廠降本</td>
+    </tr>
+    <tr>
+      <td>美國 11 號 OCC 出口價（美東 FAS）</td>
+      <td><b>USD 132–134／美噸 (約 RMB 887)</b></td>
+      <td>2026-11-20</td>
+      <td>-USD 2</td>
+      <td>美東出口報價跌至 $133/短噸，感恩節前回收量充沛</td>
+    </tr>
+    <tr>
+      <td>美國箱板紙與 OCC 原料利差 (Raw Spread)</td>
+      <td><b>USD 844／短噸</b></td>
+      <td>2026-11-20</td>
+      <td>+USD 2</td>
+      <td>美廢續軟推升 Raw Spread 至 $844/短噸；巴西 Klabin 爆炸收緊美洲牛皮箱板供給</td>
+    </tr>
+    <tr>
+      <td>中國國內廢紙到廠基準價 (A級)</td>
+      <td><b>USD 243／噸 (RMB 1,620)</b></td>
+      <td>2026-11-20</td>
+      <td>-RMB 100</td>
+      <td>永豐餘直指陸工紙無漲價空間、山鷹 11/19 停牌，國廢續跌至 1,620 元</td>
+    </tr>
+    <tr>
+      <td>台灣廢紙紙廠到廠價</td>
+      <td><b>USD 124.1／噸 (NT$ 4,100)</b></td>
+      <td>2026-11-20</td>
+      <td>-NT$ 50</td>
+      <td>本土廢紙微降至 NT$4,100/噸；正隆越南平陽廠跨過百萬噸工紙產能門檻</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.3 紙板與紙價動作</h3>
+<table>
+  <thead>
+    <tr>
+      <th>市場</th>
+      <th>品項</th>
+      <th>動作／漲幅 (USD為主)</th>
+      <th>生效日期</th>
+      <th>影響範疇</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>東南亞 / 全球</td>
+      <td>闊葉木片與短纖漿 (BHKP)</td>
+      <td><b>印尼撤銷 APRIL/PT RAPP 338,536 公頃森林許可</b></td>
+      <td>2026-11-20 生效</td>
+      <td>第 971 號令勒令停業收歸國有，震撼 2027 亞洲闊葉漿與木片供給版圖</td>
+    </tr>
+    <tr>
+      <td>巴西 / 美洲</td>
+      <td>牛皮箱板紙 (Kraftliner)</td>
+      <td><b>Klabin 年產 35 萬噸 Otacílio Costa 廠鍋爐爆炸停工</b></td>
+      <td>2026-11-18 事故</td>
+      <td>造成 10–11 傷並全面停工檢修，衝擊南美及出口牛皮箱板紙供應</td>
+    </tr>
+    <tr>
+      <td>台灣 / 越南</td>
+      <td>工業用紙與紙器</td>
+      <td><b>正隆越南平陽廠突破百萬噸 · 寧平廠 2027H1 投產</b></td>
+      <td>2026-11-20 宣布</td>
+      <td>一條龍搶攻東南亞；對比永豐餘/華紙 11/16 法說警示中國紙漿內捲</td>
+    </tr>
+    <tr>
+      <td>中國</td>
+      <td>箱板瓦楞紙資本洗牌</td>
+      <td><b>山鷹國際連破 1 元觸發退市警報於 11/19 緊急停牌</b></td>
+      <td>2026-11-19 停牌</td>
+      <td>籌劃重大事項解圍；眾鑫股份單季營收暴增近 50% 展現植纖出海韌性</td>
+    </tr>
+    <tr>
+      <td>南美</td>
+      <td>木漿產能與林業資本</td>
+      <td><b>CMPC Guaíba $6.7 億升級竣工 · Arauco $4.7 億售林</b></td>
+      <td>2026-11-17~20</td>
+      <td>CMPC 增產 35 萬噸降本 21% 且處分破 $9.5 億；Arauco 發債 $4.1 億備戰新廠</td>
+    </tr>
+    <tr>
+      <td>北美 / 歐洲</td>
+      <td>包裝融資與食品標準</td>
+      <td><b>IP 敲 €29 億分拆融資 · 上海發布紙杯餐飲具新標</b></td>
+      <td>2026-11-16~20</td>
+      <td>歐盟細化 2030 蔬果減塑；花王泰國×SCGP 結盟永續包裝；Billerud 推醫用直封紙</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.4 關鍵能源、外匯與海運物流雷達</h3>
+<table>
+  <thead>
+    <tr>
+      <th>範疇</th>
+      <th>指標點位</th>
+      <th>最新報價 (USD為主)</th>
+      <th>趨勢變動</th>
+      <th>對造紙與包裝產業鏈之關鍵財務／營運意涵</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>地緣能源</b></td>
+      <td>國際布蘭特原油 (Brent)</td>
+      <td><b>$92.83 / 桶</b></td>
+      <td>-3.1% 連二跌</td>
+      <td>油價連兩週自近百元回調至 $92.83/桶，稍紓造紙化工助劑與燃油壓力</td>
+    </tr>
+    <tr>
+      <td><b>地緣能源</b></td>
+      <td>紐約輕原油 (WTI)</td>
+      <td><b>$82.40 / 桶</b></td>
+      <td>-2.9% 回調</td>
+      <td>輕原油收 $82.40/桶，仍處較高水位支撐生物基替塑經濟誘因</td>
+    </tr>
+    <tr>
+      <td><b>外匯</b></td>
+      <td>美元／新台幣 (USD/TWD)</td>
+      <td><b>33.050</b></td>
+      <td>貶破 33 關卡</td>
+      <td>台幣貶破 33 元收 33.050，大幅強化正隆越南與華紙歐洲特殊紙結匯收益</td>
+    </tr>
+    <tr>
+      <td><b>外匯</b></td>
+      <td>美元／在岸人民幣 (USD/CNY)</td>
+      <td><b>6.6650</b></td>
+      <td>穩健偏強</td>
+      <td>人民幣收 6.6650，維繫中國進口木漿購買力</td>
+    </tr>
+    <tr>
+      <td><b>外匯</b></td>
+      <td>歐元／美元 (EUR/USD)</td>
+      <td><b>1.0960</b></td>
+      <td>溫和走升</td>
+      <td>歐元收 1.0960，IP 順利落實 €29 億歐元區分拆融資</td>
+    </tr>
+    <tr>
+      <td><b>外匯</b></td>
+      <td>美元／巴西雷亞爾 (USD/BRL)</td>
+      <td><b>5.9100</b></td>
+      <td>貶破 5.90</td>
+      <td>雷亞爾走弱疊加 CMPC Guaíba 降本 21%，南美漿廠成本競爭力再上層樓</td>
+    </tr>
+    <tr>
+      <td><b>海運</b></td>
+      <td>上海出口集裝箱運價 (SCFI)</td>
+      <td><b>3,503.78 點 (USD)</b></td>
+      <td>-1.92% 連三跌</td>
+      <td>美東重挫 6.50% 至 $8,776/FEU 跌破九千、美西 $6,711/FEU；船商喊漲 12/1 歐地線</td>
+    </tr>
+    <tr>
+      <td><b>海運</b></td>
+      <td>波羅的海乾散貨指數 (BDI)</td>
+      <td><b>2,898 點</b></td>
+      <td>-2.8% 高檔震盪</td>
+      <td>小幅震盪守穩 2,898 點高檔，木片散裝運費仍較 10 月底高出逾千點</td>
+    </tr>
+    <tr>
+      <td><b>能源</b></td>
+      <td>台灣造紙汽電共生每噸蒸氣成本</td>
+      <td><b>NT$ 736 / 噸 (USD 22.3)</b></td>
+      <td>-NT$2 穩控</td>
+      <td>永豐餘沼氣發電跨出紙廠，台廠 SRF 替代率達 49.8% 穩鎖蒸氣成本 NT$736</td>
+    </tr>
+    <tr>
+      <td><b>能源</b></td>
+      <td>中國動力煤 (秦皇島 5500大卡)</td>
+      <td><b>USD 150.2 / 噸 (RMB 1,001)</b></td>
+      <td>-RMB 21 回調</td>
+      <td>電廠採購轉慎使煤價微回至 1,001 元/噸，但仍穩守千元高壓線</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.5 食品級原紙、阻隔塗層與紙模塑原料雷達 (Food Grade &amp; Molded Fiber)</h3>
+<table>
+  <thead>
+    <tr>
+      <th>品類項目</th>
+      <th>規格與應用場景</th>
+      <th>最新報價 (USD為主/在地貨幣)</th>
+      <th>趨勢動態</th>
+      <th>產業意涵與下游供需</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>食品級塗佈白卡 (FBB)</b></td>
+      <td>230–350g 高抗水防油紙杯/紙盒紙</td>
+      <td><b>USD 600 / 噸 (RMB 4,000)</b></td>
+      <td>承壓築底</td>
+      <td>中國平張白卡回測 3,900–4,000 元底部，但印尼 APRIL 事件料封殺續跌空間</td>
+    </tr>
+    <tr>
+      <td><b>無氟耐油防油原紙</b></td>
+      <td>40–60g KIT 8–9級 (漢堡紙/炸物袋)</td>
+      <td><b>USD 1,275–1,325 / 噸 (NT$ 42,100)</b></td>
+      <td>合規剛需</td>
+      <td>台灣衛福部承諾公開 PFAS 報告＋歐盟 PFHxA 滿月，無氟原紙長單堅挺</td>
+    </tr>
+    <tr>
+      <td><b>伸展牛皮紙袋紙</b></td>
+      <td>70–90g 高破裂 (手提購物袋/外帶SOS袋)</td>
+      <td><b>USD 875–905 / 噸 (NT$ 28,900)</b></td>
+      <td>歐洲減塑利多</td>
+      <td>歐盟細化 2030 限制 1.5kg 以下蔬果塑膠袋＋日本 The Pack 首度單獨出展 TOKYO PACK</td>
+    </tr>
+    <tr>
+      <td><b>水性生物基阻隔塗劑</b></td>
+      <td>Aqueous Dispersion Coating</td>
+      <td><b>USD 2,760–3,100 / 噸</b></td>
+      <td>穩步滲透</td>
+      <td>花王泰國×SCG Packaging 深化永續包裝聯盟，加速東南亞消費品水性阻隔替代</td>
+    </tr>
+    <tr>
+      <td><b>漂白甘蔗渣/竹漿板</b></td>
+      <td>紙模塑餐盒與托盤核心原料纖維</td>
+      <td><b>USD 585–610 / 噸 (RMB 3,900–4,065)</b></td>
+      <td>穩健上揚</td>
+      <td>眾鑫單季營收年增近 50% 重回高成長，拉動甘蔗渣與非木纖維採購剛需</td>
+    </tr>
+    <tr>
+      <td><b>成品植纖模塑餐盒</b></td>
+      <td>850ml 無氟耐溫可降解外帶餐盒 (FOB)</td>
+      <td><b>USD 0.060–0.067 / 個</b></td>
+      <td>雙標加持</td>
+      <td>上海發布「紙杯餐飲具上海標準」＋ Interpack China 聚焦歐盟 PPWR 出口轉單</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- SECTION 3 -->
+<h2 id="s3">三、價格波動與趨勢圖表 (5 大專業 SVG)</h2>
+
+<!-- Chart 1 -->
+<figure class="chart">
+  <figcaption>圖 1 ｜ 印尼 APRIL 33.85 萬公頃許可遭撤，BHKP 漲至 4,610 元壓縮針闊價差至 205 元極值 (2026-11-20)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="30" x2="760" y2="30" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="80" x2="760" y2="80" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="130" x2="760" y2="130" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="180" x2="760" y2="180" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="210" x2="760" y2="210" stroke="var(--fg)"/>
+    <text x="50" y="35" font-size="11" text-anchor="end" fill="var(--muted)">5200</text>
+    <text x="50" y="85" font-size="11" text-anchor="end" fill="var(--muted)">4900</text>
+    <text x="50" y="135" font-size="11" text-anchor="end" fill="var(--muted)">4600</text>
+    <text x="50" y="185" font-size="11" text-anchor="end" fill="var(--muted)">4300</text>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,60 150,84 220,100 290,97 360,93 430,86 500,78 570,68 630,78 690,88 750,94"/>
+    <polyline fill="none" stroke="#d97706" stroke-width="3" points="80,140 150,153 220,165 290,168 360,166 430,159 500,152 570,143 630,137 690,133 750,128"/>
+    <rect x="740" y="94" width="18" height="34" fill="rgba(124,58,237,0.32)" rx="2"/>
+    <circle cx="750" cy="94" r="5" fill="#2563eb"/>
+    <text x="750" y="72" font-size="11" font-weight="700" text-anchor="end" fill="#2563eb">NBSK USD 722 (RMB 4,815 · 港存降至 216.8萬噸)</text>
+    <circle cx="750" cy="128" r="5" fill="#d97706"/>
+    <text x="750" y="152" font-size="11" font-weight="700" text-anchor="end" fill="#d97706">BHKP USD 692 (RMB 4,610 · APRIL 33.85萬公頃撤照)</text>
+    <text x="750" y="114" font-size="11" font-weight="800" text-anchor="end" fill="#7c3aed">極窄價差 USD 31 (RMB 205)</text>
+    <text x="80" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">6月</text>
+    <text x="220" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">7月中</text>
+    <text x="360" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">8/21</text>
+    <text x="500" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">9/25</text>
+    <text x="570" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">10/30</text>
+    <text x="690" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/20 (W47)</text>
+  </svg>
+</figure>
+
+<!-- Chart 2 -->
+<figure class="chart">
+  <figcaption>圖 2 ｜ 美廢跌至 $131 推升北美 Raw Spread 至 $844/ST；巴西 Klabin 35 萬噸廠爆炸停工 (2026-11-20)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="30" x2="760" y2="30" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="90" x2="760" y2="90" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="150" x2="760" y2="150" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="210" x2="760" y2="210" stroke="var(--fg)"/>
+    <text x="50" y="35" font-size="11" text-anchor="end" fill="var(--muted)">$1000</text>
+    <text x="50" y="95" font-size="11" text-anchor="end" fill="var(--muted)">$700</text>
+    <text x="50" y="155" font-size="11" text-anchor="end" fill="var(--muted)">$350</text>
+    <polygon points="90,110 175,92 260,74 345,58 430,45 515,36 600,34 675,34 750,34 750,188 675,186 600,184 515,183 430,185 345,186 260,186 175,187 90,188" fill="rgba(37,99,235,0.12)"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3.5" points="90,110 175,92 260,74 345,58 430,45 515,36 600,34 675,34 750,34"/>
+    <polyline fill="none" stroke="#059669" stroke-width="3" points="90,188 175,187 260,186 345,186 430,185 515,183 600,184 675,186 750,188"/>
+    <circle cx="750" cy="34" r="5" fill="#2563eb"/>
+    <text x="750" y="22" font-size="11.5" font-weight="800" text-anchor="end" fill="#2563eb">Linerboard $975 (Klabin 35萬噸牛皮紙廠爆炸停工)</text>
+    <circle cx="750" cy="188" r="5" fill="#059669"/>
+    <text x="750" y="204" font-size="11" font-weight="700" text-anchor="end" fill="#059669">美廢 OCC $131/短噸 (-$2)</text>
+    <text x="480" y="102" font-size="12.5" font-weight="800" fill="#7c3aed">Raw Spread $844/ST · IP 敲定 €29億分拆融資</text>
+    <text x="90" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="260" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">2026-06</text>
+    <text x="430" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">8/28</text>
+    <text x="515" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">9/18</text>
+    <text x="600" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/06</text>
+    <text x="675" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/20 (W47)</text>
+  </svg>
+</figure>
+
+<!-- Chart 3 -->
+<figure class="chart">
+  <figcaption>圖 3 ｜ 亞太紙業大分化：正隆越南平陽破百萬噸 × 眾鑫營收暴增 50% vs. 山鷹跌破 1 元停牌與大陸內捲 (2026-11-20)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="120" x2="760" y2="120" stroke="var(--fg)" stroke-width="1.5"/>
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <text x="50" y="45" font-size="11" text-anchor="end" fill="var(--muted)">+50%</text>
+    <text x="50" y="125" font-size="11" text-anchor="end" fill="var(--muted)">0%</text>
+    <text x="50" y="205" font-size="11" text-anchor="end" fill="var(--muted)">-50%</text>
+    <polyline fill="none" stroke="#059669" stroke-width="3" points="90,115 220,104 350,92 480,80 615,66 750,48"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="90,108 220,100 350,90 480,84 615,78 750,70"/>
+    <polyline fill="none" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="5,3" points="90,118 220,124 350,136 480,152 615,172 750,192"/>
+    <circle cx="750" cy="48" r="5" fill="#059669"/>
+    <text x="750" y="36" font-size="11" font-weight="800" text-anchor="end" fill="#059669">眾鑫單季營收 +50% · Altri Q3 EBITDA 增 2.5 倍</text>
+    <circle cx="750" cy="70" r="5" fill="#2563eb"/>
+    <text x="750" y="88" font-size="11" font-weight="800" text-anchor="end" fill="#2563eb">正隆越南平陽破 100 萬噸 (寧平廠 2027H1 投產)</text>
+    <circle cx="750" cy="192" r="5" fill="#ef4444"/>
+    <text x="750" y="182" font-size="11" font-weight="800" text-anchor="end" fill="#ef4444">山鷹跌破 1 元緊急停牌 · 陸紙漿兩年增 1,600 萬噸內捲</text>
+    <text x="90" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q1</text>
+    <text x="220" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q2</text>
+    <text x="350" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q3</text>
+    <text x="480" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">10月</text>
+    <text x="615" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/20 (W47)</text>
+  </svg>
+</figure>
+
+<!-- Chart 4 -->
+<figure class="chart">
+  <figcaption>圖 4 ｜ 中國國廢探低 RMB 1,620 vs. 上海紙杯標準、花王×SCGP 與歐盟蔬果減塑規範 (2026-11-20)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="120" x2="760" y2="120" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--fg)"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,178 160,160 240,132 320,126 400,92 480,70 555,40 620,86 685,118 750,146"/>
+    <polyline fill="none" stroke="#7c3aed" stroke-width="3" points="80,190 160,180 240,162 320,148 400,136 480,115 555,54 620,46 685,38 750,32"/>
+    <circle cx="750" cy="146" r="5" fill="#2563eb"/>
+    <text x="750" y="166" font-size="11" font-weight="800" text-anchor="end" fill="#2563eb">中國國廢續挫至 RMB 1,620 (-100元) / 白卡築底 4,000元</text>
+    <circle cx="750" cy="32" r="5" fill="#7c3aed"/>
+    <text x="750" y="23" font-size="11" font-weight="800" text-anchor="end" fill="#7c3aed">上海紙杯標準 × 花王×SCGP × 歐盟 2030 蔬果減塑</text>
+    <text x="80" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="240" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-06</text>
+    <text x="400" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-08</text>
+    <text x="555" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">10/30</text>
+    <text x="685" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="750" y="220" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/20 (W47)</text>
+  </svg>
+</figure>
+
+<!-- Chart 5 -->
+<figure class="chart">
+  <figcaption>圖 5 ｜ 布蘭特原油連二跌至 $92.83、SCFI 連三跌至 3,503 點（美東失守 $9,000）與 BDI 守穩 2,898 點 (2026-11-20)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="100" x2="760" y2="100" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="160" x2="760" y2="160" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--fg)"/>
+    <text x="50" y="45" font-size="11" text-anchor="end" fill="var(--muted)">$100</text>
+    <text x="50" y="105" font-size="11" text-anchor="end" fill="var(--muted)">$85</text>
+    <text x="50" y="165" font-size="11" text-anchor="end" fill="var(--muted)">$70</text>
+    <line x1="60" y1="149" x2="760" y2="149" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <text x="750" y="142" fill="#10b981" font-size="11" font-weight="700" text-anchor="end">永豐餘沼氣發電跨出紙廠 · SRF 49.8% 鎖蒸氣 NT$736</text>
+    <polyline fill="none" stroke="#ef4444" stroke-width="3" points="80,120 160,115 240,110 320,114 400,95 480,65 560,145 625,47 685,57 750,69"/>
+    <circle cx="750" cy="69" r="5" fill="#ef4444"/>
+    <text x="750" y="54" font-size="11" font-weight="800" text-anchor="end" fill="#ef4444">布蘭特原油 $92.83 / 桶 (-3.1% 連二跌)</text>
+    <polyline fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="4,3" points="80,95 160,88 240,80 320,76 400,72 480,64 560,86 625,74 685,79 750,86"/>
+    <circle cx="750" cy="86" r="4.5" fill="#7c3aed"/>
+    <text x="750" y="104" font-size="11" font-weight="700" text-anchor="end" fill="#7c3aed">SCFI 3,503.78 (美東破 $9,000) · BDI 2,898 點</text>
+    <text x="80" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="240" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-06</text>
+    <text x="400" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">8/17</text>
+    <text x="560" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">10/30</text>
+    <text x="685" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="750" y="220" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/20 (W47)</text>
+  </svg>
+</figure>
+
+<!-- Section 3.6 Forward Outlook -->
+<h3 id="s3-6">3.6 全鏈預測矩陣 Forward Outlook (能源 × 木漿 × 紙價)</h3>
+<div class="forecast-box">
+  <div class="forecast-grid">
+    <div class="forecast-card">
+      <div class="f-title">布蘭特原油 (Brent)</div>
+      <div class="f-val" style="color:var(--danger)">$92.83 / 桶</div>
+      <div class="f-desc">1M: $88–98 ｜ 3M: $82–95 ｜ 6M: $78–90<br><b>趨勢：高位雙向震盪</b> · 連二週回軟，但 11/29 OPEC+ 會議與中東局勢隨時引發反彈</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">中國進口針葉木漿 (NBSK)</div>
+      <div class="f-val" style="color:var(--c1)">USD 722 / 噸</div>
+      <div class="f-desc">1M: $720–750 ｜ 3M: $715–755 ｜ 6M: $700–740<br><b>趨勢：超跌反彈在即</b> · 價差壓至 205 元＋奧地利木片漲 21%＋Klabin 爆炸築就強底</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">中國進口闊葉木漿 (BHKP)</div>
+      <div class="f-val" style="color:var(--c2)">USD 692 / 噸</div>
+      <div class="f-desc">1M: $695–730 ｜ 3M: $685–725 ｜ 6M: $650–695<br><b>趨勢：黑天鵝強勢</b> · 印尼撤銷 APRIL 33.85 萬公頃許可震撼 2027 亞洲木片供給</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">美國 11# 廢紙 (OCC)</div>
+      <div class="f-val" style="color:var(--c3)">USD 130–132 / 短噸</div>
+      <div class="f-desc">1M: $125–133 ｜ 3M: $126–138 ｜ 6M: $128–142<br><b>趨勢：築底企穩</b> · 美西 FAS 探至 $131 逼近成本線，後續看農曆春節前備貨</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">美國箱板紙 (Linerboard)</div>
+      <div class="f-val" style="color:var(--c4)">$975 / 短噸</div>
+      <div class="f-desc">1M: $970–985 ｜ 3M: $965–990 ｜ 6M: $955–990<br><b>趨勢：供給收緊守峰</b> · 巴西 Klabin 35 萬噸牛皮紙廠爆炸停工強化美洲板紙支撐</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">食品級白卡 (FBB)</div>
+      <div class="f-val" style="color:var(--ok)">USD 600 / 噸</div>
+      <div class="f-desc">1M: $600–635 ｜ 3M: $615–655 ｜ 6M: $620–665<br><b>趨勢：成本托底止跌</b> · 闊葉漿因印尼撤照走強，封殺白卡 4,000 元下方空間</div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 4 -->
+<h2 id="s4">四、造紙原料動態：木漿與廢紙</h2>
+<p>11 月第三週全球木漿與木片市場爆發 2026 下半年最大供給震盪！<b>11 月 20 日，印尼政府森林區域執法工作組 (Satgas PKH) 依 2026 年第 971 號林業部長令，正式撤銷金鷹集團 (RGE) 旗下 APRIL 巨頭 PT Riau Andalan Pulp and Paper (PT RAPP) 在蘇門答臘廖內省高達 338,536 公頃之森林利用許可 (PBPH)</b>，指控涉及泥炭地火災、違規 18,362 公頃油棕種植與破壞 Tesso Nilo 國家公園緩衝區，勒令停業收歸國有。由於 PT RAPP 為亞洲最核心之闊葉木片與短纖漿基地之一，市場緊急重估 2027 年東南亞短纖供給缺口，推動中國 BHKP 現貨續漲 30 元至 <b>RMB 4,610/噸 (USD 692/噸)</b>，與 NBSK (<b>RMB 4,815/噸，USD 722/噸</b>) 之<b>長短纖價差急縮至僅 RMB 205/噸 (USD 31/噸)</b>！</p>
+<p>供給端緊訊連環爆發：歐洲方面，<b>奧地利雲杉紙漿原木價年增 21%</b>（11/18），<b>挪威 Viken Skog</b> 自 11 月調升漿木採購價（11/17），墊高北歐針葉漿成本底線；中國主流港口紙漿庫存截至 11/20 週減 4.2 萬噸至 <b>216.8 萬噸</b>。南美方面則展現截然不同的「降本擴產與資產變現」：<b>智利 CMPC</b> 於 11/17 售出阿根廷林地使累計資產處分破 <b>9.5 億美元</b>，並於 11/20 宣告完成巴西 Guaíba 漿廠 <b>6.7 億美元現代化升級（二號線擴增 35 萬噸/年、一號線生產成本大降 21%）</b>；<b>智利 Arauco</b> 亦於 11/18 發行 4.1 億美元混合債並簽約以 4.7 億美元出售 5.9 萬公頃智利林地予加拿大 PSP 基金。</p>
+<p>廢紙市場延續下行通道：因大陸工紙終端內捲嚴重且山鷹國際緊急停牌，中國國廢 A 級基準價單週再跌 100 元至 <b>RMB 1,620/噸 (USD 243/噸)</b>；美國 11# OCC 美西 FAS 跌 2 美元至 <b>USD 131/短噸</b>（美東 $133/短噸）；台灣本土廢紙到廠價下調 50 元至 <b>NT$4,100/噸 (USD 124.1/噸)</b>。</p>
+
+<!-- SECTION 5 -->
+<h2 id="s5">五、成品紙市場動態：工紙、文化紙與特種紙</h2>
+<p>本週全球箱板紙市場同時上演「意外斷供」與「中國洗牌」。<b>11 月 18 日，巴西紙業龍頭 Klabin 位於聖卡塔琳娜州之 Otacílio Costa 牛皮箱板紙廠（年產 35 萬噸）發生回收鍋爐爆炸</b>，導致 10–11 名員工受傷並全面停工檢修，立即收緊美洲牛皮箱板供給並支撐美國箱板紙穩守 $975/短噸（利差擴至 $844/短噸）。同時 <b>International Paper</b> 於 11/16 敲定 €13.5 億優先融資與 €15.5 億過橋貸款以完成 DS Smith 分拆；<b>Graphic Packaging</b> 11/17 挖角 Georgia-Pacific 高管啟動北美高階組織改組；Fastmarkets 11/20 發表 2027 箱板紙展望。</p>
+<p>台灣雙雄本週交出鮮明對照：<b>11 月 20 日正隆 (1904) 董事長鄭人銘正式宣布越南平陽造紙廠工紙年產能突破 100 萬噸大關</b>，並規劃北越寧平紙器廠於 2027 年上半年投產，以完整一條龍版圖全力搶攻東南亞市場。反觀 <b>11 月 16 日永豐餘 (1907) 與華紙 (1905) 聯合法說會</b>上，管理層坦承大陸紙漿產能兩年內暴增 1,600 萬噸導致市場劇烈內捲、<b>「中國工紙完全沒有漲價空間」</b>，拖累永豐餘林漿紙事業部前三季虧損擴大至 14.42 億元、華紙前三季 EPS -1.04 元；惟永豐餘靠元太與轉投資淨利仍大增 53.5% (EPS 1.33)，並宣布沼氣發電正式跨出造紙廠搶攻綠金商機，華紙則承作國內九合一選舉公報半數用紙並加速轉型特殊紙。</p>
+<p>中國本土工紙洗牌白熱化：<b>山鷹國際 (600567.SH)</b> 因 11/16–18 股價連續跌破 1 元人民幣觸發 A 股面值退市警報，於 <b>11 月 19 日起緊急停牌</b>籌劃重大事項；反觀紙模塑出海龍頭<b>眾鑫股份</b>於 11/20 獲市場矚目單季營收年增近 50% 強勢重返高成長，葡萄牙漿紙廠 <b>Altri</b> 亦受惠溶解漿大漲 Q3 EBITDA 暴增 2.5 倍。</p>
+
+<!-- SECTION 6 -->
+<h2 id="s6">六、【特別專欄】全球與台灣食品包裝產業洞察（紙袋 · 紙杯 · 紙模塑 · 折疊盒）</h2>
+
+<h3>6.1 🇹🇼 台灣市場縱深焦點：衛福部承諾公開 PFAS 報告、正隆越南百萬噸搶東協食包箱</h3>
+<ul>
+  <li><b>台灣衛福部長石崇良 11/19 承諾「馬上公開」PFAS 檢測報告</b>：回應立院與民團對食品包裝與日常用品含氟安全質詢，加速台灣連鎖餐飲、便當盒與烘焙防油紙全面轉向無氟水性塗層；同週環保局亦宣導油膩紙餐盒正確分類罰則強化回收。</li>
+  <li><b>正隆越南平陽破百萬噸＋寧平紙器廠 2027H1 投產，強化食品與外銷紙箱供應鏈</b>：正隆南、北越雙核心佈局完整銜接東南亞農漁食品加工與歐美品牌外銷包材需求。</li>
+</ul>
+<h3>6.2 🇨🇳 中國市場掃描：上海發布紙杯餐飲具新標、眾鑫單季營收暴增近 50%</h3>
+<ul>
+  <li><b>上海市 11/16 正式發布「紙杯餐飲具上海標準」助推造紙業拓展國際市場</b>：高標準對齊歐盟 PPWR 與無氟安全規範，協助中國龍頭食品卡與紙杯加工廠突破海外綠色壁壘。</li>
+  <li><b>眾鑫股份單季營收年增近 50%，Interpack China 2026 聚焦亞洲供應商 PPWR 合規</b>：11/19–20 驗證無氟植纖餐盒與合規包裝已成中國紙業唯一高成長避風港。</li>
+</ul>
+<h3>6.3 🇯🇵 日本市場掃描：紙袋龍頭 The Pack 首度單獨參展 TOKYO PACK 2026</h3>
+<ul>
+  <li><b>The Pack (ザ・パック) 11/20 宣布首度單獨進駐 TOKYO PACK 2026</b>：強推減塑高機能食品紙袋與 FSC 零售包材，延續 Q3 經常利益暴增 37% 之強勁勢頭。</li>
+</ul>
+<h3>6.4 🇺🇸 美國市場掃描：Closed Loop 投資 LEI Packaging、Graphic Packaging 重整北美團隊</h3>
+<ul>
+  <li><b>循環經濟基金 Closed Loop Partners 11/16 注資 LEI Packaging 擴大永續包材產能</b>：反映北美資本持續押注可回收纖維包材；Graphic Packaging 亦延攬前 GP 高管重整折疊紙盒事業。</li>
+</ul>
+<h3>6.5 🇳🇿/🇦🇺 紐澳與歐洲市場掃描：歐盟 2030 蔬果限塑新規×威士忌全紙瓶問世</h3>
+<ul>
+  <li><b>歐盟 11/20 細化 2030 起限制 1.5 公斤以下生鮮蔬果塑膠包裝</b>：強制引導歐洲與出口農產品全面轉用瓦楞果菜籃與紙漿模塑托盤；愛爾蘭 Midleton 頂級威士忌同日推出全紙外包裝，Billerud 則推 SteriKraft 醫用直封紙。</li>
+</ul>
+<h3>6.6 🌏 東南亞市場掃描：花王泰國×SCG Packaging 結盟永續包裝、APRIL 撤照震動東協</h3>
+<ul>
+  <li><b>花王泰國 (Kao Thailand) 11/17 與 SCG Packaging 深化永續包裝創新聯盟</b>：加速東南亞日化與食品包裝無塑化；惟 11/20 印尼撤銷 APRIL 33.85 萬公頃林地許可，引發區域食品白卡廠緊急盤點 EUDR 與木片來源備援。</li>
+</ul>
+
+<!-- SECTION 7 -->
+<h2 id="s7">七、企業動態與跨國布局</h2>
+<ul>
+  <li><b>APRIL Group / PT RAPP (印尼金鷹)</b>：11/20 遭印尼政府依第 971 號令撤銷廖內省 338,536 公頃森林許可 (PBPH)，震撼亞洲木片與短纖木漿供應鏈。</li>
+  <li><b>Klabin (巴西)</b>：11/18 聖卡塔琳娜州年產 35 萬噸 Otacílio Costa 牛皮紙廠發生回收鍋爐爆炸釀 10–11 傷，全面停工檢修。</li>
+  <li><b>正隆 (1904) 與 永豐餘 (1907) / 華紙 (1905)</b>：正隆 11/20 宣布越南平陽廠破百萬噸、寧平廠 2027H1 投產；永豐餘/華紙 11/16 法說警示大陸紙漿內捲並加速沼氣綠能與特殊紙轉型。</li>
+  <li><b>山鷹國際 (600567.SH) 與 眾鑫股份 (603091.SH)</b>：山鷹 11/19 連破 1 元觸發面值退市警報緊急停牌；眾鑫單季營收年增近 50% 重回高成長軌道。</li>
+  <li><b>CMPC 與 Arauco (智利)</b>：CMPC 售阿根廷林地處分破 $9.5 億且巴西 Guaíba $6.7 億升級竣工（+35 萬噸、降本 21%）；Arauco 發 $4.1 億混合債並 $4.7 億售林予 PSP。</li>
+  <li><b>International Paper / Graphic Packaging / Tetra Pak</b>：IP 敲定 €29 億分拆融資；Graphic Packaging 延攬前 GP 高管重整北美事業；Tetra Pak 強調 EUDR 前夕木漿全鏈溯源。</li>
+</ul>
+
+<!-- SECTION 8 -->
+<h2 id="s8">八、高階採購與戰略決策矩陣</h2>
+<table>
+  <thead>
+    <tr>
+      <th>品類領域</th>
+      <th>市場訊號與情報來源</th>
+      <th>核心研判</th>
+      <th>高階採購戰略建議</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>木漿原料（NBSK / BHKP）</b></td>
+      <td>印尼 11/20 撤銷 APRIL 33.85 萬公頃許可；針闊價差壓至 205 元；奧地利木片 +21%</td>
+      <td>短纖供給黑天鵝已然落地，長纖在極窄價差與北歐木片通膨下隨時反彈</td>
+      <td><b>立刻建立 2027 Q1 針葉漿與南美/非印尼闊葉漿安全庫存</b>：規避印尼木片斷鏈導致的 12 月外盤跳漲。</td>
+    </tr>
+    <tr>
+      <td><b>美洲牛皮箱板與中國工紙</b></td>
+      <td>巴西 Klabin 35 萬噸牛皮紙廠爆炸停工；山鷹停牌、國廢探低 1,620 元</td>
+      <td>美洲牛皮紙短期供給趨緊，中國再生工紙則處過度內捲買方市場</td>
+      <td><b>美洲出口牛皮紙提前鎖價，中國與台灣再生工紙維持靈活議價並慎選財務穩健供應商</b>。</td>
+    </tr>
+    <tr>
+      <td><b>EUDR 與林地合規木漿</b></td>
+      <td>APRIL 撤照事件直擊零毀林紅線；Tetra Pak 強化溯源；EUDR 倒數 40 天</td>
+      <td>輸歐產品一旦牽涉爭議林區將面臨退運與品牌除名風險</td>
+      <td><b>立刻對東南亞漿紙供應商啟動第二輪 EUDR 地塊 GPS 稽核，增配智利/巴西/台灣認證貨源</b>。</td>
+    </tr>
+    <tr>
+      <td><b>海運貨櫃與散裝船運</b></td>
+      <td>SCFI 美東暴跌 6.5% 失守 $9,000；四大船商喊漲 12/1 歐地線；BDI 守 2,898 點</td>
+      <td>美線短期迎來難得運價窗口，歐地線 12/1 面臨漲價風險</td>
+      <td><b>搶在 12/1 前完成輸歐貨櫃訂艙，並趁美東跌破 $9,000 鎖定年底美國線出貨</b>。</td>
+    </tr>
+    <tr>
+      <td><b>食品包裝與無氟原紙</b></td>
+      <td>上海紙杯新標、台灣衛福部將公開 PFAS 報告、歐盟 2030 蔬果減塑細化</td>
+      <td>海峽兩岸與歐洲同步收緊食品接觸安全與農產塑膠袋規範</td>
+      <td><b>加速鎖定無氟紙杯卡紙與蔬果紙漿模塑托盤產能</b>，搶佔 2027 餐飲與零售替塑標案。</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- SECTION 9 -->
+<h2 id="s9">九、全球法規與永續發展</h2>
+<ul>
+  <li><b>印尼重拳執法撤銷 PT RAPP 338,536 公頃許可，引爆 EUDR 倒數 40 天合規地震</b>：11/20 印尼第 971 號部長令直指泥炭地火災與保護區破壞，迫使全球買家在 12/30 歐盟 EUDR 生效前重新檢視印尼漿紙溯源風險；Tetra Pak 同週強調全鏈木漿可追溯性。</li>
+  <li><b>歐盟 PPWR 實施滿百日 (第 100 天) 並細化 2030 蔬果限塑</b>：11/20 歐盟進一步明訂 2030 年起限制 1.5 公斤以下生鮮蔬果使用塑膠包裝，同週 Sphera 推出 AI 工具協助企業應對 PPWR 合規，Interpack China 亦設專場輔導亞洲出口商。</li>
+  <li><b>台灣 PFAS 透明度升級與歐盟 PFHxA 執法滿月 (第 33 天)</b>：11/19 衛福部長石崇良承諾立即公開台灣 PFAS 檢測報告，與歐盟 PFHxA 禁令形成內外夾擊，加速台灣外帶包裝全面無氟化。</li>
+  <li><b>中國「紙杯餐飲具上海標準」11/16 正式發布</b>：銜接 GB 4806.10-2025（實施第 79 天），樹立中國食品紙容器出口國際之品質與無氟合規新門檻。</li>
+  <li><b>台灣 2026 碳費倒數最後 42 天</b>：永豐餘宣布沼氣發電跨出造紙廠搶攻綠金，台廠 SRF 替代率達 49.8% 穩守蒸氣成本 NT$736/噸。</li>
+</ul>
+
+<!-- SECTION 10 -->
+<h2 id="s10">十、對台灣產業的策略意涵</h2>
+<ol style="margin-left:20px; line-height:1.75; font-size:14.5px;">
+  <li><b>正隆「越南百萬噸」vs. 永豐餘/華紙「遠離中國內捲」：台灣紙業雙軌突圍路徑完全明朗</b>：大陸紙漿兩年暴增 1,600 萬噸使傳統工紙與文化紙深陷紅海（山鷹跌破 1 元停牌為戒），台灣紙業未來三年核心勝負在於「正隆式東南亞一條龍擴張」與「永豐餘/華紙式特殊紙＋沼氣綠金轉型」。</li>
+  <li><b>印尼 APRIL 33.85 萬公頃撤照為台灣無氟紙廠與華紙帶來短纖溢價與轉單契機</b>：隨印尼短纖木片供給蒙上陰影且 EUDR 僅剩 40 天，具備完整合規木片承諾的華紙與台灣特種紙廠，將在歐美日高端食品卡與文化紙買家「去風險化」採購中獲得更高議價權。</li>
+  <li><b>針闊價差壓至 205 元＋SCFI 美東跌破 $9,000，Q4 下半台灣外銷包裝迎雙重紅利</b>：長纖價差極低利於提升紙質強度，搭配美廢降至 $131/短噸與美東貨櫃大跌 6.5%，台灣外銷美國之工紙與紙箱毛利率將明顯受惠。</li>
+</ol>
+
+<!-- SECTION 11 -->
+<h2 id="s11">十一、傳導鏈觀察</h2>
+<ul>
+  <li><b>印尼 APRIL 撤照 33.85 萬公頃 ＋ Klabin 爆炸 ➔ 雙重供給衝擊 ➔ 漿價底部反轉傳導</b>：印尼最大短纖基地之一停業收歸國有 ＋ 巴西 35 萬噸牛皮紙廠停工 ＋ 奧地利木片 +21% ➔ 推動 BHKP 升至 4,610 元、針闊價差急縮至 205 元 ➔ 預計引爆 11 月底至 12 月針葉漿補漲反彈。</li>
+  <li><b>中國兩年增 1,600 萬噸紙漿 ➔ 內捲與國廢跌至 1,620 元 ➔ 龍頭停牌洗牌傳導</b>：中國供給過剩壓垮工紙漲價空間 ➔ 財務槓桿較高之山鷹國際跌破 1 元緊急停牌 ➔ 加速產能向正隆越南百萬噸基地與太陽/玖龍低成本一體化廠集中。</li>
+  <li><b>兩岸歐標準共振 ➔ 台灣公開 PFAS ＋ 上海紙杯標準 ＋ 歐盟 2030 蔬果減塑 ➔ 植纖與無氟爆單傳導</b>：多國法規全面收緊 ➔ 眾鑫單季營收暴增 50%、花王×SCGP 結盟、The Pack 單獨參展 TOKYO PACK，確立非塑包裝長期高成長軌道。</li>
+</ul>
+
+<!-- SECTION 12 -->
+<h2 id="s12">十二、重要行程日曆 Key Milestones</h2>
+<table>
+  <thead>
+    <tr>
+      <th>日期</th>
+      <th>事件與法規里程碑</th>
+      <th>影響範疇與因應對策</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>2026-11-16</b></td>
+      <td><b>永豐餘/華紙聯合法說 & IP 敲 €29 億融資 & 上海紙杯新標</b></td>
+      <td>揭露大陸紙漿兩年增 1,600 萬噸內捲；永豐餘沼氣發電跨出紙廠</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-17</b></td>
+      <td><b>CMPC 售阿根廷林地處分破 $9.5 億 & 花王泰國×SCGP 結盟</b></td>
+      <td>Tetra Pak 強調 EUDR 溯源；挪威 Viken Skog 上調漿木收購價</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-18</b></td>
+      <td><b>巴西 Klabin 35 萬噸牛皮紙廠鍋爐爆炸 & Arauco $4.7 億售林</b></td>
+      <td>Klabin 全面停工；Arauco 同步發行 $4.1 億混合債；奧地利木片 +21%</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-19</b></td>
+      <td><b>山鷹國際跌破 1 元緊急停牌 & 衛福部承諾即刻公開 PFAS 報告</b></td>
+      <td>中國工紙迎面值退市洗牌考驗；Interpack China 聚焦歐盟 PPWR 合規</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-20</b></td>
+      <td><b>印尼撤銷 APRIL/RAPP 33.85 萬公頃許可 & 正隆平陽破百萬噸</b></td>
+      <td>亞洲短纖最大供給黑天鵝落地；CMPC Guaíba $6.7 億升級竣工；美東運價破 $9,000</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-23</b></td>
+      <td><b>IP 董事會預計表決 DS Smith 獨立分拆最終方案</b></td>
+      <td>市場高度關注 IP 是否放棄私募出售、正式定案倫敦分拆與減債計畫</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-01</b></td>
+      <td><b>四大海運聯盟歐地航線調漲 (GRI) 預定生效日</b></td>
+      <td>MSC/馬士基等試圖扭轉 SCFI 連三跌走勢，亞洲輸歐運費面臨考驗</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-07</b></td>
+      <td><b>IP 目標完成 DS Smith plc 歐洲包裝事業獨立分拆</b></td>
+      <td>歐洲業務獨立掛牌，北美箱板紙龍頭聚焦高毛利核心</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-30</b></td>
+      <td><b>歐盟 EUDR 森林砍伐法規強制執行 (倒數 40 天)</b></td>
+      <td>印尼撤照事件令全球漿紙買家緊急強化地塊級 GPS 盡職調查</td>
+    </tr>
+    <tr>
+      <td><b>2027-01-01</b></td>
+      <td><b>台灣 2026 碳費正式開徵 (倒數 42 天)</b></td>
+      <td>台廠 49.8% SRF 替代與沼氣綠能布局穩守 NT$736 蒸氣與優惠碳費</td>
+    </tr>
+  </tbody>
+</table>
+
+<footer>
+  <b>產出時間</b>：2026-11-20 ｜ <b>系統版本</b>：Paperluz Engine v16.3 (印尼APRIL撤照黑天鵝與正隆百萬噸特輯) ｜ <b>發行機構</b>：光網資訊 Luznet ∕ Paperluz 產業情報
+</footer>
+
+</div>
+</body>
+</html>

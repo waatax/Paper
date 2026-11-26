@@ -135,9 +135,13 @@
       The requested page or report file could not be found.
     </p>
     <div class="btn-group">
-      <a href="./index.html" class="btn btn-primary">🏠 返回首頁 (中文版)</a>
-      <a href="./EN/index.html" class="btn btn-secondary">🌐 English Edition</a>
+      <a href="/Paper/" class="btn btn-primary">🏠 返回首頁 (中文版)</a>
+      <a href="/Paper/EN/" class="btn btn-secondary">🌐 English Edition</a>
     </div>
   </div>
+  <script>
+    const savedTheme = localStorage.getItem("paperluz_theme") || "dark";
+    document.documentElement.setAttribute("data-theme", savedTheme);
+  </script>
 </body>
 </html>

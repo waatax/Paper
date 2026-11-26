@@ -1,0 +1,1194 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Paperluz 紙業產業情報週報｜第 018 期 (2026-11-27)</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #0f172a;
+    --muted: #475569;
+    --line: #cbd5e1;
+    --soft: #f8fafc;
+    --card-bg: #ffffff;
+    --accent: #1e40af;
+    --accent-light: #dbeafe;
+    --warn: #b45309;
+    --warn-light: #fef3c7;
+    --danger: #b91c1c;
+    --danger-light: #fee2e2;
+    --ok: #047857;
+    --ok-light: #d1fae5;
+    --c1: #2563eb;
+    --c2: #d97706;
+    --c3: #059669;
+    --c4: #7c3aed;
+    --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --line: #334155;
+      --soft: #1e293b;
+      --card-bg: #1e293b;
+      --accent: #60a5fa;
+      --accent-light: #1e3a8a;
+      --warn: #fbbf24;
+      --warn-light: #78350f;
+      --danger: #f87171;
+      --danger-light: #7f1d1d;
+      --ok: #34d399;
+      --ok-light: #064e3b;
+      --c1: #60a5fa;
+      --c2: #fbbf24;
+      --c3: #34d399;
+      --c4: #a78bfa;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 28px 20px;
+    font-size: 14.5px;
+  }
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  header {
+    border-bottom: 2px solid var(--fg);
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+  }
+  .brand {
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: .18em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 8px 0 10px;
+    color: var(--fg);
+    letter-spacing: -.02em;
+    font-weight: 800;
+    line-height: 1.3;
+  }
+  .meta {
+    font-size: 13.5px;
+    color: var(--muted);
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .theme-box {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    padding: 12px 16px;
+    margin-top: 14px;
+    font-size: 14.5px;
+    font-weight: 600;
+    border-radius: 0 8px 8px 0;
+    color: var(--fg);
+  }
+
+  /* 3x2 KPI Grid (Balanced Top Cards) */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 22px 0 26px;
+  }
+  @media (max-width: 768px) {
+    .kpi-grid {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+  }
+  .kpi-card {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  }
+  .kpi-card .k-title {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .kpi-card .k-val {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 4px 0 6px;
+    letter-spacing: -.03em;
+    font-variant-numeric: tabular-nums;
+  }
+  .kpi-card .k-desc {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  h2 {
+    font-size: 19px;
+    border-bottom: 2px solid var(--fg);
+    padding-bottom: 6px;
+    margin: 36px 0 16px;
+    color: var(--fg);
+    font-weight: 800;
+    letter-spacing: -.01em;
+  }
+  h3 {
+    font-size: 15.5px;
+    margin: 24px 0 12px;
+    color: var(--fg);
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+    font-weight: 700;
+  }
+
+  /* Tables */
+  .scroll { overflow-x: auto; margin: 14px 0 20px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    text-align: left;
+  }
+  th, td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  th {
+    background: var(--soft);
+    font-weight: 700;
+    color: var(--fg);
+    white-space: nowrap;
+  }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:hover td { background: rgba(241,245,249,.6); }
+  td.hot { font-weight: 800; color: var(--danger); }
+
+  /* Badges & Alerts */
+  /* Badges & Alerts */
+  .badge {
+    display: inline-block;
+    padding: 2.5px 8px;
+    border-radius: 5px;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+  .badge-red { background: var(--danger-light); color: var(--danger); }
+  .badge-amber { background: var(--warn-light); color: var(--warn); }
+  .badge-green { background: var(--ok-light); color: var(--ok); }
+  .badge-blue { background: var(--accent-light); color: var(--accent); }
+  .badge-purple { background: #ede9fe; color: var(--c4); }
+
+  .lede {
+    background: var(--soft);
+    border-left: 4px solid var(--accent);
+    padding: 14px 18px;
+    margin: 18px 0;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .note {
+    border-left: 4px solid var(--warn);
+    background: var(--soft);
+    padding: 12px 16px;
+    margin: 16px 0;
+    font-size: 13.5px;
+    border-radius: 0 8px 8px 0;
+  }
+  .gap {
+    border-left: 4px solid var(--danger);
+    background: var(--soft);
+    padding: 12px 16px;
+    margin: 16px 0;
+    font-size: 13.5px;
+    border-radius: 0 8px 8px 0;
+  }
+
+  /* Forecast Section Components */
+  .forecast-box {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 18px 0;
+    background: var(--soft);
+    box-shadow: var(--shadow);
+  }
+  .forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 14px 0;
+  }
+  @media (max-width: 768px) {
+    .forecast-grid { grid-template-columns: 1fr; }
+  }
+  .forecast-card {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px 14px;
+    box-shadow: var(--shadow);
+  }
+  .forecast-card .f-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .forecast-card .f-tag { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+  .forecast-card .f-val { font-size: 17px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+  .forecast-card .f-sub { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+
+  ol.sum { padding-left: 22px; margin: 14px 0; }
+  ol.sum li { margin: 10px 0; line-height: 1.65; }
+
+  /* Chart Container */
+  .chart {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px;
+    margin: 22px 0;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+  }
+  .chart figcaption {
+    font-size: 13px;
+    color: var(--fg);
+    padding-top: 10px;
+    line-height: 1.6;
+    border-top: 1px solid var(--line);
+    margin-top: 8px;
+  }
+  .chart svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 0 0 10px;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .sw {
+    width: 14px;
+    height: 4px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+
+  .grid-line { stroke: var(--line); stroke-width: 1; stroke-dasharray: 4 4; opacity: 0.7; }
+  .axis-line { stroke: var(--muted); stroke-width: 1.2; }
+  .lbl { fill: var(--muted); font-size: 11px; font-family: inherit; }
+  .vlbl { fill: var(--fg); font-size: 11px; font-family: inherit; font-variant-numeric: tabular-nums; font-weight: 700; }
+
+  /* TOC */
+  .toc {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 22px 0;
+    background: var(--soft);
+    box-shadow: var(--shadow);
+  }
+  .toc h4 {
+    margin: 0 0 12px;
+    font-size: 12.5px;
+    letter-spacing: .2em;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: 800;
+  }
+  .toc ol {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    columns: 2;
+    column-gap: 36px;
+  }
+  .toc li { margin: 0 0 8px; font-size: 14px; break-inside: avoid; }
+  .toc a { text-decoration: none; color: var(--fg); font-weight: 600; transition: color 0.15s ease; }
+  .toc a:hover { color: var(--accent); }
+  .toc .n { display: inline-block; min-width: 2.2em; color: var(--accent); font-weight: 800; }
+
+  /* Timeline Flow Box */
+  .flow-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 18px 0;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .flow-step {
+    flex: 1;
+    min-width: 160px;
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 12px;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .flow-step .f-title { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; }
+  .flow-step .f-name { font-size: 13.5px; font-weight: 700; margin: 3px 0; color: var(--fg); }
+  .flow-step .f-lag { font-size: 11.5px; color: var(--accent); font-weight: 700; }
+
+  footer {
+    margin-top: 40px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12.5px;
+    text-align: center;
+  }
+  a { color: var(--accent); }
+
+  /* ── A4 Print & PDF Styles (Strict No-Blank-Gap Optimization) ── */
+  @media print {
+    body {
+      background: #fff !important;
+      color: #000 !important;
+      padding: 0 !important;
+      font-size: 9pt;
+      line-height: 1.52;
+    }
+    .wrap { max-width: 100% !important; margin: 0 !important; }
+    header { margin-bottom: 10pt; padding-bottom: 8pt; border-bottom-width: 1.2pt; }
+    h1 { font-size: 18pt; margin: 4pt 0 6pt; }
+    .brand { font-size: 8pt; }
+    .meta { font-size: 8pt; gap: 10pt; }
+    .theme-box { font-size: 9pt; padding: 6pt 10pt; margin-top: 6pt; }
+    
+    .kpi-grid { gap: 6pt; margin: 10pt 0 12pt; }
+    .kpi-card { padding: 7pt 9pt; border-radius: 4pt; box-shadow: none !important; }
+    .kpi-card .k-val { font-size: 14.5pt; margin: 1pt 0; }
+    .kpi-card .k-title { font-size: 7.5pt; }
+    .kpi-card .k-desc { font-size: 7.5pt; line-height: 1.35; }
+
+    h2 {
+      font-size: 11.5pt;
+      margin: 12pt 0 5pt;
+      padding-bottom: 3pt;
+      border-bottom: 1.4pt solid #0f172a;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    h3 {
+      font-size: 9.5pt;
+      margin: 8pt 0 3pt;
+      padding-left: 5pt;
+      border-left: 2.2pt solid var(--accent);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    table { font-size: 8pt; margin: 6pt 0; break-inside: avoid; page-break-inside: avoid; }
+    th, td { padding: 3.8pt 5pt; }
+    th { background: #f1f5f9 !important; color: #0f172a !important; font-weight: 700; }
+    
+    /* Avoid Component Slice, but Allow Continuous Flow (No Forced Page-Break Whitespace) */
+    .chart, .toc, .lede, .note, .gap, .flow-box, .forecast-box, .forecast-card, .forecast-grid {
+      break-inside: avoid;
+      page-break-inside: avoid;
+      box-shadow: none !important;
+    }
+    .chart { padding: 8pt; margin: 8pt 0; }
+    .chart svg { max-height: 80mm; }
+    .legend { padding-bottom: 4pt; font-size: 7.5pt; }
+    .forecast-box { padding: 6pt 8pt; margin: 6pt 0; }
+    .forecast-grid { gap: 5pt; margin: 5pt 0; }
+    .forecast-card { padding: 5pt 7pt; }
+    
+    footer { margin-top: 10pt; padding-top: 6pt; border-top: 1pt solid #0f172a; font-size: 7.5pt; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">Paperluz Intelligence · 產業情報週報</div>
+  <h1>Paperluz 紙業產業情報週報　第 018 期</h1>
+  <div class="meta">
+    <span><b>情報週期</b>：2026-11-21 ～ 2026-11-27（2026年 第 48 週 每週五 出刊）</span>
+    <span><b>發布日期</b>：2026-11-27</span>
+    <span><b>發行機構</b>：光網資訊 Luznet ∕ Paperluz 產業情報</span>
+  </div>
+  <div class="theme-box">
+    <b>本期主軸</b>　International Paper (IP) 董事會 11/23 正式拍板分拆 DS Smith、放棄私募出售並鎖定 $20 億減債目標 × 中國山鷹國際獲同業「白衣騎士」程俊 3.66 億溢價 28% 要約解圍，11/26 復牌漲停引爆造紙股大漲 × 印尼 APRIL / PT RAPP 強硬發聲捍衛營運，生意社 11/26 針葉漿止跌強彈至 4,867 元、闊葉漿續漲至 4,640 元 × BDI 乾散貨強衝 3,107 點破三千大關、布蘭特原油受沙國設施遇襲單日急彈 3.5% 至 $94.61 × 南美超級週：Copec 淨利暴增 45.6%、Arauco $4.7 億售林予 PSP、Suzano 獲 BNDES 研發融資 × 正隆與永豐餘囊括 TCSA 及 BSI 淨零大獎（台廠 SRF 首破 50.2%）× 澳洲成立國家紙基包裝產業協會、歐盟 EUDR 進入最後 33 天倒數
+  </div>
+</header>
+
+<!-- 6 KPI Grid (Balanced Top Cards) -->
+<div class="kpi-grid">
+  <div class="kpi-card">
+    <div class="k-title">IP 拍板分拆 DS Smith</div>
+    <div class="k-val" style="color:var(--c4)">放棄出售 · 減債 $20 億</div>
+    <div class="k-desc">11/23 董事會正式通過 EMEA 獨立分拆並規劃倫敦退市重整 · Graphic Packaging 延攬前 Sylvamo CEO 股價漲 6.2%</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">山鷹白衣騎士要約解圍</div>
+    <div class="k-val" style="color:var(--c3)">3.66 億溢價 28% · 漲停</div>
+    <div class="k-desc">11/25 湖北金鳳凰程俊擬 1.18 元收購 5% 股份 · 11/26 復牌一字漲停收 1.01 元，引爆中國造紙板塊急拉 2.16%</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">中國漿價止跌反彈共振</div>
+    <div class="k-val" style="color:var(--c1)">NBSK 4,867 · BHKP 4,640</div>
+    <div class="k-desc">11/26 生意社基準價雙雙走揚（USD 730 / USD 696）· APRIL 捍衛 33.85 萬公頃營運，港存續降至 213.5 萬噸</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">BDI 破三千 · 原油彈 $94.6</div>
+    <div class="k-val" style="color:var(--danger)">BDI 3,107 · Brent $94.61</div>
+    <div class="k-desc">11/25 BDI 衝破 3,100 創數月新高推升木片船費 · 沙國設施遇襲推油價單日彈 3.5%，台廠 SRF 首破 50.2% 鎖蒸氣 NT$735</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">南美巨頭資本與獲利雙旺</div>
+    <div class="k-val" style="color:var(--c2)">Copec +45.6% · CMPC $6.7 億</div>
+    <div class="k-desc">Copec Q3 淨利 $2.89 億 (+45.6%)、Arauco $4.7 億售林 · CMPC 巴西線增產 35 萬噸降本 21%、Suzano 獲 BNDES 融資</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">台廠 ESG 奪獎 · EUDR 33天</div>
+    <div class="k-val" style="color:var(--c3)">SRF 首破 50.2% (NT$735)</div>
+    <div class="k-desc">正隆工紙碳排強度年減 5.63% 連五年奪 TCSA 雙獎、永豐餘獲 BSI 特優 · 澳洲成立紙基包裝協會、EUDR 倒數 33 天</div>
+  </div>
+</div>
+
+<!-- SECTION 1 -->
+<h2 id="s1">一、本期十行摘要與關鍵洞察</h2>
+<ol style="margin-left:20px; line-height:1.75; font-size:14.5px;">
+  <li><span class="badge badge-purple">分拆定案</span> <b>International Paper (IP) 董事會 11/23 正式核准分拆 DS Smith、放棄出售，鎖定 20 億美元減債</b>：歷經數月雙軌評估後，IP 董事會正式拍板將 EMEA 歐洲包裝業務（原 DS Smith）透過獨立分拆交付股東，正式放棄私募基金收購選項，並規劃後續倫敦退市架構重整及 20 億美元減債目標；同週 Graphic Packaging 延攬具備 40 年造紙經驗之前 Sylvamo 執行長 Jean-Michel Ribiéras 入董，激勵北美包裝股 11/25 齊揚 6.2%。</li>
+  <li><span class="badge badge-green">白衣騎士</span> <b>山鷹國際 (600567.SH) 獲同業 3.66 億元溢價 28% 要約解圍，11/26 復牌漲停引爆 A 股造紙板塊</b>：停牌 5 個交易日後，山鷹國際於 11/25 晚間公告湖北金鳳凰紙業實控人程俊擬以每股 1.18 元（較停牌價溢價約 28%）現金部分要約收購 5% 股份（最高 3.66 億元）並承諾退市亦履約。11/26 復牌一字漲停收 1.01 元暫解面值退市警報，激勵 A 股造紙板塊急漲 2.16%；同週太陽紙業 11/21 增資南寧子公司 10 億元、裕同科技完成回購並擬再斥 2–4 億元回購激勵。</li>
+  <li><span class="badge badge-blue">漿價反彈</span> <b>APRIL / PT RAPP 11/24 公開捍衛營運，生意社 11/26 中國針葉漿強彈至 4,867 元、闊葉漿續漲至 4,640 元</b>：面對印尼撤銷 33.85 萬公頃林地許可，金鷹集團 RGE 旗下 PT RAPP 於 11/24 發表強硬聲明捍衛合規與數千員工生計，但市場持續定價 2027 東南亞木片供給缺口。生意社 11/26 最新基準價顯示針葉漿單週止跌反彈 52 元至 RMB 4,866.67/噸 (USD 730/噸)、闊葉漿續升至 RMB 4,640/噸 (USD 696/噸)，價差維持極窄 RMB 227/噸 (USD 34/噸)，港口庫存續降至 213.5 萬噸。</li>
+  <li><span class="badge badge-red">散裝暴衝</span> <b>BDI 乾散貨指數 11/25 強勢突破 3,100 點大關收 3,107 點，布蘭特原油受沙國遇襲急彈 3.5% 至 $94.61</b>：11 月 25 日波羅的海乾散貨指數 (BDI) 在海岬型與巴拿馬型船強勢推升下大漲 209 點收報 3,107 點，創數月新高並直接推升木片與大宗商品漿海運成本（華紙 11/25 再度警示木片與海運高成本）；同日沙烏地設施遇襲與荷莫茲水雷傳聞加劇 11/29 OPEC+ 會議前緊張，拉動布蘭特原油單日勁揚 3.5% 收 $94.61/桶（WTI $84.54/桶）。</li>
+  <li><span class="badge badge-green">南美財報</span> <b>南美超級週：Copec Q3 淨利暴增 45.6% 至 $2.89 億、Arauco $4.7 億售林、Suzano 獲 BNDES 融資</b>：智利 Arauco 母公司 Empresas Copec 11/23 公布 Q3 淨利大增 45.6% 至 2.89 億美元，旗下 Arauco 落實以 4.7 億美元出售 5.9 萬公頃智利林地予加拿大 PSP；CMPC 巴西 Guaíba 廠 $6.7 億現代化升級（+35 萬噸、降本 21%）獲全球媒體聚焦；Suzano 11/24 獲巴西國開行 BNDES 核貸 9,790 萬雷亞爾投入 47 項研發並鎖定淨負債比低於 2.5 倍。</li>
+  <li><span class="badge badge-purple">歐洲分拆</span> <b>Stora Enso 11/23 發布 Bergslagets Skogar 瑞典林地分拆說明書迎戰 12/15 股臨會，完成 Gruvön 勞資談判</b>：Stora Enso 正式公布價值 98 億美元瑞典林地事業獨立上市說明書，定於 12 月 15 日召開股東臨時會表決，並鎖定與瑞典漿紙廠之 18 年長期供木合約；11/26 順利完成瑞典 Gruvön 鋸木廠人力精簡協商，展現北歐巨頭堅定去槓桿決心。</li>
+  <li><span class="badge badge-green">台廠 ESG</span> <b>正隆工紙碳排強度年減 5.63% 連五年奪 TCSA 雙獎，永豐餘與永豐實獲 BSI 淨零十強，SRF 首破 50.2%</b>：台灣造紙綠色競爭力全面爆發：正隆 (1904) 11/24–25 揭露工紙單位碳排強度年減 5.63% 超越減碳目標，連續五年蟬聯 TCSA 雙獎並獲淨零產業競爭力獎；永豐餘 (1907) 與永豐實勇奪 BSI 永續深耕及跨產業淨零十強；台灣紙廠 SRF 與生質能替代率本週歷史性突破 50.2%，將蒸氣成本穩鎖 NT$735/噸抵禦 $94.6 油價。</li>
+  <li><span class="badge badge-blue">無氟與協會</span> <b>澳洲 11/25 成立國家紙基包裝產業協會；Boreal × Emulco 推生物基無氟塗層，市場 CAGR 達 9.7%</b>：澳洲 11/25 正式啟動全國性紙基包裝產業協會強化以紙代塑話語權；11/26 芬蘭 Boreal Bioproducts 與 Emulco 聯手發表木質生物基阻隔塗層替代 PFAS，德國 Wacker 11/25 推無氟矽氧烷材料；日本報告預估 2026–2032 全球 PFAS-Free 阻隔塗層年複合成長率達 9.7%；加拿大 Paxle Group 11/24 擴建不列顛哥倫比亞省紙袋產線。</li>
+  <li><span class="badge badge-amber">美廢築底</span> <b>中國國廢基準價探底 1,554 元迎築底契機，美西 OCC 穩於 $130 推升北美利差至 $845/ST</b>：生意社 11 月下旬中國國廢基準價探低至 RMB 1,554/噸 (USD 233/噸，東莞玖龍約 1,600 元、瓦楞原紙約 2,800 元)，隨山鷹脫離立即退市危機且春節備貨將近，下跌動能漸竭；美西 OCC 11# FAS 築底 $130/短噸，推升北美箱板紙 Raw Spread 至 $845/短噸，美國包裝紙進口激增亦使美廠維持高開工。</li>
+  <li><span class="badge badge-red">終極倒數</span> <b>SCFI 緩跌至 3,465 點靜待 12/1 歐地線漲價；歐盟 EUDR 進入最後 33 天終極倒數</b>：上海出口集裝箱運價指數 (SCFI) 11 月底微調至 3,465.00 點靜待 12/1 四大船商歐地線 GRI 實效；距離 2026-12-30 歐盟 EUDR 森林砍伐法規強制生效僅剩最後 33 天，台灣 2026 碳費亦僅剩 35 天，跨國紙漿與包裝供應鏈進入最終交割與法規驗收衝刺期。</li>
+</ol>
+
+<!-- SECTION 2 -->
+<h2 id="s2">二、關鍵指標儀表板</h2>
+
+<h3>2.1 原料端（木漿市場）</h3>
+<table>
+  <thead>
+    <tr>
+      <th>指標</th>
+      <th>最新值 (USD為主/在地貨幣附註)</th>
+      <th>取價日</th>
+      <th>變動</th>
+      <th>產業解讀與趨勢</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>中國進口針葉漿現貨均價 (NBSK)</td>
+      <td><b>USD 730／噸 (RMB 4,867)</b></td>
+      <td>2026-11-26</td>
+      <td>+RMB 52</td>
+      <td>11/26 生意社基準價止跌強彈至 4,866.67 元，受 BDI 破 3,100 與印尼供給擾動支撐</td>
+    </tr>
+    <tr>
+      <td>中國進口闊葉漿現貨均價 (BHKP)</td>
+      <td><b>USD 696／噸 (RMB 4,640)</b></td>
+      <td>2026-11-26</td>
+      <td>+RMB 30</td>
+      <td>11/26 生意社基準價續升至 4,640 元，APRIL 撤照危機持續強化短纖溢價</td>
+    </tr>
+    <tr>
+      <td>上期所漂針漿期貨主力結算 (SP2701)</td>
+      <td><b>USD 697／噸 (RMB 4,648)</b></td>
+      <td>2026-11-26</td>
+      <td>+RMB 38</td>
+      <td>期貨主力隨現貨止跌回彈收 4,648 元，期現基差收斂至 +RMB 219</td>
+    </tr>
+    <tr>
+      <td>中國主流港口紙漿庫存</td>
+      <td><b>213.5 萬噸</b></td>
+      <td>2026-11-26</td>
+      <td>-3.3 萬噸</td>
+      <td>主流港口連三週去化降至 213.5 萬噸，海外發運節奏受印尼與南美事件影響</td>
+    </tr>
+    <tr>
+      <td>長短纖現貨價差 (BSKP-BHKP)</td>
+      <td><b>USD 34／噸 (RMB 227)</b></td>
+      <td>2026-11-26</td>
+      <td>+RMB 22</td>
+      <td>針葉強彈微拉大價差至 227 元/噸，仍遠低於 500 元安全線，長纖替代性價比極高</td>
+    </tr>
+    <tr>
+      <td>歐洲闊葉漿參考牌價 (BHKP CIF)</td>
+      <td><b>USD 1,410／噸</b></td>
+      <td>2026-11-26</td>
+      <td>高位穩固</td>
+      <td>Suzano 獲 BNDES 研發融資鎖定淨負債比 <2.5x，歐美 12 月牌價穩守高位</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.2 回收纖維端（廢紙市場）</h3>
+<table>
+  <thead>
+    <tr>
+      <th>指標</th>
+      <th>最新值 (USD為主/在地貨幣附註)</th>
+      <th>取價日</th>
+      <th>變動</th>
+      <th>產業解讀</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>美國 11 號 OCC 出口價（美西 FAS）</td>
+      <td><b>USD 129–131／美噸 (約 RMB 866)</b></td>
+      <td>2026-11-26</td>
+      <td>-USD 1</td>
+      <td>北美黑色星期五零售紙箱回收量增加，美西 FAS 於 $130/短噸附近築底</td>
+    </tr>
+    <tr>
+      <td>美國 11 號 OCC 出口價（美東 FAS）</td>
+      <td><b>USD 131–133／美噸 (約 RMB 880)</b></td>
+      <td>2026-11-26</td>
+      <td>-USD 1</td>
+      <td>美東出口報價微調至 $132/短噸，美國本土紙廠稼動維持高檔</td>
+    </tr>
+    <tr>
+      <td>美國箱板紙與 OCC 原料利差 (Raw Spread)</td>
+      <td><b>USD 845／短噸</b></td>
+      <td>2026-11-26</td>
+      <td>+USD 1</td>
+      <td>利差擴大至 $845/短噸；IP 董事會正式核准分拆 DS Smith、放棄私募出售</td>
+    </tr>
+    <tr>
+      <td>中國國內廢紙到廠基準價 (A級)</td>
+      <td><b>USD 233／噸 (RMB 1,554)</b></td>
+      <td>2026-11-26</td>
+      <td>-RMB 66</td>
+      <td>生意社 11 月下旬基準價探底 1,554 元，山鷹獲 3.66 億白衣騎士要約解圍漲停</td>
+    </tr>
+    <tr>
+      <td>台灣廢紙紙廠到廠價</td>
+      <td><b>USD 123.9／噸 (NT$ 4,100)</b></td>
+      <td>2026-11-26</td>
+      <td>持平</td>
+      <td>本土廢紙穩守 NT$4,100/噸；正隆與永豐餘囊括 TCSA 及 BSI 淨零永續大獎</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.3 紙板與紙價動作</h3>
+<table>
+  <thead>
+    <tr>
+      <th>市場</th>
+      <th>品項</th>
+      <th>動作／漲幅 (USD為主)</th>
+      <th>生效日期</th>
+      <th>影響範疇</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>北美 / 歐洲</td>
+      <td>EMEA 瓦楞包裝分拆</td>
+      <td><b>IP 董事會正式核准分拆 DS Smith、放棄私募出售</b></td>
+      <td>2026-11-23 決議</td>
+      <td>目標減債 $20 億並規劃倫敦退市重整；12/7 獨立上市成北美包裝股估值重估關鍵</td>
+    </tr>
+    <tr>
+      <td>中國</td>
+      <td>工紙資本解圍與擴產</td>
+      <td><b>山鷹獲程俊 3.66 億溢價 28% 要約 · 太陽南寧增資 10 億</b></td>
+      <td>2026-11-21~26</td>
+      <td>山鷹 11/26 復牌漲停暫解退市危機，帶動造紙板塊漲 2.16%；裕同再拋 2–4 億回購</td>
+    </tr>
+    <tr>
+      <td>東南亞 / 全球</td>
+      <td>闊葉漿供給衝擊</td>
+      <td><b>APRIL / PT RAPP 強硬捍衛 33.85 萬公頃林地營運</b></td>
+      <td>2026-11-24 聲明</td>
+      <td>林權爭議僵持助推 11/26 中國針闊漿基準價雙雙上揚（NBSK 4,867 / BHKP 4,640）</td>
+    </tr>
+    <tr>
+      <td>南美</td>
+      <td>林漿資本與獲利爆發</td>
+      <td><b>Copec Q3 淨利 +45.6% · CMPC $6.7 億升級 · Arauco $4.7 億售林</b></td>
+      <td>2026-11-21~24</td>
+      <td>南美三巨頭全面強化現金流與低成本優勢，Suzano 獲 BNDES 9,790 萬雷亞爾融資</td>
+    </tr>
+    <tr>
+      <td>歐洲</td>
+      <td>瑞典林地獨立上市</td>
+      <td><b>Stora Enso 發布 Bergslagets Skogar 分拆說明書</b></td>
+      <td>2026-11-23 公布</td>
+      <td>定於 12/15 股東臨時會表決並附 18 年供木合約；11/26 完成 Gruvön 鋸木廠談判</td>
+    </tr>
+    <tr>
+      <td>亞太 / 北美</td>
+      <td>永續紙包裝與組織升級</td>
+      <td><b>澳洲成立紙基包裝協會 · Boreal 推生物基無氟塗層</b></td>
+      <td>2026-11-24~26</td>
+      <td>加拿大 Paxle 擴紙袋廠；Graphic Packaging 延攬前 Sylvamo CEO 股價大漲 6.2%</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.4 關鍵能源、外匯與海運物流雷達</h3>
+<table>
+  <thead>
+    <tr>
+      <th>範疇</th>
+      <th>指標點位</th>
+      <th>最新報價 (USD為主)</th>
+      <th>趨勢變動</th>
+      <th>對造紙與包裝產業鏈之關鍵財務／營運意涵</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>地緣能源</b></td>
+      <td>國際布蘭特原油 (Brent)</td>
+      <td><b>$94.61 / 桶</b></td>
+      <td>+3.5% 急彈</td>
+      <td>11/25 沙國基礎設施遇襲與荷莫茲水雷傳聞加劇 11/29 OPEC+ 前夕緊張，單日彈 3.5%</td>
+    </tr>
+    <tr>
+      <td><b>地緣能源</b></td>
+      <td>紐約輕原油 (WTI)</td>
+      <td><b>$84.54 / 桶</b></td>
+      <td>+2.6% 反彈</td>
+      <td>輕原油彈升至 $84.54/桶，強化生物基無氟塗層取代石化 PE 淋膜之長期誘因</td>
+    </tr>
+    <tr>
+      <td><b>外匯</b></td>
+      <td>美元／新台幣 (USD/TWD)</td>
+      <td><b>33.100</b></td>
+      <td>貶值 0.05 元</td>
+      <td>台幣收於 33.100，持續放大台灣造紙四雄第四季外銷美元結匯紅利</td>
+    </tr>
+    <tr>
+      <td><b>外匯</b></td>
+      <td>美元／在岸人民幣 (USD/CNY)</td>
+      <td><b>6.6640</b></td>
+      <td>強勢平穩</td>
+      <td>在岸人民幣穩守 6.6640，太陽紙業南寧增資 10 億與裕同回購強化龍頭信心</td>
+    </tr>
+    <tr>
+      <td><b>外匯</b></td>
+      <td>歐元／美元 (EUR/USD)</td>
+      <td><b>1.0980</b></td>
+      <td>逼近 1.10</td>
+      <td>歐元走強至 1.0980，助力歐洲紙企 12 月重大分拆（DS Smith / Bergslagets Skogar）</td>
+    </tr>
+    <tr>
+      <td><b>外匯</b></td>
+      <td>美元／巴西雷亞爾 (USD/BRL)</td>
+      <td><b>5.9350</b></td>
+      <td>雷亞爾走弱</td>
+      <td>弱勢雷亞爾放大 CMPC Guaíba 降本 21% 與 Copec Q3 淨利 +45.6% 之美元優勢</td>
+    </tr>
+    <tr>
+      <td><b>海運</b></td>
+      <td>上海出口集裝箱運價 (SCFI)</td>
+      <td><b>3,465.00 點 (USD)</b></td>
+      <td>-1.1% 觀望</td>
+      <td>美線淡季緩跌靜待 12/1 歐地線 GRI 實效，預期 12 月中農曆年前備貨止跌</td>
+    </tr>
+    <tr>
+      <td><b>海運</b></td>
+      <td>波羅的海乾散貨指數 (BDI)</td>
+      <td><b>3,107 點</b></td>
+      <td>+7.2% 破三千</td>
+      <td>11/25 強勢衝破 3,100 創數月新高，華紙 11/25 再度警示海運與木片雙高成本</td>
+    </tr>
+    <tr>
+      <td><b>能源</b></td>
+      <td>台灣造紙汽電共生每噸蒸氣成本</td>
+      <td><b>NT$ 735 / 噸 (USD 22.2)</b></td>
+      <td>SRF 首破 50.2%</td>
+      <td>正隆工紙碳排年減 5.63% 超標，台廠 SRF 替代率首破五成大關穩鎖蒸氣 NT$735</td>
+    </tr>
+    <tr>
+      <td><b>能源</b></td>
+      <td>中國動力煤 (秦皇島 5500大卡)</td>
+      <td><b>USD 151.3 / 噸 (RMB 1,008)</b></td>
+      <td>守穩千元</td>
+      <td>供暖季支撐動力煤高位震盪於 1,008 元/噸，凸顯林漿電一體化紙廠護城河</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.5 食品級原紙、阻隔塗層與紙模塑原料雷達 (Food Grade &amp; Molded Fiber)</h3>
+<table>
+  <thead>
+    <tr>
+      <th>品類項目</th>
+      <th>規格與應用場景</th>
+      <th>最新報價 (USD為主/在地貨幣)</th>
+      <th>趨勢動態</th>
+      <th>產業意涵與下游供需</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>食品級塗佈白卡 (FBB)</b></td>
+      <td>230–350g 高抗水防油紙杯/紙盒紙</td>
+      <td><b>USD 595–605 / 噸 (RMB 3,950–4,030)</b></td>
+      <td>止跌企穩</td>
+      <td>11/26 闊葉漿漲至 4,640 元墊高白卡成本底線，平張白卡於四千元關卡止跌築底</td>
+    </tr>
+    <tr>
+      <td><b>無氟耐油防油原紙</b></td>
+      <td>40–60g KIT 8–9級 (漢堡紙/炸物袋)</td>
+      <td><b>USD 1,280–1,330 / 噸 (NT$ 42,350)</b></td>
+      <td>高成長賽道</td>
+      <td>全球 PFAS-Free 阻隔塗層市場 2026–2032 CAGR 達 9.7%，未漂白防油紙需求擴張</td>
+    </tr>
+    <tr>
+      <td><b>伸展牛皮紙袋紙</b></td>
+      <td>70–90g 高破裂 (手提購物袋/外帶SOS袋)</td>
+      <td><b>USD 880–910 / 噸 (NT$ 29,150)</b></td>
+      <td>北美擴產</td>
+      <td>加拿大 Paxle Group 11/24 擴建 Port Coquitlam 紙袋產線，黑五零售袋需求強勁</td>
+    </tr>
+    <tr>
+      <td><b>水性生物基阻隔塗劑</b></td>
+      <td>木質生物基 / 無氟矽氧烷塗層</td>
+      <td><b>USD 2,750–3,090 / 噸</b></td>
+      <td>技術突破</td>
+      <td>11/26 Boreal×Emulco 推出木質生物基塗層替代 PFAS，Wacker 拓無氟矽氧烷材料</td>
+    </tr>
+    <tr>
+      <td><b>漂白甘蔗渣/竹漿板</b></td>
+      <td>紙模塑餐盒與托盤核心原料纖維</td>
+      <td><b>USD 590–615 / 噸 (RMB 3,930–4,100)</b></td>
+      <td>旺季備料</td>
+      <td>農曆年前外銷備料＋澳洲成立紙基包裝協會，推升無氟非木漿板剛需</td>
+    </tr>
+    <tr>
+      <td><b>成品植纖模塑餐盒</b></td>
+      <td>850ml 無氟耐溫可降解外帶餐盒 (FOB)</td>
+      <td><b>USD 0.061–0.068 / 個</b></td>
+      <td>出口強韌</td>
+      <td>裕同科技完成回購並擬再斥 2–4 億回購，無氟植纖餐盒與醫藥 PPWR 紙盒高毛利</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- SECTION 3 -->
+<h2 id="s3">三、價格波動與趨勢圖表 (5 大專業 SVG)</h2>
+
+<!-- Chart 1 -->
+<figure class="chart">
+  <figcaption>圖 1 ｜ 11/26 生意社基準價止跌強彈：NBSK 彈至 4,867 元、BHKP 續漲至 4,640 元，港存連三降至 213.5 萬噸 (2026-11-27)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="30" x2="760" y2="30" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="80" x2="760" y2="80" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="130" x2="760" y2="130" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="180" x2="760" y2="180" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="210" x2="760" y2="210" stroke="var(--fg)"/>
+    <text x="50" y="35" font-size="11" text-anchor="end" fill="var(--muted)">5200</text>
+    <text x="50" y="85" font-size="11" text-anchor="end" fill="var(--muted)">4900</text>
+    <text x="50" y="135" font-size="11" text-anchor="end" fill="var(--muted)">4600</text>
+    <text x="50" y="185" font-size="11" text-anchor="end" fill="var(--muted)">4300</text>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,60 145,84 210,100 275,97 340,93 405,86 470,78 530,68 585,78 640,88 695,94 750,86"/>
+    <polyline fill="none" stroke="#d97706" stroke-width="3" points="80,140 145,153 210,165 275,168 340,166 405,159 470,152 530,143 585,137 640,133 695,128 750,123"/>
+    <rect x="740" y="86" width="18" height="37" fill="rgba(124,58,237,0.32)" rx="2"/>
+    <circle cx="750" cy="86" r="5" fill="#2563eb"/>
+    <text x="750" y="64" font-size="11" font-weight="800" text-anchor="end" fill="#2563eb">NBSK USD 730 (RMB 4,867 止跌反彈 · 港存 213.5萬噸)</text>
+    <circle cx="750" cy="123" r="5" fill="#d97706"/>
+    <text x="750" y="148" font-size="11" font-weight="800" text-anchor="end" fill="#d97706">BHKP USD 696 (RMB 4,640 連四週走揚 · APRIL 爭議)</text>
+    <text x="750" y="109" font-size="11" font-weight="800" text-anchor="end" fill="#7c3aed">Spread USD 34 (RMB 227)</text>
+    <text x="80" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">6月</text>
+    <text x="210" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">7月中</text>
+    <text x="340" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">8/21</text>
+    <text x="470" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">9/25</text>
+    <text x="530" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">10/30</text>
+    <text x="640" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="695" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/20</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/27 (W48)</text>
+  </svg>
+</figure>
+
+<!-- Chart 2 -->
+<figure class="chart">
+  <figcaption>圖 2 ｜ 北美箱板紙利差登 $845/ST 新高；IP 董事會正式核准分拆 DS Smith、放棄私募出售 (2026-11-27)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="30" x2="760" y2="30" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="90" x2="760" y2="90" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="150" x2="760" y2="150" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="210" x2="760" y2="210" stroke="var(--fg)"/>
+    <text x="50" y="35" font-size="11" text-anchor="end" fill="var(--muted)">$1000</text>
+    <text x="50" y="95" font-size="11" text-anchor="end" fill="var(--muted)">$700</text>
+    <text x="50" y="155" font-size="11" text-anchor="end" fill="var(--muted)">$350</text>
+    <polygon points="90,110 170,92 250,74 330,58 410,45 490,36 565,34 630,34 690,34 750,34 750,189 690,188 630,186 565,184 490,183 410,185 330,186 250,186 170,187 90,188" fill="rgba(37,99,235,0.12)"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3.5" points="90,110 170,92 250,74 330,58 410,45 490,36 565,34 630,34 690,34 750,34"/>
+    <polyline fill="none" stroke="#059669" stroke-width="3" points="90,188 170,187 250,186 330,186 410,185 490,183 565,184 630,186 690,188 750,189"/>
+    <circle cx="750" cy="34" r="5" fill="#2563eb"/>
+    <text x="750" y="22" font-size="11.5" font-weight="800" text-anchor="end" fill="#2563eb">Linerboard $975 (IP 11/23 正式拍板分拆 DS Smith · 減債$20億)</text>
+    <circle cx="750" cy="189" r="5" fill="#059669"/>
+    <text x="750" y="205" font-size="11" font-weight="700" text-anchor="end" fill="#059669">美廢 OCC $130/短噸築底</text>
+    <text x="480" y="102" font-size="12.5" font-weight="800" fill="#7c3aed">Raw Spread $845/ST 新高 · GPK 股價強彈 6.2%</text>
+    <text x="90" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="250" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">2026-06</text>
+    <text x="410" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">8/28</text>
+    <text x="565" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/06</text>
+    <text x="630" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="690" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/20</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/27 (W48)</text>
+  </svg>
+</figure>
+
+<!-- Chart 3 -->
+<figure class="chart">
+  <figcaption>圖 3 ｜ 全球資本重估與永續奪獎：Copec 淨利 +45.6%、山鷹復牌漲停、正隆與永豐餘奪 TCSA/BSI 大獎 (2026-11-27)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="120" x2="760" y2="120" stroke="var(--fg)" stroke-width="1.5"/>
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <text x="50" y="45" font-size="11" text-anchor="end" fill="var(--muted)">+50%</text>
+    <text x="50" y="125" font-size="11" text-anchor="end" fill="var(--muted)">0%</text>
+    <text x="50" y="205" font-size="11" text-anchor="end" fill="var(--muted)">-50%</text>
+    <polyline fill="none" stroke="#059669" stroke-width="3" points="90,115 215,104 340,92 465,80 590,66 680,58 750,47"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="90,108 215,100 340,90 465,84 590,78 680,72 750,68"/>
+    <polyline fill="none" stroke="#d97706" stroke-width="2.8" points="90,118 215,126 340,142 465,160 590,180 680,192 750,110"/>
+    <circle cx="750" cy="47" r="5" fill="#059669"/>
+    <text x="750" y="36" font-size="11" font-weight="800" text-anchor="end" fill="#059669">Copec Q3 淨利 +45.6% ($2.89億) · 太陽南寧增資 10 億</text>
+    <circle cx="750" cy="68" r="5" fill="#2563eb"/>
+    <text x="750" y="84" font-size="11" font-weight="800" text-anchor="end" fill="#2563eb">正隆碳排 -5.63% 奪 TCSA 雙獎 · 永豐餘獲 BSI 十強</text>
+    <circle cx="750" cy="110" r="5" fill="#d97706"/>
+    <text x="750" y="136" font-size="11" font-weight="800" text-anchor="end" fill="#d97706">山鷹獲 3.66 億白衣騎士要約 11/26 復牌漲停 (+10%)</text>
+    <text x="90" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q1</text>
+    <text x="215" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q2</text>
+    <text x="340" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q3</text>
+    <text x="465" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">10月</text>
+    <text x="590" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="680" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">11/20</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/27 (W48)</text>
+  </svg>
+</figure>
+
+<!-- Chart 4 -->
+<figure class="chart">
+  <figcaption>圖 4 ｜ 中國國廢探底 RMB 1,554 築底 vs. 全球無氟塗層 9.7% CAGR 與澳洲紙基協會成立 (2026-11-27)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="120" x2="760" y2="120" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--fg)"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,178 155,160 230,132 305,126 380,92 455,70 525,40 580,86 640,118 695,146 750,158"/>
+    <polyline fill="none" stroke="#7c3aed" stroke-width="3" points="80,190 155,180 230,162 305,148 380,136 455,115 525,54 580,46 640,38 695,32 750,28"/>
+    <circle cx="750" cy="158" r="5" fill="#2563eb"/>
+    <text x="750" y="178" font-size="11" font-weight="800" text-anchor="end" fill="#2563eb">生意社國廢探底 RMB 1,554 / 白卡築底 4,000 元</text>
+    <circle cx="750" cy="28" r="5" fill="#7c3aed"/>
+    <text x="750" y="21" font-size="11" font-weight="800" text-anchor="end" fill="#7c3aed">無氟塗層 CAGR 9.7% × Boreal 生物基 × 澳洲紙基協會</text>
+    <text x="80" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="230" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-06</text>
+    <text x="380" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-08</text>
+    <text x="525" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">10/30</text>
+    <text x="640" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="695" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">11/20</text>
+    <text x="750" y="220" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/27 (W48)</text>
+  </svg>
+</figure>
+
+<!-- Chart 5 -->
+<figure class="chart">
+  <figcaption>圖 5 ｜ 布蘭特原油受沙國襲擊急彈 3.5% 至 $94.61、BDI 衝破 3,107 點新高與台廠 SRF 首破 50.2% (2026-11-27)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="100" x2="760" y2="100" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="160" x2="760" y2="160" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--fg)"/>
+    <text x="50" y="45" font-size="11" text-anchor="end" fill="var(--muted)">$100</text>
+    <text x="50" y="105" font-size="11" text-anchor="end" fill="var(--muted)">$85</text>
+    <text x="50" y="165" font-size="11" text-anchor="end" fill="var(--muted)">$70</text>
+    <line x1="60" y1="149" x2="760" y2="149" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <text x="750" y="142" fill="#10b981" font-size="11" font-weight="800" text-anchor="end">台廠 SRF 替代率首破 50.2% · 穩鎖蒸氣成本 NT$735/噸</text>
+    <polyline fill="none" stroke="#ef4444" stroke-width="3" points="80,120 155,115 230,110 305,114 380,95 455,65 525,145 585,47 640,57 695,69 750,62"/>
+    <circle cx="750" cy="62" r="5" fill="#ef4444"/>
+    <text x="750" y="38" font-size="11" font-weight="800" text-anchor="end" fill="#ef4444">布蘭特原油 $94.61 (+3.5% 沙國遇襲 &amp; OPEC+前夕)</text>
+    <polyline fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="4,3" points="80,95 155,88 230,80 305,76 380,72 455,64 525,86 585,74 640,79 695,86 750,89"/>
+    <circle cx="750" cy="89" r="4.5" fill="#7c3aed"/>
+    <text x="750" y="106" font-size="11" font-weight="700" text-anchor="end" fill="#7c3aed">SCFI 3,465.00 · BDI 衝破 3,107 點創數月新高</text>
+    <text x="80" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="230" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-06</text>
+    <text x="380" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">8/17</text>
+    <text x="525" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">10/30</text>
+    <text x="640" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">11/13</text>
+    <text x="695" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">11/20</text>
+    <text x="750" y="220" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">11/27 (W48)</text>
+  </svg>
+</figure>
+
+<!-- Section 3.6 Forward Outlook -->
+<h3 id="s3-6">3.6 全鏈預測矩陣 Forward Outlook (能源 × 木漿 × 紙價)</h3>
+<div class="forecast-box">
+  <div class="forecast-grid">
+    <div class="forecast-card">
+      <div class="f-title">布蘭特原油 (Brent)</div>
+      <div class="f-val" style="color:var(--danger)">$94.61 / 桶</div>
+      <div class="f-desc">1M: $90–102 ｜ 3M: $85–97 ｜ 6M: $80–92<br><b>趨勢：地緣警訊偏多</b> · 沙國設施遇襲＋11/29 OPEC+ 會議推高風險溢價，油價重返強勢</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">中國進口針葉木漿 (NBSK)</div>
+      <div class="f-val" style="color:var(--c1)">USD 730 / 噸</div>
+      <div class="f-desc">1M: $730–760 ｜ 3M: $725–765 ｜ 6M: $705–745<br><b>趨勢：止跌轉強</b> · 11/26 強彈 +52 元、BDI 破 3,100 墊高木片運費、港存連三降</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">中國進口闊葉木漿 (BHKP)</div>
+      <div class="f-val" style="color:var(--c2)">USD 696 / 噸</div>
+      <div class="f-desc">1M: $695–730 ｜ 3M: $685–720 ｜ 6M: $655–695<br><b>趨勢：多頭延續</b> · APRIL 33.85 萬公頃許可爭議僵持，連四週走揚至 RMB 4,640</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">美國 11# 廢紙 (OCC)</div>
+      <div class="f-val" style="color:var(--c3)">USD 129–131 / 短噸</div>
+      <div class="f-desc">1M: $128–136 ｜ 3M: $130–142 ｜ 6M: $130–145<br><b>趨勢：築底反轉</b> · $130 築底完畢，12 月中起亞洲農曆春節前備貨將帶動回升</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">美國箱板紙 (Linerboard)</div>
+      <div class="f-val" style="color:var(--c4)">$975 / 短噸</div>
+      <div class="f-desc">1M: $970–985 ｜ 3M: $965–990 ｜ 6M: $955–990<br><b>趨勢：結構穩峰</b> · IP 正式拍板分拆 DS Smith 聚焦北美，GPK 等包裝股迎重估</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">食品級白卡 (FBB)</div>
+      <div class="f-val" style="color:var(--ok)">USD 600 / 噸</div>
+      <div class="f-desc">1M: $605–640 ｜ 3M: $620–660 ｜ 6M: $625–670<br><b>趨勢：四千築底回溫</b> · 闊葉漿漲至 4,640 元形成硬支撐，無氟食品卡春節訂單啟動</div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 4 -->
+<h2 id="s4">四、造紙原料動態：木漿與廢紙</h2>
+<p>11 月最後一週中國木漿現貨市場在連番供給衝擊與海運成本飆升下正式「止跌反彈」。在印尼政府撤銷 338,536 公頃森林許可後，金鷹集團 RGE 旗下 <b>PT RAPP 於 11 月 24 日公開聲明捍衛其合規營運</b>，但林地停業爭議短期難解，引發亞洲買家積極回補庫存。根據生意社 11 月 26 日最新監測，<b>中國進口針葉漿基準價單週反彈 52 元至 RMB 4,866.67/噸 (USD 730/噸)</b>，<b>進口闊葉漿基準價連四週上揚至 RMB 4,640/噸 (USD 696/噸)</b>，上期所主力 SP2701 同步回彈 38 元收 <b>RMB 4,648/噸 (USD 697/噸)</b>；主流港口紙漿庫存連三週去化降至 <b>213.5 萬噸</b>，長短纖價差維持極窄之 <b>RMB 227/噸 (USD 34/噸)</b>。</p>
+<p>南美木漿巨頭本週展現驚人的獲利與資本效率：智利 Arauco 母公司 <b>Empresas Copec 於 11 月 23 日公布 Q3 淨利暴增 45.6% 至 2.89 億美元</b>，並落實 Arauco 以 <b>4.7 億美元出售 5.9 萬公頃智利林地予加拿大 PSP 基金</b>（附長期木片供應合約）；<b>CMPC</b> 巴西 Guaíba 漿廠 <b>6.7 億美元現代化升級（二號線擴產 35 萬噸/年、一號線成本降 21%）</b>獲 Fordaq 等權威媒體廣泛印證；全球漿王 <b>Suzano</b> 亦於 11/24 獲巴西國開行 BNDES 核貸 9,790 萬雷亞爾投入 47 項林業與生質研發，並重申嚴守淨負債比低於 2.5 倍。此外，<b>BDI 乾散貨指數於 11/25 強勢衝破 3,100 點收 3,107 點</b>，華紙同日再度警示木片與海運雙高成本壓力。</p>
+<p>廢紙端呈現「探底築底」訊號：生意社 11 月下旬中國國廢基準價探底至 <b>RMB 1,554/噸 (USD 233/噸)</b>（東莞玖龍約 1,600 元、瓦楞原紙約 2,800 元），但隨山鷹國際 11/26 脫離立即退市危機且 12 月中農曆春節備貨將啟，殺跌動能已見衰竭。美西 OCC 11# FAS 築底於 <b>USD 130/短噸</b>（美東 $132/短噸），台灣本土廢紙到廠價平穩守於 <b>NT$4,100/噸 (USD 123.9/噸)</b>。</p>
+
+<!-- SECTION 5 -->
+<h2 id="s5">五、成品紙市場動態：工紙、文化紙與特種紙</h2>
+<p>歐美造紙與包裝巨頭本週完成多項年度級重磅決策。<b>11 月 23 日，International Paper (NYSE: IP) 董事會正式核准分拆歐洲 EMEA 包裝事業（原 DS Smith），正式放棄私募基金收購方案</b>，鎖定 <b>20 億美元減債目標</b>並規劃後續倫敦退市架構重整，將這場橫跨全年的併購分拆大戲推向 12 月 7 日最終落地。同週北美折疊紙盒龍頭 <b>Graphic Packaging</b> 宣布延攬具備 40 年造紙廠資歷的前 Sylvamo 執行長 Jean-Michel Ribiéras 加入董事會，激勵北美包裝族群於 11 月 25 日集體勁揚 6.2%；Resource Recycling 亦披露美國包裝紙進口激增下本土紙廠稼動依然繁忙。歐洲方面，<b>Stora Enso</b> 11/23 正式發布價值 98 億美元瑞典林地分拆（Bergslagets Skogar）股東說明書迎戰 12/15 股臨會，並於 11/26 完成 Gruvön 鋸木廠人力協商。</p>
+<p>中國造紙資本市場於 11 月 25–26 日迎來戲劇性大反轉：停牌 5 日、瀕臨面值退市的<b>山鷹國際 (600567.SH)</b> 於 11/25 晚間迎來同業「白衣騎士」——湖北金鳳凰紙業實際控制人<b>程俊</b>宣布以每股 <b>1.18 元（溢價約 28%）現金部分要約收購 5% 股份（最高斥資 3.66 億元人民幣）</b>，並明言即便退市仍將完成交割！受此強心針激勵，<b>山鷹國際 11/26 復牌開盤一字漲停收報 1.01 元</b>，暫時解除退市恐慌並引爆中國 A 股造紙板塊單日拉升 2.16%（岳陽林紙、山鷹漲停）。龍頭擴張腳步不停：<b>太陽紙業</b> 11/21 宣布對南寧全資子公司<b>增資 10 億元</b>加速廣西三大林漿紙一體化項目；包裝龍頭<b>裕同科技</b> 11/23 完成 0.57% 回購並於 11/24 再拋 2–4 億元回購計畫激勵員工，股價勁揚 5.04%。</p>
+<p>台灣造紙業以卓越減碳實績領跑亞太：<b>正隆 (1904)</b> 於 11/24–25 揭露工業用紙單位碳排強度年減高達 <b>5.63%</b> 超越目標，連續五年蟬聯 TCSA 台灣企業永續雙獎並奪淨零產業競爭力獎；<b>永豐餘 (1907)</b> 暨旗下永豐實於 11/24 勇奪 BSI 永續深耕特優及跨產業「淨零企業競爭力十強」，帶動台灣造紙廠整體 SRF 生質能替代率歷史性突破 <b>50.2%</b>，將蒸氣成本穩鎖 NT$735/噸抵禦沙國遇襲引發之 $94.61 油價反彈。</p>
+
+<!-- SECTION 6 -->
+<h2 id="s6">六、【特別專欄】全球與台灣食品包裝產業洞察（紙袋 · 紙杯 · 紙模塑 · 折疊盒）</h2>
+
+<h3>6.1 🇹🇼 台灣市場縱深焦點：正隆與永豐餘奪 ESG 大獎、SRF 首破 50.2% 領跑無氟食包</h3>
+<ul>
+  <li><b>正隆碳排強度年減 5.63% 蟬聯 TCSA 雙獎 × 永豐餘/永豐實奪 BSI 淨零十強</b>：11/24–25 台灣雙雄獲得權威永續認證，大幅增強接軌歐盟 EUDR（倒數 33 天）與跨國餐飲品牌 Scope 3 減碳採購之議價力；花蓮環保局同週持續強化華紙異味監測升級。</li>
+  <li><b>台灣 SRF 替代率首破 50.2% 鎖定蒸氣 NT$735，對沖 $94.6 原油與 BDI 破三千衝擊</b>：為台灣本土 80 億個紙容器與無氟防油紙加工鏈構築極難複製的低碳能源成本護城河。</li>
+</ul>
+<h3>6.2 🇨🇳 中國市場掃描：裕同科技拋 2–4 億回購、太陽南寧增資 10 億布局綠色包材</h3>
+<ul>
+  <li><b>裕同科技完成前期回購再推 2–4 億元回購計畫，強化高階消費與植纖包材布局</b>：11/23–24 裕同股價大漲 5.04%，彰顯資本市場對中國高階精品紙盒與無氟紙模塑出海龍頭之高度認可。</li>
+  <li><b>太陽紙業增資南寧 10 億元，三大擴產項目強化食品卡與特種紙一體化優勢</b>：面對平張白卡於 RMB 4,000 元築底，太陽紙業憑廣西林漿紙基地強化成本領導地位。</li>
+</ul>
+<h3>6.3 🇯🇵 日本市場掃描：PFAS-Free 阻隔塗層市場 CAGR 達 9.7%，未漂白防油紙崛起</h3>
+<ul>
+  <li><b>日本 11/25 產業報告指出 2026–2032 全球 PFAS-Free 阻隔塗層年複合成長率高達 9.7%</b>：驗證歐盟 PFHxA 生效滿 40 天後，全球無氟防油塗層已由政策被迫替代轉入高速商業放量期；未漂白防油紙（Unbleached Greaseproof）亦成烘焙與外帶新寵。</li>
+</ul>
+<h3>6.4 🇺🇸/🇨🇦 北美市場掃描：加拿大 Paxle 擴建紙袋廠、Boreal×Emulco 推生物基塗層</h3>
+<ul>
+  <li><b>加拿大 Paxle Group 11/24 宣布擴建不列顛哥倫比亞省 Port Coquitlam 紙袋製造產能</b>：搶攻北美黑色星期五與超市去塑化帶動之高強度 SOS 牛皮紙袋長期缺口。</li>
+  <li><b>芬蘭 Boreal Bioproducts × Emulco 11/26 推木質生物基阻隔塗層、Wacker 拓無氟矽氧烷</b>：歐洲與北美特用化學巨頭同步端出無氟新配方，加速淘汰傳統氟化防油劑與 PE 塑膠淋膜。</li>
+</ul>
+<h3>6.5 🇳🇿/🇦🇺 紐澳市場掃描：澳洲 11/25 正式成立國家級「紙基包裝產業協會」</h3>
+<ul>
+  <li><b>澳洲啟動全國性紙基包裝產業組織 (Australian Paper-Based Packaging Industry Body)</b>：11/25 正式整合澳洲紙業、紙袋、紙盒與模塑纖維業者，強化政府減塑立法溝通與消費者回收教育，長期拉動紐澳紙包裝滲透率。</li>
+</ul>
+<h3>6.6 🌏 東南亞市場掃描：APRIL 撤照爭議延燒、印尼漿紙合規迎 EUDR 終極大考</h3>
+<ul>
+  <li><b>PT RAPP 11/24 公開為營運辯護，東協食品包裝買家加速雙軌溯源佈局</b>：距歐盟 EUDR 強制執行僅剩最後 33 天，東南亞食品容器代工廠加速導入雙源認證木漿以確保 2027 輸歐無虞。</li>
+</ul>
+
+<!-- SECTION 7 -->
+<h2 id="s7">七、企業動態與跨國布局</h2>
+<ul>
+  <li><b>International Paper (IP) 與 Graphic Packaging (GPK)</b>：IP 董事會 11/23 正式核准分拆 DS Smith 並放棄出售，目標減債 $20 億；GPK 延攬前 Sylvamo CEO 入董，股價 11/25 強彈 6.2%。</li>
+  <li><b>山鷹國際 (600567.SH) 與 太陽紙業 / 裕同科技</b>：山鷹獲程俊 3.66 億溢價 28% 要約解圍，11/26 復牌漲停引爆造紙股 +2.16%；太陽南寧增資 10 億；裕同再拋 2–4 億回購。</li>
+  <li><b>Empresas Copec (Arauco) / CMPC / Suzano</b>：Copec Q3 淨利暴增 45.6% 至 $2.89 億、Arauco $4.7 億售林予 PSP；CMPC Guaíba $6.7 億升級竣工；Suzano 獲 BNDES 9,790 萬雷亞爾融資。</li>
+  <li><b>APRIL Group / PT RAPP (印尼金鷹)</b>：11/24 公開聲明捍衛 33.85 萬公頃林地合規營運，但短期停業爭議仍推升亞洲短纖報價。</li>
+  <li><b>Stora Enso (HLSE: STERV)</b>：11/23 發布 Bergslagets Skogar 瑞典林地分拆說明書（12/15 股臨會表決），11/26 完成 Gruvön 鋸木廠勞資談判。</li>
+  <li><b>正隆 (1904)、永豐餘 (1907) 與 華紙 (1905)</b>：正隆連五年奪 TCSA 雙獎（碳排強度 -5.63%）；永豐餘/永豐實奪 BSI 淨零十強；華紙因應高木片與海運成本強化控產。</li>
+</ul>
+
+<!-- SECTION 8 -->
+<h2 id="s8">八、高階採購與戰略決策矩陣</h2>
+<table>
+  <thead>
+    <tr>
+      <th>品類領域</th>
+      <th>市場訊號與情報來源</th>
+      <th>核心研判</th>
+      <th>高階採購戰略建議</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>木漿原料（NBSK / BHKP）</b></td>
+      <td>11/26 生意社 NBSK 反彈至 4,867 元、BHKP 連四漲至 4,640 元；BDI 破 3,107 點</td>
+      <td>印尼 APRIL 爭議＋散裝船暴漲＋港口連三降已正式逆轉漿價跌勢</td>
+      <td><b>立即鎖定 2027 Q1 70% 核心針闊葉漿長約</b>：趁長短纖價差仍在 227 元低位時提高長纖配比。</td>
+    </tr>
+    <tr>
+      <td><b>工業用紙與廢紙原料</b></td>
+      <td>中國國廢探底 1,554 元；山鷹 11/26 復牌漲停解除倒閉恐慌；美廢 $130 築底</td>
+      <td>中國廢紙與工紙已觸及週期底部，12 月中農曆年前備貨料開啟反彈</td>
+      <td><b>逢低分批回補 12 月至明年 1 月工紙與廢紙安全庫存</b>：把握 $130 美廢與 NT$4,100 台廢低檔窗口。</td>
+    </tr>
+    <tr>
+      <td><b>地緣能源與散裝船運</b></td>
+      <td>布蘭特原油受沙國遇襲急彈 3.5% 至 $94.61；BDI 衝破 3,107 點新高</td>
+      <td>11/29 OPEC+ 會議與中東局勢恐再推高能源及木片散裝運費</td>
+      <td><b>提前鎖定 Q1 化工助劑價格並強化 SRF 生質能（>50%）與近洋木片船期長約</b>。</td>
+    </tr>
+    <tr>
+      <td><b>無氟阻隔塗層與食品包材</b></td>
+      <td>無氟塗層 9.7% CAGR；Boreal×Emulco 推木質生物基塗層；澳洲成立紙基協會</td>
+      <td>技術突破降低無氟成本門檻，歐澳亞多國法規推升長期剛需</td>
+      <td><b>啟動第二代木質生物基/無氟矽氧烷塗層送樣驗證</b>，鎖定 2027 歐盟與紐澳 QSR 標案。</td>
+    </tr>
+    <tr>
+      <td><b>EUDR 與台灣碳費終極合規</b></td>
+      <td>歐盟 EUDR 僅剩 33 天；台灣 2026 碳費倒數 35 天；APRIL 撤照警鐘</td>
+      <td>12 月中起裝船輸歐原生纖維產品將直面 EUDR 邊境實質查核</td>
+      <td><b>12/10 前完成全數輸歐訂單 DDS 系統登錄與自主減量計畫送件</b>，確保零扣關、享優惠碳費。</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- SECTION 9 -->
+<h2 id="s9">九、全球法規與永續發展</h2>
+<ul>
+  <li><b>歐盟 EUDR 森林砍伐法規進入最後 33 天終極倒數 (2026-12-30 強制生效)</b>：印尼 APRIL 33.85 萬公頃許可遭撤爭議持續延燒，歐盟進口商要求 12 月裝船之木漿與獨立販售紙盒/紙袋 100% 附載地塊級 GPS 多邊形 DDS 編號。</li>
+  <li><b>歐盟 PPWR 實施第 107 天：醫藥與消費包裝合規推高 2026 成本與高階紙需求</b>：11/24 Packaging Gateway 深度剖析 PPWR 對歐盟醫藥與食品包裝定價之結構推力，帶動可回收單一材質紙盒溢價。</li>
+  <li><b>歐盟 PFHxA 禁令生效第 40 天：生物基無氟技術全面進入商轉爆發期</b>：11/25–26 Boreal×Emulco 生物基阻隔塗層與 Wacker 無氟矽氧烷相繼問世，日本報告確認全球無氟阻隔塗層市場將以 9.7% CAGR 擴張至 2032 年。</li>
+  <li><b>澳洲 11/25 成立國家級紙基包裝產業協會</b>：結合 APCO 2026 減塑目標與中國 GB 4806.10（實施第 86 天），亞太主要消費市場全面形成「以紙代塑」政策聯盟。</li>
+  <li><b>台灣 2026 碳費最後 35 天倒數：正隆與永豐餘以實績領跑</b>：正隆工紙碳排強度年減 5.63% 超標、永豐餘獲 BSI 淨零十強，全產業 SRF 替代率首破 50.2% 穩鎖蒸氣 NT$735 並直取 2027 優惠費率。</li>
+</ul>
+
+<!-- SECTION 10 -->
+<h2 id="s10">十、對台灣產業的策略意涵</h2>
+<ol style="margin-left:20px; line-height:1.75; font-size:14.5px;">
+  <li><b>台廠 SRF 首破 50.2%＋TCSA/BSI 雙料奪獎，將碳費危機轉化為出口歐美之綠色護城河</b>：在沙國設施遇襲推升原油至 $94.61 且 BDI 破 3,100 點之際，正隆（碳排 -5.63%）與永豐餘（BSI 淨零十強）不僅穩鎖蒸氣成本 NT$735，更成為歐洲跨國品牌滿足 PPWR 與 EUDR 之首選供應商。</li>
+  <li><b>中國漿價止跌反彈（NBSK 4,867 / BHKP 4,640）＋山鷹解圍，兩岸紙業 Q4 尾盤迎景氣築底反轉</b>：山鷹獲同業白衣騎士解圍化解中國工紙系統性拋售風險，疊加印尼撤照與 BDI 破三千推升漿價反彈，預期 12 月起華紙文化/特種紙與台廠工紙將迎來農曆年前補庫與報價修復契機。</li>
+  <li><b>澳洲成立紙基協會＋無氟塗層 9.7% CAGR：台灣食品包裝廠應同步拓展紐澳與北美市場</b>：隨澳洲強化紙基包裝政策且加拿大 Paxle 擴建紙袋產能，台灣無氟防油紙、華紙益利疊及紙杯紙盒廠應趁台幣 33.10 匯率優勢，積極切入紐澳與北美連鎖餐飲供應鏈。</li>
+</ol>
+
+<!-- SECTION 11 -->
+<h2 id="s11">十一、傳導鏈觀察</h2>
+<ul>
+  <li><b>沙國遇襲 ＋ BDI 破 3,107 ＋ APRIL 爭議 ➔ 成本與供給共振 ➔ 中國漿價止跌強彈傳導</b>：油價單日彈 3.5% 至 $94.61 ＋ 乾散貨破三千推高木片運費 ＋ 印尼短纖停業僵持 ➔ 推升 11/26 生意社 NBSK 彈至 4,867 元、BHKP 連四漲至 4,640 元 ➔ 正式封殺白卡與文化紙下檔空間。</li>
+  <li><b>白衣騎士 3.66 億救山鷹 ＋ 太陽增資 10 億 ➔ 中國工紙信用止血 ➔ 國廢 1,554 元築底傳導</b>：湖北金鳳凰實控人溢價 28% 要約解除山鷹立即退市危機 ➔ 11/26 造紙板塊急拉 2.16% ➔ 穩定市場信心並為 12 月中農曆年前補庫反彈奠基。</li>
+  <li><b>歐美巨頭分拆定案 ➔ IP 分拆 DS Smith ＋ Stora Enso 分拆林地 ➔ 全球包裝估值重塑傳導</b>：IP 11/23 正式放棄出售轉向獨立分拆減債 $20 億 ＋ Stora Enso 發布 $98 億林地分拆書 ➔ 驅動北美與北歐龍頭回歸純粹高回報業務，引爆 GPK 等包裝股反彈 6.2%。</li>
+</ul>
+
+<!-- SECTION 12 -->
+<h2 id="s12">十二、重要行程日曆 Key Milestones</h2>
+<table>
+  <thead>
+    <tr>
+      <th>日期</th>
+      <th>事件與法規里程碑</th>
+      <th>影響範疇與因應對策</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>2026-11-21</b></td>
+      <td><b>太陽紙業南寧增資 10 億元 & CMPC Guaíba $6.7 億升級全面竣工</b></td>
+      <td>太陽加速廣西三大項目；CMPC 巴西線增產 35 萬噸、一號線降本 21%</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-23</b></td>
+      <td><b>IP 董事會正式核准分拆 DS Smith & Copec Q3 淨利暴增 45.6%</b></td>
+      <td>IP 放棄私募出售鎖定 $20 億減債；Stora Enso 發布瑞典林地分拆說明書</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-24</b></td>
+      <td><b>Arauco $4.7 億售智利林地 & PT RAPP 捍衛營運 & 永豐餘獲 BSI 大獎</b></td>
+      <td>Suzano 獲 BNDES 融資；裕同拋 2–4 億回購；加拿大 Paxle 擴紙袋廠</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-25</b></td>
+      <td><b>BDI 衝破 3,107 點 · 布蘭特彈 3.5% 至 $94.61 · 山鷹白衣騎士公告</b></td>
+      <td>正隆連五年奪 TCSA 雙獎；澳洲成立國家紙基包裝協會；GPK 股價大漲 6.2%</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-26</b></td>
+      <td><b>山鷹國際復牌一字漲停 & 生意社針闊漿雙雙反彈 (4,867 / 4,640)</b></td>
+      <td>A 股造紙板塊急拉 2.16%；Boreal×Emulco 發表木質生物基無氟阻隔塗層</td>
+    </tr>
+    <tr>
+      <td><b>2026-11-29</b></td>
+      <td><b>OPEC+ 部長級產量決策會議登場</b></td>
+      <td>中東設施遇襲後市場緊盯減產延續與油價是否重測 $100 大關</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-01</b></td>
+      <td><b>四大海運聯盟歐地航線運價調漲 (GRI) 生效</b></td>
+      <td>檢驗 SCFI 3,465 點能否止跌回穩，牽動亞洲輸歐紙品運費</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-07</b></td>
+      <td><b>International Paper 目標完成 DS Smith plc 獨立分拆上市</b></td>
+      <td>歐洲包裝巨頭獨立登陸倫敦/紐交所，IP 專注北美高利差核心</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-15</b></td>
+      <td><b>Stora Enso 股東臨時會表決分拆 $98 億瑞典林地事業</b></td>
+      <td>Bergslagets Skogar 獨立上市最後決議，鎖定 18 年供木合約</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-30</b></td>
+      <td><b>歐盟 EUDR 森林砍伐法規強制執行 (最後 33 天) & 2027-01-01 台灣碳費開徵 (最後 35 天)</b></td>
+      <td>全球木漿與獨立紙包裝迎來終極零毀林與碳定價雙重合規時代</td>
+    </tr>
+  </tbody>
+</table>
+
+<footer>
+  <b>產出時間</b>：2026-11-27 ｜ <b>系統版本</b>：Paperluz Engine v16.4 (IP拍板分拆與山鷹白衣騎士解圍特輯) ｜ <b>發行機構</b>：光網資訊 Luznet ∕ Paperluz 產業情報
+</footer>
+
+</div>
+</body>
+</html>

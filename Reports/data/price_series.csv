@@ -152,8 +152,6 @@ REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,count
 REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-09-11,2026-09-02,9.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第9天，無氟水性阻隔塗層白卡替代加速
 REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-09-11,2026-10-18,37.0,,,-7.0,days_left,ECHA,https://echa.europa.eu/,high,歐盟PFHxA禁用倒數37天，食品包裝防油劑全面汰換
 REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-09-11,2026-12-30,110.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,EUDR法規強制執行倒數110天，跨國漿紙企業加速地塊級GPS盡職調查 (DDS)
-
-
 CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價 (NBSK),CN,NBSK,spot,CNY,tonne,W,2026-09-18,2026-W38,4900.0,4860.0,4930.0,10.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,雙節備貨進入尾聲，進口針葉漿現貨穩於4900元/噸(約$690/MT)
 CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價 (BHKP),CN,BHKP,spot,CNY,tonne,W,2026-09-18,2026-W38,4445.0,4410.0,4480.0,5.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano提價落地支撐，進口闊葉漿均價堅挺於4445元/噸(約$626/MT)
 SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-09-18,2026-09-18,4828.0,,,18.0,cny_dod,上期所,https://www.shfe.com.cn/,high,期現基差緊扣+72元，節前多頭資金部位平穩整固
@@ -172,7 +170,6 @@ REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,count
 REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-09-18,2026-09-02,16.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第16天，造紙無氟水性塗層替代訂單加速放量
 REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-09-18,2026-10-18,30.0,,,-7.0,days_left,ECHA,https://echa.europa.eu/,high,歐盟PFHxA禁用倒數進入最後30天(1個月)，食品防油紙無氟替換進入最後衝刺
 REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-09-18,2026-12-30,103.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,EUDR法規強制執行倒數103天，跨國漿紙企業加速地塊級GPS盡職調查(DDS)
-
 CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價 (NBSK),CN,NBSK,spot,CNY,tonne,W,2026-09-25,2026-W39,4915.0,4880.0,4950.0,15.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,節前最後備貨拉抬，港口庫存連11週去化至208.6萬噸，現貨微升至4915元/噸(約$692/MT)
 CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價 (BHKP),CN,BHKP,spot,CNY,tonne,W,2026-09-25,2026-W39,4455.0,4420.0,4490.0,10.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano提價完全落地，文化與生活紙廠剛需穩健，進口闊葉漿堅挺於4455元/噸(約$627/MT)
 SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-09-25,2026-09-25,4845.0,,,17.0,cny_dod,上期所,https://www.shfe.com.cn/,high,基差收斂至+70元(+USD 10)，多頭持倉平穩換月收於4845元/噸
@@ -191,7 +188,6 @@ REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,count
 REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-09-25,2026-09-02,23.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第23天，造紙無氟水性塗層替代訂單全面放量
 REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-09-25,2026-10-18,23.0,,,-7.0,days_left,ECHA,https://echa.europa.eu/,high,歐盟PFHxA禁用倒數進入最後23天，食品防油紙無氟替換進入最後衝刺階段
 REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-09-25,2026-12-30,96.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,EUDR法規強制執行倒數96天，跨國漿紙企業加速地塊級GPS盡職調查(DDS)
-
 CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價 (NBSK),CN,NBSK,spot,CNY,tonne,W,2026-10-02,2026-W40,4925.0,4890.0,4960.0,10.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,節前最後備貨拉升，港口庫存連12週去化至207.2萬噸，現貨微升至4925元/噸(約$694/MT)
 CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價 (BHKP),CN,BHKP,spot,CNY,tonne,W,2026-10-02,2026-W40,4460.0,4425.0,4495.0,5.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano 10月提價函再釋挺價信號，文化與生活紙廠剛需穩健，現貨堅挺於4460元/噸(約$628/MT)
 SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-10-02,2026-10-02,4860.0,,,15.0,cny_dod,上期所,https://www.shfe.com.cn/,high,基差收斂至+65元(+USD 9)，多頭部位平穩整固跨入十月收於4860元/噸
@@ -210,7 +206,6 @@ REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,count
 REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-10-02,2026-09-02,30.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施滿30天(滿月)，造紙無氟水性塗層替代率突破55%
 REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-10-02,2026-10-18,16.0,,,-7.0,days_left,ECHA,https://echa.europa.eu/,high,歐盟PFHxA禁用倒數進入最後16天，食品防油紙無氟替換進入最後通牒清庫週
 REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-10-02,2026-12-30,89.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,EUDR法規強制執行倒數89天(破90天大關)，跨國漿紙企業加速地塊級GPS盡職調查(DDS)
-
 CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價 (NBSK),CN,NBSK,spot,CNY,tonne,W,2026-10-09,2026-W41,4930.0,4895.0,4965.0,5.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,十月長假後開盤持穩微升，港口庫存連13週去化至206.5萬噸，現貨堅挺於4930元/噸(約$693/MT)
 CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價 (BHKP),CN,BHKP,spot,CNY,tonne,W,2026-10-09,2026-W41,4465.0,4430.0,4500.0,5.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano 10月提價函支撐但受新產能壓制(Barclays下調UPM評級)，文化與生活紙廠剛需穩健，現貨於4465元/噸(約$627/MT)
 SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-10-09,2026-10-09,4865.0,,,5.0,cny_dod,上期所,https://www.shfe.com.cn/,high,基差收斂至+65元(+USD 9)，多頭部位於十月長假後平穩整固收於4865元/噸
@@ -229,7 +224,6 @@ REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,count
 REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-10-09,2026-09-02,37.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第37天，造紙無氟水性塗層替代率突破56%
 REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-10-09,2026-10-18,9.0,,,-7.0,days_left,ECHA,https://echa.europa.eu/,high,歐盟PFHxA禁用倒數進入最後9天(個位數最後通牒)，食品防油紙無氟替換進入最後生死線
 REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-10-09,2026-12-30,82.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,EUDR法規強制執行倒數82天，跨國漿紙企業加速地塊級GPS盡職調查(DDS)
-
 CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價 (NBSK),CN,NBSK,spot,CNY,tonne,W,2026-10-16,2026-W42,4935.0,4900.0,4970.0,5.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,雙十一電商與秋節印務備貨推進，港口庫存連14週去化至205.2萬噸，現貨堅挺於4935元/噸(約$694/MT)
 CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價 (BHKP),CN,BHKP,spot,CNY,tonne,W,2026-10-16,2026-W42,4470.0,4435.0,4505.0,5.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano 10月提價與UPM芬蘭Pietarsaari漿廠減產停機支撐，現貨穩於4470元/噸(約$628/MT)
 SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-10-16,2026-10-16,4872.0,,,7.0,cny_dod,上期所,https://www.shfe.com.cn/,high,基差緊扣在+63元(+USD 9)，Q4旺季補庫買盤支撐主力合約收於4872元/噸
@@ -248,7 +242,6 @@ REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,count
 REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-10-16,2026-09-02,44.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第44天，造紙無氟水性塗層替代率突破57%
 REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-10-16,2026-10-18,2.0,,,-7.0,days_left,ECHA,https://echa.europa.eu/,high,歐盟PFHxA禁用倒數最後2天(48小時終極生效線)，疊加美國緬因州起訴Huhtamaki與Sappi排氟污染
 REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-10-16,2026-12-30,75.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,EUDR法規強制執行倒數75天，跨國漿紙企業加速地塊級GPS盡職調查(DDS)
-
 CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價(NBSK),CN,NBSK,spot,CNY,tonne,W,2026-10-23,2026-W43,4940.0,4900.0,4970.0,5.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,雙十一備貨進入實質拉動，港口庫存連15週去化至204.0萬噸，現貨微升至4940元(USD 695/MT)
 CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價(BHKP),CN,BHKP,spot,CNY,tonne,W,2026-10-23,2026-W43,4475.0,4440.0,4510.0,5.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano 10月提價完全落地，UPM芬蘭廠減產支撐短纖底部紮實，現貨穩於4475元(USD 629/MT)
 SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-10-23,2026-10-23,4878.0,,,6.0,cny_dod,上期所,https://www.shfe.com.cn/,high,基差微斂至+62元(+USD 8)，Q4旺季買盤推升期貨主力收於4878元
@@ -272,7 +265,6 @@ REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效狀況,EU,REGULATION,effective,D
 REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,countdown,DAY,days,D,2026-10-23,2026-10-23,72.0,,,7.0,days_active,EUR-Lex,https://eur-lex.europa.eu/,high,歐盟PPWR強制實施第72天，各國海關邊境嚴查總氟含量與DfR可回收性設計
 REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-10-23,2026-09-02,51.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第51天，中國外賣紙袋與無氟水性塗層滲透率達58.5%
 REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-10-23,2026-12-30,68.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,歐盟EUDR森林砍伐法規倒數68天，跨國漿紙廠加速地塊級GPS盡職調查(DDS)聲明
-
 CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價(NBSK),CN,NBSK,spot,CNY,tonne,W,2026-10-30,2026-W44,4960.0,4920.0,4990.0,20.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,港口庫存連16週去化至201.8萬噸，Suzano宣告11月歐美再漲$50帶動針葉漿站上700美元(4960元)
 CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價(BHKP),CN,BHKP,spot,CNY,tonne,W,2026-10-30,2026-W44,4490.0,4455.0,4525.0,15.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano宣告11月歐美再漲$50/噸(歐洲牌價升至$1410)，亞洲短纖現貨墊高至4490元(USD 632/MT)
 EU_BHKP_SUZANO_LIST_USD,Suzano歐洲闊葉漿牌價,EU,BHKP,producer_list,USD,tonne,M,2026-10-30,2026-11,1410.0,,,50.0,usd_mom,Suzano/Fastmarkets,https://www.fastmarkets.com/,high,"Suzano宣告11月歐美闊葉漿再調漲+$50/噸，歐洲參考牌價推升至$1,410/噸"
@@ -298,3 +290,104 @@ REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效狀況,EU,REGULATION,effective,D
 REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,countdown,DAY,days,D,2026-10-30,2026-10-30,79.0,,,7.0,days_active,EUR-Lex,https://eur-lex.europa.eu/,high,歐盟PPWR強制實施第79天，邊境嚴查總氟含量與DfR可回收性設計
 REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-10-30,2026-09-02,58.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第58天，中國無氟水性阻隔紙袋滲透率逼近60%
 REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-10-30,2026-12-30,61.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,歐盟EUDR森林砍伐法規倒數61天，11-12月裝船輸歐漿紙須附地塊級GPS盡職調查(DDS)聲明
+CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價(NBSK),CN,NBSK,spot,CNY,tonne,W,2026-11-06,2026-W45,4910.0,4870.0,4950.0,-50.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,港口季節性到貨累庫壓抑長纖現貨回調至4910元(USD 736/MT)，Arauco 11月外盤報680美元持穩
+CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價(BHKP),CN,BHKP,spot,CNY,tonne,W,2026-11-06,2026-W45,4530.0,4490.0,4570.0,40.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano 11/1歐美再漲$50生效推升短纖挺價至4530元(USD 679/MT)，表現顯著抗跌
+EU_BHKP_SUZANO_LIST_USD,Suzano歐洲闊葉漿牌價,EU,BHKP,producer_list,USD,tonne,M,2026-11-06,2026-11,1410.0,,,50.0,usd_mom,Suzano/PULPAPERnews,https://www.pulpapernews.com/,high,"Suzano 11月歐美闊葉漿+$50/噸正式生效，歐洲參考牌價站上$1,410/噸；Q3併表Arbex營收年增36%"
+SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-11-06,2026-11-06,4760.0,,,-145.0,cny_wow,上期所,https://www.shfe.com.cn/,high,主力移倉SP2701合約受高庫存與弱需求壓制回測4760元(USD 713/MT)
+CN_PULP_PORT_INV_MAIN,中國主流港口紙漿樣本庫存,CN,PULP,inventory,KT,萬噸,W,2026-11-06,2026-W45,223.5,,,21.7,kt_wow,隆眾資訊/卓創資訊,https://www.oilchem.net/,high,11月初南美與北歐船貨集中抵港，主流港口庫存回升至223.5萬噸高檔區間
+SPREAD_BSKP_BHKP,長短纖現貨價差(針葉-闊葉),CN,PULP_SPREAD,spread,CNY,tonne,W,2026-11-06,2026-W45,380.0,,,-90.0,cny_wow,Paperluz計算,https://paperluz.internal/data,high,闊葉強、針葉弱使長短纖價差急縮至380元/噸(USD 57/MT)，Mercer啟動$12.75億債轉股重組
+SPREAD_LINER_OCC,美國箱板紙與OCC原料價差,US,PAPER_SPREAD,spread,USD,short_ton,M,2026-11-06,2026-11,840.0,,,1.0,usd_wow,Packaging Dive/Fastmarkets,https://www.packagingdive.com/,high,北美箱板紙穩守$975/短噸，惟11/4驚爆DOJ向IP/SW/PCA/Cascades發出刑事反壟斷大陪審團傳票
+US_LINERBOARD_SPOT,美國箱板紙現貨基準價,US,CONTAINERBOARD,spot,USD,short_ton,M,2026-11-06,2026-11,975.0,,,0.0,usd_mom,Fastmarkets RISI,https://www.packagingdive.com/,high,Fastmarkets確認10-11月箱板紙現貨持平於$975/短噸(YTD累計+$170)；IP倫敦資本日揭曉DS Smith分拆
+FASTMARKETS_US_OCC,美國 11 號廢紙 (OCC) 出口美西 FAS,US,OCC,EXPORT_FAS,USD,美元/短噸,W,2026-11-06,2026-W45,135.0,134.0,136.0,-1.0,usd_wow,Fastmarkets RISI,https://www.fastmarkets.com/,high,美西FAS小幅回軟至135美元/短噸，亞洲紙廠高庫存採購轉趨謹慎
+US_OCC11_EXP_NYNJ,美國11號OCC出口價紐約紐澤西FAS,US,OCC,export_fas,USD,short_ton,W,2026-11-06,2026-11-06,137.0,136.0,138.0,-1.0,usd_wow,Fastmarkets,https://www.fastmarkets.com/,high,美東FAS微調至137美元/短噸
+CN_OCC_BENCHMARK_CNY,中國國內廢紙到廠價基準價,CN,OCC,spot,CNY,tonne,D,2026-11-06,2026-W45,1860.0,,,-190.0,cny_wow,生意社/紙業網,https://www.100ppi.com/,high,雙十一包裝交貨潮進入尾聲且山鷹Q3虧損4.6億，國廢收購價高位回吐至1860元(USD 279/MT)
+GLOBAL_ICE_BRENT,倫敦布蘭特原油期貨(Brent Crude),GLOBAL,CRUDE_OIL,futures_close,USD,barrel,D,2026-11-06,2026-11-06,98.32,,,24.52,usd_wow,ICE,https://www.theice.com/,high,中東荷莫茲海峽油輪緊張重燃推升原油逼近百元大關收$98.32/桶，王子控股因此大砍全年營益預期25%
+GLOBAL_NYMEX_WTI,紐約輕原油期貨(WTI Crude),GLOBAL,CRUDE_OIL,futures_close,USD,barrel,D,2026-11-06,2026-11-06,86.8,,,16.7,usd_wow,NYMEX,https://www.cmegroup.com/,high,輕原油彈升至$86.80/桶，石化PE淋膜與造紙助劑成本壓力重現
+SCFI_INDEX,上海出口集裝箱運價指數(SCFI 綜合),CN,FREIGHT_CONTAINER,index,USD,point,W,2026-11-06,2026-W45,3633.45,,,-53.9,pt_wow,上海航運交易所,https://www.sse.net.cn/,high,歐美節前集中出貨潮近尾聲，SCFI結束連四漲回跌1.46%至3633.45點
+GLOBAL_BALTIC_BDI,波羅的海乾散貨指數(BDI 綜合),GLOBAL,FREIGHT_BULK,index,USD,point,D,2026-11-06,2026-11-06,2805.0,,,65.0,pt_dod,波羅的海交易所,https://www.balticexchange.com/,high,乾散貨指數勁揚至2805點(週漲3.4%)，推升木片與紙漿散裝海運運費
+CN_QHD_COAL_5500,秦皇島港5500大卡動力煤平倉價,CN,COAL,spot,CNY,tonne,W,2026-11-06,2026-W45,1015.0,1005.0,1025.0,206.0,cny_wow,經濟觀察報/卓創,https://www.eeo.com.cn/,high,北方全面進入供暖季冬儲補庫，秦皇島5500動力煤躍上1015元/噸(USD 152.1/MT)高檔
+TW_OCC_MILL_TWD,台灣廢紙紙廠到廠價,TW,OCC,mill_gate,TWD,tonne,W,2026-11-06,2026-W45,4200.0,,,0.0,twd_wow,中部大盤/廠區詢價,https://paperluz.internal/data,high,台灣本土廢紙到廠價維持NT$4200/噸(USD 127.9/MT)，榮成前10月營收424.58億年增15.6%
+TW_TPC_COAL_COST,台灣造紙汽電共生每噸蒸氣成本,TW,ENERGY_STEAM,estimated_cost,TWD,tonne,M,2026-11-06,2026-11,732.0,715.0,750.0,14.0,twd_mom,台電/造紙公會,https://www.taipower.com.tw/,high,原油與煤價反彈微幅推升至NT$732/噸，惟台廠49.5%生質能SRF混燒形成強大緩衝
+USDTWD,美元兌新台幣銀行間收盤匯率,TW,FX,fx_close,TWD,USD,D,2026-11-06,2026-11-06,32.85,,,0.7,twd_貶值,中央銀行,https://www.cbc.gov.tw/,high,美元走強台幣貶至32.850，增厚台廠外銷結匯收益但微增進口木漿成本
+USDCNY,美元兌在岸人民幣匯率,CN,FX,fx_close,CNY,USD,D,2026-11-06,2026-11-06,6.672,,,-0.0158,cny_升值,中國外匯交易中心,https://www.chinamoney.com.cn/,high,人民幣維持強勢收於6.6720，顯著降低中國進口美金木漿折算成本
+EURUSD,歐元兌美元收盤匯率,EU,FX,fx_close,USD,EUR,D,2026-11-06,2026-11-06,1.091,,,0.007,eur_升值,ECB,https://www.ecb.europa.eu/,high,歐元走穩於1.0910，配合UPM WISA分拆與Stora Enso林地重組
+USDBRL,美元兌巴西雷亞爾,BR,FX,fx_close,BRL,USD,D,2026-11-06,2026-11-06,5.82,,,0.04,brl_貶值,Trading Economics,https://tradingeconomics.com/brazil/currency,med,雷亞爾走弱至5.820，極大化Suzano與CMPC美元出口現金流與成本護城河
+REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效狀況,EU,REGULATION,effective,DAY,days,D,2026-11-06,2026-10-18,19.0,,,7.0,days_active,ECHA,https://echa.europa.eu/,high,歐盟PFHxA禁令生效第19天，Avebe推出無氟澱粉阻隔方案與Pack Expo無氟油墨齊發
+REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,countdown,DAY,days,D,2026-11-06,2026-11-06,86.0,,,7.0,days_active,EUR-Lex,https://eur-lex.europa.eu/,high,歐盟PPWR強制實施第86天，歐盟並對Omya碳酸鈣塗料供應啟動反壟斷調查
+REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-11-06,2026-09-02,65.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第65天，無氟水性阻隔食品卡滲透率逾61%
+REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-11-06,2026-12-30,54.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,歐盟EUDR倒數54天，Cepi發布最新紙漿造紙DDS溯源實施指南
+CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價(NBSK),CN,NBSK,spot,CNY,tonne,W,2026-11-13,2026-W46,4850.0,4810.0,4890.0,-60.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,下游文化紙盈利承壓、按需採購，進口針葉漿現貨小幅承壓至4850元(USD 727/MT)
+CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價(BHKP),CN,BHKP,spot,CNY,tonne,W,2026-11-13,2026-W46,4580.0,4540.0,4620.0,50.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,Suzano 11/11正式調漲中國與亞洲闊葉漿報價+$20–30/噸，推升短纖現貨至4580元(USD 687/MT)
+SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-11-13,2026-11-13,4624.0,,,-136.0,cny_wow,上期所,https://www.shfe.com.cn/,high,主力SP2701合約於4600–4624元區間築底整理，期現基差擴大至+226元
+CN_PULP_PORT_INV_MAIN,中國主流港口紙漿樣本庫存,CN,PULP,inventory,KT,萬噸,W,2026-11-13,2026-W46,221.0,,,-2.5,kt_wow,隆眾資訊/卓創資訊,https://www.oilchem.net/,high,港口庫存轉為小幅去庫2.5萬噸至221.0萬噸，仍處年內中高水位
+SPREAD_BSKP_BHKP,長短纖現貨價差(針葉-闊葉),CN,PULP_SPREAD,spread,CNY,tonne,W,2026-11-13,2026-W46,270.0,,,-110.0,cny_wow,Paperluz計算,https://paperluz.internal/data,high,Suzano亞洲提價推升短纖，長短纖價差急劇壓縮至270元/噸(USD 40/MT)歷史極窄值
+SPREAD_LINER_OCC,美國箱板紙與OCC原料價差,US,PAPER_SPREAD,spread,USD,short_ton,M,2026-11-13,2026-11,842.0,,,2.0,usd_wow,Packaging Dive/Fastmarkets,https://www.packagingdive.com/,high,美廢微降推升Raw Spread至$842/短噸；IP CEO示警2027年將是「艱苦拉鋸年」，高盛降SW目標價至$51
+US_LINERBOARD_SPOT,美國箱板紙現貨基準價,US,CONTAINERBOARD,spot,USD,short_ton,M,2026-11-13,2026-11,975.0,,,0.0,usd_mom,Fastmarkets RISI,https://www.packagingdive.com/,high,美國箱板紙現貨穩守$975/短噸，市場關注DOJ反壟斷訴訟對2027定價權之制約
+FASTMARKETS_US_OCC,美國 11 號廢紙 (OCC) 出口美西 FAS,US,OCC,EXPORT_FAS,USD,美元/短噸,W,2026-11-13,2026-W46,133.0,132.0,134.0,-2.0,usd_wow,Fastmarkets RISI,https://www.fastmarkets.com/,high,外銷亞洲需求放緩，美西OCC 11# FAS續跌2美元至133美元/短噸
+US_OCC11_EXP_NYNJ,美國11號OCC出口價紐約紐澤西FAS,US,OCC,export_fas,USD,short_ton,W,2026-11-13,2026-11-13,135.0,134.0,136.0,-2.0,usd_wow,Fastmarkets,https://www.fastmarkets.com/,high,美東OCC FAS同步回調至135美元/短噸
+CN_OCC_BENCHMARK_CNY,中國國內廢紙到廠價基準價,CN,OCC,spot,CNY,tonne,D,2026-11-13,2026-W46,1720.0,,,-140.0,cny_wow,生意社/紙業網,https://www.100ppi.com/,high,雙十一過後中國包裝紙需求降溫，玖龍山鷹頻頻下調國廢收購價至1720元(USD 258/MT)
+GLOBAL_ICE_BRENT,倫敦布蘭特原油期貨(Brent Crude),GLOBAL,CRUDE_OIL,futures_close,USD,barrel,D,2026-11-13,2026-11-13,95.84,,,-2.48,usd_wow,ICE,https://www.theice.com/,high,局部航運瓶頸微幅緩解，布蘭特原油自近百元回調2.5%至$95.84/桶
+GLOBAL_NYMEX_WTI,紐約輕原油期貨(WTI Crude),GLOBAL,CRUDE_OIL,futures_close,USD,barrel,D,2026-11-13,2026-11-13,84.9,,,-1.9,usd_wow,NYMEX,https://www.cmegroup.com/,high,輕原油收於$84.90/桶，石化包材與化工助劑仍處高成本帶
+SCFI_INDEX,上海出口集裝箱運價指數(SCFI 綜合),CN,FREIGHT_CONTAINER,index,USD,point,W,2026-11-13,2026-W46,3572.33,,,-61.12,pt_wow,上海航運交易所,https://www.sse.net.cn/,high,SCFI連二跌(-1.68%)至3572.33點；美西$7111/FEU(-3.65%)、美東$9387/FEU(-4.76%)、歐洲$2291/TEU
+GLOBAL_BALTIC_BDI,波羅的海乾散貨指數(BDI 綜合),GLOBAL,FREIGHT_BULK,index,USD,point,D,2026-11-13,2026-11-13,2980.0,,,175.0,pt_wow,波羅的海交易所,https://www.balticexchange.com/,high,海岬型與巴拿馬型船運價齊漲推升BDI逼近3000點大關收2980點
+CN_QHD_COAL_5500,秦皇島港5500大卡動力煤平倉價,CN,COAL,spot,CNY,tonne,W,2026-11-13,2026-W46,1022.0,1012.0,1032.0,7.0,cny_wow,經濟觀察報/卓創,https://www.eeo.com.cn/,high,電廠日耗攀升帶動秦皇島5500煤價觸及1022元/噸(USD 153.3/MT)月內峰值
+TW_OCC_MILL_TWD,台灣廢紙紙廠到廠價,TW,OCC,mill_gate,TWD,tonne,W,2026-11-13,2026-W46,4150.0,,,-50.0,twd_wow,中部大盤/廠區詢價,https://paperluz.internal/data,high,隨國際美廢走低，台灣廢紙廠到廠價微降50元至NT$4150/噸(USD 125.9/MT)
+TW_TPC_COAL_COST,台灣造紙汽電共生每噸蒸氣成本,TW,ENERGY_STEAM,estimated_cost,TWD,tonne,M,2026-11-13,2026-11,738.0,720.0,755.0,6.0,twd_wow,台電/造紙公會,https://www.taipower.com.tw/,high,國際煤價與油價高檔盤整，台廠透過49.6% SRF替代穩守蒸氣成本NT$738/噸
+USDTWD,美元兌新台幣銀行間收盤匯率,TW,FX,fx_close,TWD,USD,D,2026-11-13,2026-11-13,32.95,,,0.1,twd_貶值,中央銀行,https://www.cbc.gov.tw/,high,新台幣續貶至32.950，有利台廠外銷訂單毛利
+USDCNY,美元兌在岸人民幣匯率,CN,FX,fx_close,CNY,USD,D,2026-11-13,2026-11-13,6.668,,,-0.004,cny_升值,中國外匯交易中心,https://www.chinamoney.com.cn/,high,人民幣微升至6.6680，緩衝海外漿廠11月美金盤漲價壓力
+EURUSD,歐元兌美元收盤匯率,EU,FX,fx_close,USD,EUR,D,2026-11-13,2026-11-13,1.094,,,0.003,eur_升值,ECB,https://www.ecb.europa.eu/,high,歐元收1.0940，歐洲CEN核准PPWR新生物降解包裝標準
+USDBRL,美元兌巴西雷亞爾,BR,FX,fx_close,BRL,USD,D,2026-11-13,2026-11-13,5.865,,,0.045,brl_貶值,Trading Economics,https://tradingeconomics.com/brazil/currency,med,雷亞爾續貶至5.8650，助力Suzano亞洲提價後之現金流與降槓桿
+REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效狀況,EU,REGULATION,effective,DAY,days,D,2026-11-13,2026-10-18,26.0,,,7.0,days_active,ECHA,https://echa.europa.eu/,high,歐盟PFHxA生效第26天；美國Huhtamaki與Sappi因PFAS水污染持續面臨訴訟
+REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,countdown,DAY,days,D,2026-11-13,2026-11-13,93.0,,,7.0,days_active,EUR-Lex,https://eur-lex.europa.eu/,high,歐盟PPWR實施第93天，歐洲標準委員會CEN核准全新PPWR生物可降解包裝標準
+REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-11-13,2026-09-02,72.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10-2025實施第72天，華紙出售觀音廠27.8億聚焦特殊與非塑食品卡
+REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-11-13,2026-12-30,47.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,歐盟EUDR倒數47天，華紙公開承諾不採購涉生態風險澳洲木片強化溯源合規
+CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價(NBSK),CN,NBSK,spot,CNY,tonne,W,2026-11-20,2026-W47,4815.0,4775.0,4855.0,-35.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,長纖現貨探低4815元(USD 722/MT)，但11/18巴西Klabin鍋爐爆炸與北歐木片漲價21%開始築底
+CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價(BHKP),CN,BHKP,spot,CNY,tonne,W,2026-11-20,2026-W47,4610.0,4570.0,4650.0,30.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,11/20印尼震撼撤銷APRIL/PT RAPP 33.85萬公頃林地許可，激勵闊葉漿續漲至4610元(USD 692/MT)
+SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-11-20,2026-11-20,4610.0,,,-14.0,cny_wow,上期所,https://www.shfe.com.cn/,high,上期所SP2701主力於4610元(USD 692/MT)窄幅整理，市場消化港口去庫與印尼供給黑天鵝
+CN_PULP_PORT_INV_MAIN,中國主流港口紙漿樣本庫存,CN,PULP,inventory,KT,萬噸,W,2026-11-20,2026-W47,216.8,,,-4.2,kt_wow,隆眾資訊/卓創資訊,https://www.oilchem.net/,high,截至11/20中國主流港口紙漿庫存週減4.2萬噸至216.8萬噸，延續緩慢去庫節奏
+SPREAD_BSKP_BHKP,長短纖現貨價差(針葉-闊葉),CN,PULP_SPREAD,spread,CNY,tonne,W,2026-11-20,2026-W47,205.0,,,-65.0,cny_wow,Paperluz計算,https://paperluz.internal/data,high,印尼APRIL斷鏈風險拉高短纖，針闊價差壓縮至205元/噸(USD 31/MT)罕見極低水平
+SPREAD_LINER_OCC,美國箱板紙與OCC原料價差,US,PAPER_SPREAD,spread,USD,short_ton,M,2026-11-20,2026-11,844.0,,,2.0,usd_wow,Packaging Dive/Fastmarkets,https://www.packagingdive.com/,high,美廢走低擴張北美Raw Spread至$844/短噸；Fastmarkets發布2027箱板紙價格展望
+US_LINERBOARD_SPOT,美國箱板紙現貨基準價,US,CONTAINERBOARD,spot,USD,short_ton,M,2026-11-20,2026-11,975.0,,,0.0,usd_mom,Fastmarkets RISI,https://www.packagingdive.com/,high,北美箱板紙穩於$975/短噸；巴西Klabin 35萬噸牛皮紙廠爆炸停工收緊美洲牛皮箱板供給
+FASTMARKETS_US_OCC,美國 11 號廢紙 (OCC) 出口美西 FAS,US,OCC,EXPORT_FAS,USD,美元/短噸,W,2026-11-20,2026-W47,131.0,130.0,132.0,-2.0,usd_wow,Fastmarkets RISI,https://www.fastmarkets.com/,high,亞洲年底去庫壓抑美西OCC 11# FAS續跌至131美元/短噸
+US_OCC11_EXP_NYNJ,美國11號OCC出口價紐約紐澤西FAS,US,OCC,export_fas,USD,short_ton,W,2026-11-20,2026-11-20,133.0,132.0,134.0,-2.0,usd_wow,Fastmarkets,https://www.fastmarkets.com/,high,美東OCC FAS跌至133美元/短噸
+CN_OCC_BENCHMARK_CNY,中國國內廢紙到廠價基準價,CN,OCC,spot,CNY,tonne,D,2026-11-20,2026-W47,1620.0,,,-100.0,cny_wow,生意社/紙業網,https://www.100ppi.com/,high,永豐餘法說直指大陸工紙「完全無漲價空間」，山鷹11/19跌破1元停牌，國廢續挫至1620元(USD 243/MT)
+GLOBAL_ICE_BRENT,倫敦布蘭特原油期貨(Brent Crude),GLOBAL,CRUDE_OIL,futures_close,USD,barrel,D,2026-11-20,2026-11-20,92.83,,,-3.01,usd_wow,ICE,https://www.theice.com/,high,布蘭特原油連二週回調至$92.83/桶，稍緩造紙助劑與航運燃油壓力
+GLOBAL_NYMEX_WTI,紐約輕原油期貨(WTI Crude),GLOBAL,CRUDE_OIL,futures_close,USD,barrel,D,2026-11-20,2026-11-20,82.4,,,-2.5,usd_wow,NYMEX,https://www.cmegroup.com/,high,輕原油收於$82.40/桶
+SCFI_INDEX,上海出口集裝箱運價指數(SCFI 綜合),CN,FREIGHT_CONTAINER,index,USD,point,W,2026-11-20,2026-W47,3503.78,,,-68.55,pt_wow,上海航運交易所,https://www.sse.net.cn/,high,SCFI連三跌(-1.92%)至3503.78點；美東暴跌6.5%至$8776/FEU失守9000大關，美西$6711/FEU
+GLOBAL_BALTIC_BDI,波羅的海乾散貨指數(BDI 綜合),GLOBAL,FREIGHT_BULK,index,USD,point,D,2026-11-20,2026-11-20,2898.0,,,-82.0,pt_wow,波羅的海交易所,https://www.balticexchange.com/,high,BDI高檔震盪小回至2898點，仍較10月底高出逾1000點，木片散裝運費居高
+CN_QHD_COAL_5500,秦皇島港5500大卡動力煤平倉價,CN,COAL,spot,CNY,tonne,W,2026-11-20,2026-W47,1001.0,995.0,1010.0,-21.0,cny_wow,經濟觀察報/卓創,https://www.eeo.com.cn/,high,電廠採購轉慎，秦皇島5500動力煤微回至1001元/噸(USD 150.2/MT)守穩千元關卡
+TW_OCC_MILL_TWD,台灣廢紙紙廠到廠價,TW,OCC,mill_gate,TWD,tonne,W,2026-11-20,2026-W47,4100.0,,,-50.0,twd_wow,中部大盤/廠區詢價,https://paperluz.internal/data,high,本土廢紙到廠價微調至NT$4100/噸(USD 124.1/MT)；正隆越南平陽廠年產能突破百萬噸
+TW_TPC_COAL_COST,台灣造紙汽電共生每噸蒸氣成本,TW,ENERGY_STEAM,estimated_cost,TWD,tonne,M,2026-11-20,2026-11,736.0,718.0,752.0,-2.0,twd_wow,台電/造紙公會,https://www.taipower.com.tw/,high,永豐餘沼氣發電跨出造紙廠，台廠SRF與生質能替代率升至49.8%鎖定蒸氣NT$736/噸
+USDTWD,美元兌新台幣銀行間收盤匯率,TW,FX,fx_close,TWD,USD,D,2026-11-20,2026-11-20,33.05,,,0.1,twd_貶值,中央銀行,https://www.cbc.gov.tw/,high,新台幣貶破33元整數收33.050，對正隆越南外銷與華紙出口形成匯兌順風
+USDCNY,美元兌在岸人民幣匯率,CN,FX,fx_close,CNY,USD,D,2026-11-20,2026-11-20,6.665,,,-0.003,cny_升值,中國外匯交易中心,https://www.chinamoney.com.cn/,high,人民幣收6.6650維持強勢
+EURUSD,歐元兌美元收盤匯率,EU,FX,fx_close,USD,EUR,D,2026-11-20,2026-11-20,1.096,,,0.002,eur_升值,ECB,https://www.ecb.europa.eu/,high,歐元走升至1.0960；IP敲定€29億融資方案推進DS Smith分拆
+USDBRL,美元兌巴西雷亞爾,BR,FX,fx_close,BRL,USD,D,2026-11-20,2026-11-20,5.91,,,0.045,brl_貶值,Trading Economics,https://tradingeconomics.com/brazil/currency,med,雷亞爾貶破5.90收5.910，CMPC完成巴西Guaiba廠$6.7億升級並大幅降本21%
+REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效狀況,EU,REGULATION,effective,DAY,days,D,2026-11-20,2026-10-18,33.0,,,7.0,days_active,ECHA,https://echa.europa.eu/,high,歐盟PFHxA生效滿月(第33天)；台灣衛福部長承諾立即公開PFAS檢測報告
+REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,countdown,DAY,days,D,2026-11-20,2026-11-20,100.0,,,7.0,days_active,EUR-Lex,https://eur-lex.europa.eu/,high,歐盟PPWR實施滿百日(第100天)，細化2030年限制1.5kg以下蔬果塑膠包裝規則；Interpack China聚焦合規
+REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-11-20,2026-09-02,79.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10實施第79天；上海市11/16發布「紙杯餐飲具上海標準」接軌國際
+REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-11-20,2026-12-30,40.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,歐盟EUDR倒數40天；Tetra Pak強調木漿溯源，印尼APRIL 33.85萬公頃許可遭撤震撼零毀林供應鏈
+CN_NBSK_SPOT_CNY,中國進口針葉漿現貨均價(NBSK),CN,NBSK,spot,CNY,tonne,W,2026-11-27,2026-W48,4866.67,4815.0,4900.0,51.67,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,11/26生意社針葉漿基準價反彈至4866.67元(USD 730/MT)，受海外供給擾動與BDI衝破3100運費支撐
+CN_BHKP_SPOT_CNY,中國進口闊葉漿現貨均價(BHKP),CN,BHKP,spot,CNY,tonne,W,2026-11-27,2026-W48,4640.0,4600.0,4680.0,30.0,cny_wow,生意社/卓創資訊,https://www.100ppi.com/vane/detail-1053.html,high,11/26生意社闊葉漿基準價續升至4640元(USD 696/MT)，印尼APRIL/RAPP事件持續支撐短纖溢價
+SHFE_SP_SETTLE,上期所漂針漿期貨主力結算價,CN,NBSK_FUTURES,futures_settle,CNY,tonne,D,2026-11-27,2026-11-26,4648.0,,,38.0,cny_wow,上期所,https://www.shfe.com.cn/,high,上期所SP2701隨現貨止跌回彈收4648元(USD 697/MT)，期現基差+219元
+CN_PULP_PORT_INV_MAIN,中國主流港口紙漿樣本庫存,CN,PULP,inventory,KT,萬噸,W,2026-11-27,2026-W48,213.5,,,-3.3,kt_wow,隆眾資訊/卓創資訊,https://www.oilchem.net/,high,主流港口庫存續降3.3萬噸至213.5萬噸，海外發運節奏受印尼與南美事件擾動
+SPREAD_BSKP_BHKP,長短纖現貨價差(針葉-闊葉),CN,PULP_SPREAD,spread,CNY,tonne,W,2026-11-27,2026-W48,226.67,,,21.67,cny_wow,Paperluz計算,https://paperluz.internal/data,high,長短纖價差維持極窄水位227元/噸(USD 34/MT)，遠低於500元警戒線，長纖替代性價比空前凸顯
+SPREAD_LINER_OCC,美國箱板紙與OCC原料價差,US,PAPER_SPREAD,spread,USD,short_ton,M,2026-11-27,2026-11,845.0,,,1.0,usd_wow,Packaging Dive/Fastmarkets,https://www.packagingdive.com/,high,北美Raw Spread擴大至$845/短噸；IP董事會11/23正式核准分拆DS Smith、放棄出售並目標減債$20億
+US_LINERBOARD_SPOT,美國箱板紙現貨基準價,US,CONTAINERBOARD,spot,USD,short_ton,M,2026-11-27,2026-11,975.0,,,0.0,usd_mom,Fastmarkets RISI,https://www.packagingdive.com/,high,美國箱板紙現貨穩守$975/短噸，Graphic Packaging延攬前Sylvamo CEO入董帶動包裝板塊強彈6.2%
+FASTMARKETS_US_OCC,美國 11 號廢紙 (OCC) 出口美西 FAS,US,OCC,EXPORT_FAS,USD,美元/短噸,W,2026-11-27,2026-W48,130.0,129.0,131.0,-1.0,usd_wow,Fastmarkets RISI,https://www.fastmarkets.com/,high,美西OCC 11# FAS築底於130美元/短噸，北美黑五零售回收量增加
+US_OCC11_EXP_NYNJ,美國11號OCC出口價紐約紐澤西FAS,US,OCC,export_fas,USD,short_ton,W,2026-11-27,2026-11-26,132.0,131.0,133.0,-1.0,usd_wow,Fastmarkets,https://www.fastmarkets.com/,high,美東OCC FAS微調至132美元/短噸
+CN_OCC_BENCHMARK_CNY,中國國內廢紙到廠價基準價,CN,OCC,spot,CNY,tonne,D,2026-11-27,2026-W48,1554.0,,,-66.0,cny_wow,生意社/紙業網,https://www.100ppi.com/,high,生意社11月下旬國廢基準價探底1554元(USD 233/MT)；山鷹獲同業3.66億溢價要約11/26復牌漲停解圍
+GLOBAL_ICE_BRENT,倫敦布蘭特原油期貨(Brent Crude),GLOBAL,CRUDE_OIL,futures_close,USD,barrel,D,2026-11-27,2026-11-25,94.61,,,1.78,usd_wow,ICE,https://www.theice.com/,high,沙烏地設施遇襲與荷莫茲水雷傳聞加劇11/29 OPEC+前夕緊張，油價急彈3.5%收$94.61/桶
+GLOBAL_NYMEX_WTI,紐約輕原油期貨(WTI Crude),GLOBAL,CRUDE_OIL,futures_close,USD,barrel,D,2026-11-27,2026-11-25,84.54,,,2.14,usd_wow,NYMEX,https://www.cmegroup.com/,high,輕原油同步回升至$84.54/桶，高油價持續強化生物基阻隔塗層替塑經濟性
+SCFI_INDEX,上海出口集裝箱運價指數(SCFI 綜合),CN,FREIGHT_CONTAINER,index,USD,point,W,2026-11-27,2026-W48,3465.0,,,-38.78,pt_wow,上海航運交易所,https://www.sse.net.cn/,high,美線淡季緩跌靜待12/1四大船商歐地線GRI漲價，SCFI報3465.00點
+GLOBAL_BALTIC_BDI,波羅的海乾散貨指數(BDI 綜合),GLOBAL,FREIGHT_BULK,index,USD,point,D,2026-11-27,2026-11-25,3107.0,,,209.0,pt_wow,波羅的海交易所,https://www.balticexchange.com/,high,11/25 BDI強勢衝破3100大關收3107點創數月新高，華紙法說警示海運與木片雙高成本
+CN_QHD_COAL_5500,秦皇島港5500大卡動力煤平倉價,CN,COAL,spot,CNY,tonne,W,2026-11-27,2026-W48,1008.0,1000.0,1018.0,7.0,cny_wow,經濟觀察報/卓創,https://www.eeo.com.cn/,high,供暖季支撐秦皇島5500動力煤守穩1008元/噸(USD 151.3/MT)高位震盪
+TW_OCC_MILL_TWD,台灣廢紙紙廠到廠價,TW,OCC,mill_gate,TWD,tonne,W,2026-11-27,2026-W48,4100.0,,,0.0,twd_wow,中部大盤/廠區詢價,https://paperluz.internal/data,high,台灣廢紙到廠價平穩守於NT$4100/噸(USD 123.9/MT)，正隆永豐餘囊括TCSA與BSI淨零大獎
+TW_TPC_COAL_COST,台灣造紙汽電共生每噸蒸氣成本,TW,ENERGY_STEAM,estimated_cost,TWD,tonne,M,2026-11-27,2026-11,735.0,718.0,750.0,-1.0,twd_wow,台電/造紙公會,https://www.taipower.com.tw/,high,正隆工紙碳排強度年減5.63%超標，台廠SRF與生質能替代率首破50.2%鎖定蒸氣NT$735/噸
+USDTWD,美元兌新台幣銀行間收盤匯率,TW,FX,fx_close,TWD,USD,D,2026-11-27,2026-11-26,33.1,,,0.05,twd_貶值,中央銀行,https://www.cbc.gov.tw/,high,新台幣收33.100，持續支撐台灣造紙外銷匯兌收益
+USDCNY,美元兌在岸人民幣匯率,CN,FX,fx_close,CNY,USD,D,2026-11-27,2026-11-26,6.664,,,-0.001,cny_升值,中國外匯交易中心,https://www.chinamoney.com.cn/,high,人民幣收6.6640穩健偏強，太陽紙業增資南寧10億強化林漿紙一體化
+EURUSD,歐元兌美元收盤匯率,EU,FX,fx_close,USD,EUR,D,2026-11-27,2026-11-26,1.098,,,0.002,eur_升值,ECB,https://www.ecb.europa.eu/,high,歐元收1.0980；Stora Enso發布Bergslagets Skogar分拆說明書迎戰12/15 EGM
+USDBRL,美元兌巴西雷亞爾,BR,FX,fx_close,BRL,USD,D,2026-11-27,2026-11-26,5.935,,,0.025,brl_貶值,Trading Economics,https://tradingeconomics.com/brazil/currency,med,雷亞爾走弱至5.9350，Suzano獲BNDES 9790萬雷亞爾研發貸款並鎖定淨負債比<2.5x
+REG_EU_PFHXA,歐盟PFHxA全氟己酸禁令生效狀況,EU,REGULATION,effective,DAY,days,D,2026-11-27,2026-10-18,40.0,,,7.0,days_active,ECHA,https://echa.europa.eu/,high,歐盟PFHxA生效第40天；Boreal與Emulco推生物基無氟塗層，全球PFAS-Free塗層CAGR達9.7%
+REG_EU_PPWR,歐盟包裝與包裝廢棄物法規正式實施,EU,REGULATION,countdown,DAY,days,D,2026-11-27,2026-11-27,107.0,,,7.0,days_active,EUR-Lex,https://eur-lex.europa.eu/,high,歐盟PPWR實施第107天，醫藥與消費包裝合規推高2026年高階阻隔紙需求
+REG_CN_GB4806,中國食品接觸塗層新規GB 4806.10正式實施,CN,REGULATION,effective,DAY,days,D,2026-11-27,2026-09-02,86.0,,,7.0,days_active,國家衛健委,http://www.nhc.gov.cn/,high,GB 4806.10實施第86天，澳洲11/25亦正式成立國家紙基包裝產業協會
+REG_EU_EUDR,歐盟EUDR森林砍伐法規生效倒數,EU,REGULATION,countdown,DAY,days,D,2026-11-27,2026-12-30,33.0,,,-7.0,days_left,European Commission,https://ec.europa.eu/,high,歐盟EUDR進入最後33天終極倒數！APRIL/RAPP 33.85萬公頃許可遭撤引爆全球木漿合規重組
