@@ -1,0 +1,367 @@
+{
+  "engine_version": "Paperluz Engine v7.0 (Institutional Multi-Tier Gate, Hard Noise Blocker & Portal Sync Edition)",
+  "fetch_time": "2026-12-01 16:48:07",
+  "date": "2026-12-01",
+  "quality_gate_stats": {
+    "raw_fetched": 182,
+    "expired_dropped": 30,
+    "noise_dropped": 49,
+    "duplicates_merged": 12,
+    "clean_signals": 91
+  },
+  "supply_chain_breakdown": {
+    "🧪 上中游・木漿/廢紙/木片": 8,
+    "🏭 中游・造紙與箱板紙廠": 64,
+    "⚖️ 政策・全球法規與合規": 14,
+    "🍱 下游・食品包裝與替塑容器": 5
+  },
+  "total_articles": 91,
+  "top_signals": [
+    {
+      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Arauco Chile / CMPC / Suzano)",
+      "source": "Google News (Arauco Chile & CMPC & Suzano Pulp)",
+      "publisher": "Fordaq",
+      "tier": "Tier 1 (權威一手)",
+      "title": "CMPC completes over US$670 million modernization at Brazil pulp mill - Fordaq",
+      "headline": "CMPC completes over US$670 million modernization at Brazil pulp mill",
+      "pub_date": "Mon, 23 Nov 2026 05:08:41 GMT",
+      "iso_date": "2026-11-23",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBramdnVmgzam5BVmJWNUdaZWp1OTN4eDZhR3hHRi1VRHRZaTdScHJnbEVNYWhzUFJfam5FV3pGbFVvNnkzYWZOeW5ZYlRSMDFhTFMxMUNmaWtEZzRBSUpUV2V6WG4zdGFpSW1XUjVXbXgwMVBKSDJudURrbEFBZw?oc=5",
+      "entities": [
+        "🏢 CMPC"
+      ],
+      "topics": [
+        "產能與營運",
+        "大宗木片與原料"
+      ],
+      "numbers": [
+        "$670 million"
+      ],
+      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 10.0,
+      "corroboration_count": 2
+    },
+    {
+      "region": "🪵 全球木片、廢紙與纖維原料鏈 (Woodchips, OCC & Global Fiber)",
+      "source": "Google News (Global Woodchips & Pulpwood Trade)",
+      "publisher": "Idéal Investisseur",
+      "tier": "Tier 2 (主流專業)",
+      "title": "Altri: third-quarter EBITDA multiplied by 2.5, driven by dissolving pulp and prices - Idéal Investisseur",
+      "headline": "Altri: third-quarter EBITDA multiplied by 2.5, driven by dissolving pulp and prices",
+      "pub_date": "Fri, 20 Nov 2026 07:54:00 GMT",
+      "iso_date": "2026-11-20",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSjZPdTV5TVh5ODNTX1lRS2hNQ3E3UUYxaGlJQm5TT3cwU1VEZld6LUVFM0ZJaWtTTkVub0Z2dnlYazVpazRDZEJSekx5aUhtRVF4eFJCc0kwWkVSWjdIUmNTY1NGLVUtX1YwWHBGQUhVYTNPOHo1RVNuWVdUUlBnb19pNmpZNVhJVlhCMDNaT09GUGJIdF9NZkRYenNDOU13cmFqRXNaQVhIbjR5V2dJNDBZaHJteU9uelgwTEdHVlpPTGs1XzJMWGQ5QlNOSUdkSHlmZXFQaw?oc=5",
+      "entities": [
+        "🏢 Altri (葡萄牙溶解漿)"
+      ],
+      "topics": [
+        "價格與調幅",
+        "大宗木片與原料",
+        "財報與併購"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
+      "signal_type": "🔴 價格與利差信號",
+      "score": 9.9,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇺🇸 北美造紙與包裝巨頭 (US Paper & Packaging: IP / Smurfit Westrock / PCA)",
+      "source": "Yahoo Finance (International Paper - IP)",
+      "publisher": "Yahoo Finance (International Paper - IP)",
+      "tier": "Tier 2 (主流專業)",
+      "title": "International Paper Approves DS Smith Spin-Off, Targets $2 Billion Debt Reduction",
+      "headline": "International Paper Approves DS Smith Spin-Off, Targets $2 Billion Debt Reduction",
+      "pub_date": "Mon, 23 Nov 2026 22:12:15 +0000",
+      "iso_date": "2026-11-23",
+      "link": "https://www.marketbeat.com/instant-alerts/event-international-paper-approves-ds-smith-spin-off-targets-2-billion-debt-reduction-2026-11-23/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "entities": [
+        "🏢 International Paper",
+        "🏢 DS Smith (SMDS)"
+      ],
+      "topics": [
+        "財報與併購"
+      ],
+      "numbers": [
+        "$2 Billion"
+      ],
+      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
+      "signal_type": "🟢 財報與資本運作",
+      "score": 9.0,
+      "corroboration_count": 2
+    },
+    {
+      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Arauco Chile / CMPC / Suzano)",
+      "source": "Google News (Arauco Chile & CMPC & Suzano Pulp)",
+      "publisher": "Lesprom Network",
+      "tier": "Tier 1 (權威一手)",
+      "title": "Arauco to sell 59,000 hectares of forestland to Canada's PSP for $470 million - Lesprom Network",
+      "headline": "Arauco to sell 59,000 hectares of forestland to Canada's PSP for $470 million",
+      "pub_date": "Wed, 18 Nov 2026 15:51:22 GMT",
+      "iso_date": "2026-11-18",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSENfX1V1T2FDVXpGaDFSTWx2MUxXU1F0Zlc3TWRfRmpUVFVCQ0Z4NE5lWDB1LWNIUzIwbjI4eFltRDlwRnMyYUg2bkhNS1NxZlBmRFVxR2FjUzNJVVVaNUw2bFgwbEM3TFhnN2k3ejlrSTJHNUpJTWVDV2pGVHFSdE90dGpCMlZSWEh2cWFkeXktcHdfcUNkdkJNZDVyREhDUU5yeEFmeS1XMHNGcmdmWEs3NlQ2dw?oc=5",
+      "entities": [
+        "🏢 Arauco Chile"
+      ],
+      "topics": [
+        "產能與營運"
+      ],
+      "numbers": [
+        "$470 million"
+      ],
+      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 8.9,
+      "corroboration_count": 2
+    },
+    {
+      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Arauco Chile / CMPC / Suzano)",
+      "source": "Google News (Arauco Chile & CMPC & Suzano Pulp)",
+      "publisher": "CPG Click Oil and Gas",
+      "tier": "Tier 2 (主流專業)",
+      "title": "CMPC completes $670 million upgrade at Guaíba pulp mill in Rio Grande do Sul, boosting Line 2 by 350,000 metric tons annually and reducing Line 1 costs by 21% - CPG Click Oil and Gas",
+      "headline": "CMPC completes $670 million upgrade at Guaíba pulp mill in Rio Grande do Sul, boosting Line 2 by 350,000 metric tons annually and reducing Line 1 costs by 21%",
+      "pub_date": "Sat, 21 Nov 2026 16:29:00 GMT",
+      "iso_date": "2026-11-21",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOY2RpRVRYbFF2N1o0SWxlNElaTzlFZV9uU3ZfYzFONGEwak5qZ3A4dzR2YWkwcW9tRUFTNjhHNEUwYzR3UlN0cEh0c3U1X3c2REhyalczanl4Nl9IaGg2OGpaWWNiMFdfRkpvZzdKdTFoUWdiSjAyYWlUXzVONVpieGN0ZmdPRUU4eXcwZmZuY0MxQnY3R29VaWRjeTF1cE54WHpXOWU5NU5ncnJsUml6N3phdE9JNTdsVHZhRC04X1VtNm0zWE4wTERxV0VhZGlfYVNlNUJfemhmNmVJRF80SkhveVFpeXB2WjRaSk5mVDA5dk1jRVJDaEhHTmI2Z09fQzVhX2JTTQ?oc=5",
+      "entities": [
+        "🏢 CMPC"
+      ],
+      "topics": [
+        "產能與營運",
+        "大宗木片與原料"
+      ],
+      "numbers": [
+        "$670 million",
+        "21%"
+      ],
+      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 8.8,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇺🇸 北美食品包裝與速食連鎖紙袋容器 (US Food Packaging: Paper Bags / Cups / Molded Fiber)",
+      "source": "Google News (US Food Packaging & Paper Bags)",
+      "publisher": "Packaging Insights",
+      "tier": "Tier 2 (主流專業)",
+      "title": "Boreal Bioproducts and Emulco target PFAS replacement with bio-based pack coatings - Packaging Insights",
+      "headline": "Boreal Bioproducts and Emulco target PFAS replacement with bio-based pack coatings",
+      "pub_date": "Thu, 26 Nov 2026 11:08:57 GMT",
+      "iso_date": "2026-11-26",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMEN0LTdmb0NIcUdsWG9iWlB3U0FIT3pEcEkydFJBTDQ2VnYxQnE5S0xqaU5oZEUtMHpKU1ZsRF9nWU9UcU9ScDhfZWp1WkZybHZyQXVFU3BuUXRIdTNhZ1ZNTS02bmxfVDVsOG1NQ0pFOW5WbnhfNEpFZi1OcnZDTUJtSQ?oc=5",
+      "entities": [
+        "🏢 Boreal Bioproducts",
+        "🏢 Emulco"
+      ],
+      "topics": [
+        "綠色法規與ESG"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 8.4,
+      "corroboration_count": 2
+    },
+    {
+      "region": "🇪🇺 歐洲紙業與生物材料龍頭 (Europe Leaders: UPM / Stora Enso / Mondi / PPWR)",
+      "source": "Google News (EU Packaging Regulations: PPWR / EUDR / PFHxA)",
+      "publisher": "Packaging Europe",
+      "tier": "Tier 1 (權威一手)",
+      "title": "Partners aim to develop PPWR-ready packaging in new EU-backed project - Packaging Europe",
+      "headline": "Partners aim to develop PPWR-ready packaging in new EU-backed project",
+      "pub_date": "Fri, 27 Nov 2026 10:56:57 GMT",
+      "iso_date": "2026-11-27",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOazVXaW5tZ2tHXzVpSUFvSmxrczZkS3JyWENUSmV3Q2ZmQ25sRDdmU2VyTG5fR1N5dDdtNS1pc25vc3I4VzZpWXh2eEdDYjJFTG1EczVmak5DVWNPNlYzcmdBQ2M0anFrWkVlWElCWmdkcWNEWUxqTGtyQVVheGNCMnVNdGt4UTB4bEZRYVZxN3BqSHJEZVNhQlU0OXozSDVDR0g2LXBn?oc=5",
+      "entities": [],
+      "topics": [
+        "產能與營運",
+        "綠色法規與ESG"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 8.1,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇺🇸 北美食品包裝與速食連鎖紙袋容器 (US Food Packaging: Paper Bags / Cups / Molded Fiber)",
+      "source": "Google News (US Food Packaging & Paper Bags)",
+      "publisher": "The Des Moines Register",
+      "tier": "Tier 2 (主流專業)",
+      "title": "Paxle Group Inc. Expands Canadian Paper Bag Manufacturing Capacity at Its Port Coquitlam Facility - The Des Moines Register",
+      "headline": "Paxle Group Inc. Expands Canadian Paper Bag Manufacturing Capacity at Its Port Coquitlam Facility",
+      "pub_date": "Tue, 24 Nov 2026 18:51:28 GMT",
+      "iso_date": "2026-11-24",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONXFvdnN5SS1SS2xzQllzd2YzdTR2cUJZZmFLNmJITE9kWUExMXFCaVZDbDdiZU1QV25PanNVc21oSW5LMzcyMDU0ZUx3ZXY5MHEzSk9uc0VFczBacU9QbGdKQVR6MXdZWl9sY0Q1R3dVQmN0Sl9sNW1hQmtLMXpQS0YxUEhGWHdEbG9xV0ZXUE9SX3p0N0hDZFJqX1NrazRLLUtTbFZodDhyNld3d3hWUjBDQXg1NEJwakFpbm5KN3doTE1qMmNwT1FnQzFpSW5jVDQ1SVEtYjZqOVZYQURPQ3Y0eVJMX0xLVjhvSjNmNA?oc=5",
+      "entities": [
+        "🏢 Paxle Group"
+      ],
+      "topics": [
+        "產能與營運",
+        "紙袋與手提包裝"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "🍱 下游・食品包裝與替塑容器",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 8.0,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇹🇼 台灣造紙四大廠 (Taiwan Paper: 正隆 榮成 永豐餘 華紙)",
+      "source": "Google News (台灣紙業: 正隆 榮成 永豐餘 華紙)",
+      "publisher": "工商時報",
+      "tier": "Tier 1 (權威一手)",
+      "title": "正隆越南平陽廠工紙產能破百萬噸董座鄭人銘：一條龍全力搶攻東南亞市場- 產業 - 工商時報",
+      "headline": "正隆越南平陽廠工紙產能破百萬噸董座鄭人銘：一條龍全力搶攻東南亞市場- 產業",
+      "pub_date": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "iso_date": "2026-11-20",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wLXUzZjF0X2U2cm1BMXNmenBBclpSWkJINk9nY1FoNVQ1NWtfcVlscklxNlVPd3Itd3ZUTmVjSEw3WDZEeUF0SEVfZzJsUEVLVEcwdjAzQ0VVYmY3SXNr?oc=5",
+      "entities": [
+        "🏢 正隆 (1904)"
+      ],
+      "topics": [
+        "產能與營運"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 7.8,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Arauco Chile / CMPC / Suzano)",
+      "source": "Google News (Arauco Chile & CMPC & Suzano Pulp)",
+      "publisher": "Papnews",
+      "tier": "Tier 2 (主流專業)",
+      "title": "BNDES approves BRL 97.9 million for 47 Suzano research projects - Papnews",
+      "headline": "BNDES approves BRL 97.9 million for 47 Suzano research projects",
+      "pub_date": "Tue, 24 Nov 2026 14:18:43 GMT",
+      "iso_date": "2026-11-24",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRVThaN1VUZmZBdzUwZ1dnYjQ1YXpMbHdiSk9FYnIwdW55X3hueGxEM1lueUU3M0U2SmRUT1YzMEtPX1BaT01lWm0za044QUZCamZsR0t6bGlPcThaZ1o5SXlGZHVOeXFEN3c?oc=5",
+      "entities": [
+        "🏢 Suzano"
+      ],
+      "topics": [
+        "產能與營運"
+      ],
+      "numbers": [
+        "97.9 million"
+      ],
+      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 7.6,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇺🇸 北美造紙與包裝巨頭 (US Paper & Packaging: IP / Smurfit Westrock / PCA)",
+      "source": "Google News (US Containerboard & Packaging)",
+      "publisher": "Packaging Dive",
+      "tier": "Tier 1 (權威一手)",
+      "title": "International Paper opts to split off, not sell, DS Smith - Packaging Dive",
+      "headline": "International Paper opts to split off, not sell, DS Smith",
+      "pub_date": "Mon, 23 Nov 2026 19:38:35 GMT",
+      "iso_date": "2026-11-23",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamJJQWM2QTBIYU5xYkFTY3VSRVgxOHk2Ym1UODZDQ1ZMd1Rya0RnclR1aXZIUXFhc09tdklWQ2hpeGZjazVRU3JzY2lWZkFDRTd3dEdQTW51Z3ZqY3pvbUJLZEs3aVM3SWVzR2p0dWhNN1k1cWNtUUNycTU3S3F0WndCeUN3dmFKdzJmVkhJYw?oc=5",
+      "entities": [
+        "🏢 International Paper",
+        "🏢 DS Smith (SMDS)"
+      ],
+      "topics": [],
+      "numbers": [],
+      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
+      "signal_type": "🔵 新材與包裝轉型",
+      "score": 7.5,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇯🇵 日本高階紙袋與脫塑食品容器 (Japan Sustainable Food Packaging & Paper Bags)",
+      "source": "Google News (日本脫塑食品容器與紙製包材)",
+      "publisher": "アットプレス",
+      "tier": "Tier 2 (主流專業)",
+      "title": "世界のPFASフリーバリアコーティング市場動向、年平均成長率9.7%で拡大継続2026-2032 - アットプレス",
+      "headline": "世界のPFASフリーバリアコーティング市場動向、年平均成長率9.7%で拡大継続2026-2032",
+      "pub_date": "Wed, 25 Nov 2026 00:04:00 GMT",
+      "iso_date": "2026-11-25",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51QXBSTF9RNHM0eHRKakRXTGtHVkZGRGJnWWRoNEgxODdXV2w3RF9uVk00dk9Va2RHTEc5RzQ2eVdtbE9NbUFVRlJwRHk5Zw?oc=5",
+      "entities": [],
+      "topics": [
+        "綠色法規與ESG",
+        "無塑無氟與阻隔塗層"
+      ],
+      "numbers": [
+        "9.7%"
+      ],
+      "supply_chain_stage": "🍱 下游・食品包裝與替塑容器",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 7.2,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇪🇺 歐洲紙業與生物材料龍頭 (Europe Leaders: UPM / Stora Enso / Mondi / PPWR)",
+      "source": "Google News (EU Packaging Regulations: PPWR / EUDR / PFHxA)",
+      "publisher": "Packaging Gateway",
+      "tier": "Tier 2 (主流專業)",
+      "title": "Pharma packaging costs & PPWR: What’s driving 2026 prices - Packaging Gateway",
+      "headline": "Pharma packaging costs & PPWR: What’s driving 2026 prices",
+      "pub_date": "Tue, 24 Nov 2026 12:40:16 GMT",
+      "iso_date": "2026-11-24",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXF2UGFSVkxCS19qYkpXUDdOZURYNXZxSjRWRXd3OWZHTjd1OEpySWltMEhka3BWZnF5TDBraVdka1d6d3hvSk5JODFmbHhTelktT0dZVEtYOE1iU3pqNFJTN2l1QnJST1JvUmJlcVRCWGlIQWVtUFBDZVJaSnQ4MkFpbTdzekdOSmowS245aTlqQS1pMTZrRUtNZ1Q4dw?oc=5",
+      "entities": [],
+      "topics": [
+        "價格與調幅",
+        "綠色法規與ESG"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🔴 價格與利差信號",
+      "score": 7.1,
+      "corroboration_count": 1
+    },
+    {
+      "region": "🇪🇺 歐洲紙業與生物材料龍頭 (Europe Leaders: UPM / Stora Enso / Mondi / PPWR)",
+      "source": "Google News (Europe Pulp & Biochemicals: UPM / Stora Enso / Mondi)",
+      "publisher": "Yahoo Finance",
+      "tier": "Tier 2 (主流專業)",
+      "title": "Stora Enso Oyj (HLSE:STERV) Will Retain Central European Sawmills - Yahoo Finance",
+      "headline": "Stora Enso Oyj (HLSE:STERV) Will Retain Central European Sawmills",
+      "pub_date": "Mon, 23 Nov 2026 10:07:26 GMT",
+      "iso_date": "2026-11-23",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2M3dG1aem01ay1naXBseUx6NzdoazZjYVlEUDJ5U3R6azloekI5WlYwWDFwTU84Vm9pT1JrRjRyVUdRQlRSNkJvVGRBVlBJbUxfby04Y3BGdWpZRS1YZV9ZVUVMSEJ1bVNpUkFLUC1nNVB6YjFjX1FTR1psODAwVFdmVlJSSkluYlplbEZ5ZkNNQ2lu?oc=5",
+      "entities": [
+        "🏢 Stora Enso"
+      ],
+      "topics": [
+        "產能與營運"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 6.9,
+      "corroboration_count": 4
+    },
+    {
+      "region": "🇹🇼 台灣造紙四大廠 (Taiwan Paper: 正隆 榮成 永豐餘 華紙)",
+      "source": "Google News (台灣紙業: 正隆 榮成 永豐餘 華紙)",
+      "publisher": "MoneyDJ",
+      "tier": "Tier 2 (主流專業)",
+      "title": "正隆平陽廠產能逾百萬噸 寧平紙器廠估明年H1投產 - MoneyDJ",
+      "headline": "正隆平陽廠產能逾百萬噸 寧平紙器廠估明年H1投產",
+      "pub_date": "Fri, 20 Nov 2026 08:32:00 GMT",
+      "iso_date": "2026-11-20",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3RoR1Y3dTdFWk95ZS16NFpMN0ZlQjJmMV9zQlZNWFV2MFFHRWpsWmVTaGdPakJUaU55LXRBenpySmtfWnJocGExYUhDVUl4X25WZ2pUSXQ2c0lId2RzMXE3a0F3UE1xdkF0c2lQRFNEdExqSmpIR2NaUU1wWGJmRktLT1Z6cUJFcDUxWEg0VnQ4dw?oc=5",
+      "entities": [
+        "🏢 正隆 (1904)"
+      ],
+      "topics": [
+        "產能與營運"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 6.8,
+      "corroboration_count": 2
+    }
+  ]
+}

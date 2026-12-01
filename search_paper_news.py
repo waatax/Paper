@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Paperluz Intelligence Engine v6.0 (Institutional Multi-Tier Gate & Deduplication Edition)
-=========================================================================================
+Paperluz Intelligence Engine v7.0 (Institutional Multi-Tier Gate, Hard Noise Blocker & Portal Sync Edition)
+===========================================================================================================
 核心升級特點：
   1. 確定性時效閘門 (Deterministic Date Freshness Gate)：解析 RFC-2822 / ISO-8601 時間戳，嚴格剔除超過 N 天之過期舊聞 (解決 Yahoo Finance 歷史舊聞混入問題)。
-  2. 多語反噪音與語境消歧閘門 (Multi-Lingual Anti-Noise & Context Disambiguation Gate)：
-     - 攔截遊戲卡牌 (TCG 補充包「ザ・パック」偽陽性)、量化機器人股評 (Motley Fool / MarketBeat / Barchart)、SEO 假研報 (IndexBox / Future Market Insights) 與生活旅遊軟文。
+  2. 多語反噪音、網域封鎖與語境消歧閘門 (Multi-Lingual Anti-Noise & Hard Blocker Gate)：
+     - 攔截遊戲卡牌 (TCG 補充包「ザ・パック」偽陽性)、日本高爾夫贊助賽 (大王製紙エリエールレディス)、量化機器人股評、SEO 假研報 (IndexBox / Future Market Insights / SNS Insider)、靜態報價頁 (Quote & History / 企業情報 / 株価チャート) 與生活/社群軟文。
      - 針對高歧義詞彙（「紙杯」、「紙袋」、「ザ・パック」）強制要求產業鏈共現語境 (Co-occurrence Context)。
   3. 情報源權威分級 (Source Authority Tiering - Tier 1 / Tier 2 / Tier 3)：
-     - 自動識別媒體機構，賦予 Packaging Dive, Reuters, Lesprom, 日經, 日刊工業新聞, 工商時報, 經濟日報, 紙業網 等甲級權威源加權，並對內容農場降權。
+     - 自動識別媒體機構，賦予 Packaging Dive, Fastmarkets, Reuters, Lesprom, EUWID, Fordaq, Packaging Europe, 日經, 日刊工業新聞, 工商時報, 經濟日報, 紙業網 等甲級權威源加權，並對內容農場降權。
   4. 語義事件聚類與近重複去重 (Event Clustering & Near-Duplicate Deduplication)：
      - 基於 Token / 雙字元 (Bigram) Jaccard 相似度演算法，自動合併同一事件的多家媒體轉載，保留最高權威主報導並標註「多源交叉印證數 (Corroboration Count)」。
   5. 供應鏈環節映射與決策信號分類 (Supply Chain Stage & Actionable Signal Tagging)：
      - 自動歸類至「🌲 上游木片與林業」、「🧪 中游木漿與廢紙」、「🏭 原紙與箱板紙廠」、「🍱 下游紙器與食品包裝」、「⚖️ 綠色法規與ESG」。
-  6. SQLite 資料庫無縫聯動 (Automated DB Sync)：
-     - 支援將高價值情報自動寫入 `Reports/data/paperluz.db` (`industry_news` 與 `pipeline_logs`)，打通週報產製管線。
+  6. SQLite 資料庫與 Portal JSON 無縫聯動 (Automated DB & Portal Sync)：
+     - 自動確保 `Reports/data/paperluz.db` 具完整資料表結構並同步寫入 `industry_news` 與 `pipeline_logs`，同時輸出輕量 `Reports/data/latest_intelligence.json` 供 GitHub Pages 儀表板即時連動。
 """
 
 import sys
@@ -181,9 +181,27 @@ ENTITY_MAP = {
     "Metsa": "🏢 Metsä Board",
     "Billerud": "🏢 Billerud",
     "Pratt": "🏢 Pratt Industries",
-    "DS Smith": "🏢 DS Smith (IP)",
+    "DS Smith": "🏢 DS Smith (SMDS)",
+    "SMDS": "🏢 DS Smith (SMDS)",
+    "Tetra Pak": "🏢 Tetra Pak (利樂)",
+    "テトラパック": "🏢 Tetra Pak (利樂)",
+    "Karat Packaging": "🏢 Karat Packaging",
+    "Klabin": "🏢 Klabin (巴西)",
+    "Mercer": "🏢 Mercer International",
+    "Altri": "🏢 Altri (葡萄牙溶解漿)",
+    "Boreal Bioproducts": "🏢 Boreal Bioproducts",
+    "Emulco": "🏢 Emulco",
+    "Paxle": "🏢 Paxle Group",
+    "亞太森博": "🏢 亞太森博 (APRIL)",
+    "亚太森博": "🏢 亞太森博 (APRIL)",
+    "聯盛漿紙": "🏢 聯盛漿紙",
+    "联盛浆纸": "🏢 聯盛漿紙",
+    "廣西金桂": "🏢 廣西金桂 (APP)",
+    "广西金桂": "🏢 廣西金桂 (APP)",
+    "PT RAPP": "🏢 APRIL / PT RAPP",
     "正隆": "🏢 正隆 (1904)",
     "榮成": "🏢 榮成 (1909)",
+    "榮成低碳紙箱": "🏢 榮成 (1909)",
     "永豐餘": "🏢 永豐餘 (1907)",
     "華紙": "🏢 華紙 (1905)",
     "中華紙漿": "🏢 華紙 (1905)",
@@ -213,7 +231,7 @@ TOPIC_KEYWORDS = {
     "貿易救濟與關稅": ["dumping", "countervailing", "tariff", "trade dispute", "關稅", "反傾銷", "反補貼", "雙反", "救濟"]
 }
 
-# 負向噪音黑名單 (攔截卡牌遊戲、機器人股評、假市場報告、生活旅遊軟文)
+# 負向噪音黑名單 (攔截卡牌遊戲、高爾夫贊助賽、機器人股評、假市場報告、靜態行情頁、生活/社群軟文)
 NEGATIVE_PATTERNS = [
     r"マジック：ザ・ギャザリング",
     r"Magic:\s*The\s*Gathering",
@@ -226,23 +244,42 @@ NEGATIVE_PATTERNS = [
     r"GameWith",
     r"ポケモンカード",
     r"トレカ",
+    r"エリエールレディス",
+    r"JLPGA|LPGA|ゴルフニュース|リーダーボード|スコア結果",
     r"本日の【業種】騰落ランキング",
     r"マーケットカレンダー",
     r"2 surging\s+stocks",
     r"stocks to buy",
-    r"stock price, news, quote and history",
+    r"stock price,\s*news,\s*quote\s*(?:&|and)\s*history",
+    r"企業情報（決算時期|の株価チャート｜|株価・株式情報",
     r"Why .* Stock Is Trading (Up|Down) Today",
     r"Why .* Rallied Today",
+    r"Why Is .* Down .* Since Last Earnings",
+    r"Stock (?:Could|May) Be \d+% (?:Over|Under)valued",
+    r"Could .* Be \d+% (?:Over|Under)valued",
+    r"Is .* Undervalued Ahead of",
+    r"(?:Is|Are) Wall Street (?:Analysts )?Bullish",
+    r"Stock Seems About Right",
+    r"What .* Doubters Got Wrong",
+    r"underperforms .* when compared to competitors",
+    r"Pays \$[\d,]+ a Year",
+    r"Company News for (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)",
+    r"Video Coverage & Expert Talks",
     r"^Form 4 ",
     r"Dividend Analysis$",
     r"Options Market Predicting a Spike",
     r"Should Value Investors Buy",
     r"机构持仓风向标",
+    r"大宗交易成交合计",
     r"大觉寺",
     r"流水席",
     r"烘焙DIY体验课",
     r"Chiikawa彩绘机",
+    r"宝くじと夢のコラボ",
+    r"IKEA.*(?:ギフトバッグ|巾着袋|ミニ紙袋)",
+    r"QC Eco Run|Quezon Memorial Circle",
     r"Market Size, Share, Trends 203\d",
+    r"Market To 203\d.*IndexBox",
     r"Market in the Middle East: Size, Trends and Forecast",
     r"CAGR Until 203\d - EIN Presswire",
     r"個股概覽\s*\|\s*個股",
@@ -254,17 +291,28 @@ NEGATIVE_PATTERNS = [
     r"100元鈔票快變成銅板",
 ]
 
+# 硬性封鎖噪音媒體/內容農場/百科/社群網域
+BLOCKED_PUBLISHERS = [
+    "indexbox", "future market insights", "sns insider", "ein presswire",
+    "grand view research", "mordor intelligence", "facebook", "britannica",
+    "gdoゴルフニュース", "alba net", "dazn", "potato news today", "limo",
+    "gamewith", "yu-gi-oh.jp", "digital pr platform",
+]
+
 # 情報源權威分級 (Tier 1: +1.8, Tier 2: +0.8, Tier 3: -1.2)
 TIER1_PUBLISHERS = [
     "packaging dive", "fastmarkets", "risi", "reuters", "bloomberg", "lesprom",
     "fordaq", "wood central", "resource recycling", "recycling today", "pulp & paper",
-    "tissue world", "日本経済新聞", "日刊工業新聞", "ニュースイッチ", "時事ドットコム",
+    "tissue world", "euwid", "packaging europe", "pulpapernews",
+    "the straits times", "the business times", "the jakarta post",
+    "日本経済新聞", "日刊工業新聞", "ニュースイッチ", "時事ドットコム",
     "nhk", "工商時報", "經濟日報", "自由時報", "中央社", "紙業網", "纸业网", "卓創",
     "生意社", "證券時報", "证券时报", "上海證券報", "upm.com", "storaenso.com"
 ]
 
 TIER2_PUBLISHERS = [
     "packaging gateway", "packaging insights", "food processing", "bnamericas",
+    "papnews", "metissue", "sustainable japan", "vietnam economic times", "plastics news",
     "valor international", "corridor business journal", "central penn business journal",
     "財訊", "鉅亨網", "moneydj", "東方財富", "东方财富", "新浪", "中財網", "中财网",
     "搜狐", "證券之星", "证券之星", "tradingview", "愛媛新聞", "tbs news"
@@ -273,7 +321,7 @@ TIER2_PUBLISHERS = [
 TIER3_NOISE_PUBLISHERS = [
     "the motley fool", "barchart", "marketbeat", "simply wall st", "insider monkey",
     "zacks", "investing.com", "ein presswire", "future market insights", "indexbox",
-    "株探", "gamewith", "yu-gi-oh.jp"
+    "株探", "gamewith", "yu-gi-oh.jp", "kalkine"
 ]
 
 
@@ -325,7 +373,12 @@ def parse_pub_date(pub_date_str):
 
 
 def is_noise_article(title, publisher, entities, topics):
-    """多語反噪音與語境消歧閘門"""
+    """多語反噪音、網域硬封鎖與語境消歧閘門"""
+    pub_lower = (publisher or "").lower()
+    for bp in BLOCKED_PUBLISHERS:
+        if bp in pub_lower:
+            return True, f"Blocked noise publisher: {bp}"
+
     full_text = f"{title} - {publisher}"
     for pat in NEGATIVE_PATTERNS:
         if re.search(pat, full_text, re.IGNORECASE):
@@ -576,10 +629,44 @@ def sync_top_signals_to_db(articles, fetch_time_str, stats_summary):
     try:
         conn = sqlite3.connect(DB_PATH)
         cur = conn.cursor()
+        # 自動確保必要資料表存在 (相容 manage_db.py Schema v12.0+)
+        cur.execute("""
+            CREATE TABLE IF NOT EXISTS industry_news (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                article_id TEXT NOT NULL,
+                title TEXT NOT NULL,
+                region TEXT NOT NULL,
+                category TEXT NOT NULL,
+                tags TEXT NOT NULL,
+                publish_date TEXT NOT NULL,
+                obs_date TEXT NOT NULL,
+                source TEXT NOT NULL,
+                source_url TEXT,
+                summary TEXT NOT NULL,
+                impact_level TEXT CHECK(impact_level IN ('high', 'med', 'low')),
+                selected_for_report INTEGER DEFAULT 0,
+                status TEXT DEFAULT 'candidate' CHECK(status IN ('candidate', 'approved', 'archived')),
+                updated_at TEXT DEFAULT (datetime('now', 'localtime')),
+                UNIQUE(article_id)
+            )
+        """)
+        cur.execute("""
+            CREATE TABLE IF NOT EXISTS pipeline_logs (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                run_id TEXT NOT NULL,
+                run_date TEXT NOT NULL,
+                records_ingested INTEGER DEFAULT 0,
+                records_audited INTEGER DEFAULT 0,
+                errors_count INTEGER DEFAULT 0,
+                status TEXT NOT NULL,
+                log_summary TEXT,
+                created_at TEXT DEFAULT (datetime('now', 'localtime'))
+            )
+        """)
         obs_date = datetime.now().strftime("%Y-%m-%d")
 
         for art in articles:
-            if art["score"] < 6.0:
+            if art["score"] < 5.5:
                 continue
             hash_id = hashlib.md5(art["headline"].encode("utf-8")).hexdigest()[:8].upper()
             article_id = f"AUTO_{art['iso_date'].replace('-', '')}_{hash_id}"
@@ -623,7 +710,7 @@ def sync_top_signals_to_db(articles, fetch_time_str, stats_summary):
             ))
             ingested += 1
 
-        run_id = f"NEWS_V6_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
+        run_id = f"NEWS_V7_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
         cur.execute("""
             INSERT INTO pipeline_logs (run_id, run_date, records_ingested, records_audited, errors_count, status, log_summary)
             VALUES (?, ?, ?, ?, 0, 'SUCCESS', ?)
@@ -631,8 +718,8 @@ def sync_top_signals_to_db(articles, fetch_time_str, stats_summary):
 
         conn.commit()
         conn.close()
-    except Exception:
-        pass
+    except Exception as exc:
+        print(f"  ⚠️ SQLite 同步告警: {exc}", file=sys.stderr)
     return ingested
 
 
@@ -642,7 +729,7 @@ def run_news_aggregation(save_snapshot=False, quiet=False, top_signals=8, max_ag
     date_str = start_time.strftime('%Y-%m-%d')
 
     if not quiet:
-        print(f"[{now_str}] 🚀 啟動 Paperluz 產業情報自動聚合引擎 v6.0 (四層品質閘門＋語義聚類版)...")
+        print(f"[{now_str}] 🚀 啟動 Paperluz 產業情報自動聚合引擎 v7.0 (四層品質閘門＋硬噪音封鎖＋語義聚類版)...")
         print("=" * 82)
 
     tasks = []
@@ -696,7 +783,7 @@ def run_news_aggregation(save_snapshot=False, quiet=False, top_signals=8, max_ag
     db_synced_count = sync_top_signals_to_db(all_articles, now_str, gate_stats) if save_snapshot else 0
 
     aggregated_results = {
-        "engine_version": "Paperluz Engine v6.0 (Institutional Multi-Tier Gate & Deduplication Edition)",
+        "engine_version": "Paperluz Engine v7.0 (Institutional Multi-Tier Gate, Hard Noise Blocker & Portal Sync Edition)",
         "fetch_time": now_str,
         "date": date_str,
         "max_age_days": max_age_days,
@@ -742,10 +829,24 @@ def run_news_aggregation(save_snapshot=False, quiet=False, top_signals=8, max_ag
         with open(json_path, "w", encoding="utf-8") as f:
             json.dump(aggregated_results, f, ensure_ascii=False, indent=2)
 
+        # 輸出輕量級 Portal JSON 供 GitHub Pages 即時連動檢索
+        portal_json_path = os.path.join(SCRIPT_DIR, "Reports", "data", "latest_intelligence.json")
+        portal_payload = {
+            "engine_version": aggregated_results["engine_version"],
+            "fetch_time": now_str,
+            "date": date_str,
+            "quality_gate_stats": gate_stats,
+            "supply_chain_breakdown": stage_breakdown,
+            "total_articles": len(all_articles),
+            "top_signals": all_articles[:15],
+        }
+        with open(portal_json_path, "w", encoding="utf-8") as f:
+            json.dump(portal_payload, f, ensure_ascii=False, indent=2)
+
         # 輸出專家級 Markdown 簡報
         with open(md_path, "w", encoding="utf-8") as f:
             f.write(f"# Paperluz 全球與亞洲紙業情報週報快照（{date_str}）\n\n")
-            f.write(f"> **產出時間**：{now_str} ｜ **系統版本**：Paperluz Engine v6.0 ｜ **淨化有效情報**：{len(all_articles)} 則（原始抓取 {gate_stats['raw_fetched']} 則，剔除過期 {gate_stats['expired_dropped']} 則、攔截噪音 {gate_stats['noise_dropped']} 則、事件聚類合併 {gate_stats['duplicates_merged']} 則）\n\n")
+            f.write(f"> **產出時間**：{now_str} ｜ **系統版本**：Paperluz Engine v7.0 ｜ **淨化有效情報**：{len(all_articles)} 則（原始抓取 {gate_stats['raw_fetched']} 則，剔除過期 {gate_stats['expired_dropped']} 則、攔截噪音 {gate_stats['noise_dropped']} 則、事件聚類合併 {gate_stats['duplicates_merged']} 則）\n\n")
 
             f.write("## 📊 供應鏈情報環節分布 (Supply Chain Coverage)\n\n")
             f.write("| 供應鏈與決策維度 | 淨化情報數 | 佔比 |\n|:---|:---:|:---:|\n")
@@ -784,13 +885,13 @@ def run_news_aggregation(save_snapshot=False, quiet=False, top_signals=8, max_ag
             f.write("---\n*© 2026 光網資訊 Luznet ∕ Paperluz 產業情報. All rights reserved.*\n")
 
         if not quiet:
-            print(f"\n📄 快照與資料庫落盤完成：\n   - JSON: {json_path}\n   - MD:   {md_path}\n   - DB:   已自動同步 {db_synced_count} 則高分情報至 paperluz.db")
+            print(f"\n📄 快照與資料庫落盤完成：\n   - JSON:   {json_path}\n   - Portal: {portal_json_path}\n   - MD:     {md_path}\n   - DB:     已自動同步 {db_synced_count} 則高分情報至 paperluz.db")
 
     return aggregated_results
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Paperluz 全球與亞洲紙業情報自動聚合引擎 (v6.0)")
+    parser = argparse.ArgumentParser(description="Paperluz 全球與亞洲紙業情報自動聚合引擎 (v7.0)")
     parser.add_argument("--save", action="store_true", help="自動將抓取結果保存至 Reports/data/news_snapshots/ (JSON + MD) 並同步至 SQLite")
     parser.add_argument("--quiet", action="store_true", help="靜音模式，僅執行與存檔不輸出詳細清單")
     parser.add_argument("--top", type=int, default=8, help="萃取 Top N 條核心信號 (預設 8)")
