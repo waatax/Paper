@@ -1,6 +1,6 @@
 # Paperluz · 全球與亞洲紙業情報每週自動聚合標準作業程序 (SOP)
 > **Standard Operating Procedure: Weekly Pulp & Paper Intelligence Gathering & Aggregation Pipeline**  
-> **版本**：v3.0（全面涵蓋美國 IP/Westrock、歐洲 UPM、智利 Arauco/CMPC、全球木片鏈、日本三大廠、中國/印尼 APP 與台灣造紙鏈）  
+> **版本**：v4.0（升級至 `search_paper_news.py` Engine v8.0：17 軌 46 源、全球紙業法規雷達、直連 Tier-1 產業 RSS、零 SEO 假報告硬噪音封鎖與多維總結自動合成）  
 > **發行機構**：光網資訊 Luznet ∕ Paperluz 產業情報  
 
 ---
@@ -46,6 +46,13 @@
    - **🇺🇸 美國市場**：速食巨頭 (McDonald's/Starbucks) QSR 紙袋與模塑轉型、FDA 全氟化學物 (PFAS) 禁用、Graphic Packaging、Novolex、Huhtamaki。
    - **🇦🇺/🇳🇿 紐澳市場**：紐西蘭 Waste Minimisation 禁用難回收塑膠餐具、澳洲 APCO 2025/2026 包裝協議目標、Detmold Group、無氟植纖餐盒需求。
    - **🌏 東南亞市場**：SCG Packaging 綠色包裝併購擴產、印尼 APP Foopak BioContainer 出口、越南外銷包裝代工聚落。
+10. **⚖️ 全球紙業法規、碳定價、廢紙跨境與貿易關稅 (Global Regulatory Radar · v8.0 新增專軌)**：
+    - **🇪🇺 歐盟法規群**：EUDR 零毀林盡職調查 (DDS)、PPWR 包裝與包裝廢棄物法規（含 2030 一次性包裝限制）、PFHxA / PFAS 全氟禁令、CBAM 碳邊境調整機制、Waste Shipment Regulation 非 OECD 回收紙出口清單與 End-of-Waste 認定。
+    - **🇺🇸 美國與北美**：加州 SB 54 等各州 EPR 延伸生產者責任、FDA 食品接觸 PFAS 禁令、美國雙反關稅。
+    - **🇹🇼 台灣與 🇨🇳 中國**：台灣環境部碳費開徵與自主減量計畫 (SRF/沼氣)、減塑與循環資源法規；中國 GB 4806.10 食品接觸塗層國標、雙碳能耗與上期所紙漿/瓦楞原紙期貨監管。
+    - **🌐 貿易與直連產業媒體**：反傾銷 / FTA 關稅變動，以及直連 `Packaging Dive`、`Wood Central` 與 Google News 專屬 `site:` 頻道（`PULPAPERnews`、`EUWID`、`Lesprom`、`Packaging Europe`、`Packaging Insights`、`Resource Recycling`、`Recycling Today`）。
+11. **🚢 能源、煤炭、海運運價與期貨大宗定價 (Energy, Coal, Freight & Futures · v8.0 新增專軌)**：
+    - 布蘭特原油 (Brent)、秦皇島動力煤 (CCI 5500)、上海期貨交易所紙漿 (`SP`) 與瓦楞原紙 (`CM`) 期貨、SCFI 貨櫃與 BDI 乾散貨運價連動。
 
 ---
 
@@ -74,16 +81,21 @@
 在專案根目錄下執行以下指令：
 
 ```bash
-# 1. 執行即時新聞聚合並自動儲存當週快照 (JSON + MD)
+# 1. 執行 v8.0 即時新聞與法規聚合（預設近 7 天），自動儲存當週快照 (JSON + MD)、同步 paperluz.db 與 latest_intelligence.json
 python search_paper_news.py --save
 
-# 2. 靜音模式（適用於背景排程定時任務）
+# 2. 靜音模式（適用於每週五背景排程或 GitHub Actions）
 python search_paper_news.py --save --quiet
+
+# 3. 指定週報區間回補快照（範例：補抓 W50 2026-12-05 ~ 2026-12-11，不覆寫首頁最新 JSON）
+python search_paper_news.py --save --since 2026-12-05 --until 2026-12-11 --out-date 2026-12-11 --no-portal
 ```
 
 ### 產出檔案路徑：
-- **JSON 結構化數據**：`Reports/data/news_snapshots/news_snapshot_YYYY-MM-DD.json`
-- **Markdown 檢閱報告**：`Reports/data/news_snapshots/news_snapshot_YYYY-MM-DD.md`
+- **JSON 結構化數據（含 `regulatory_radar` / `sector_summaries` / `quant_highlights`）**：`Reports/data/news_snapshots/news_snapshot_YYYY-MM-DD.json`
+- **Markdown 高管檢閱報告（含法規雷達專章與分板塊總結）**：`Reports/data/news_snapshots/news_snapshot_YYYY-MM-DD.md`
+- **門戶即時快照 JSON**：`Reports/data/latest_intelligence.json`
+- **SQLite 關聯資料庫同步**：`Reports/data/paperluz.db`（寫入 `industry_news` 與 `pipeline_logs`）
 
 ---
 
@@ -99,37 +111,18 @@ $Trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Friday -At 4:30PM
 Register-ScheduledTask -TaskName "Paperluz_Weekly_News_Fetcher" -Action $Action -Trigger $Trigger -Description "每週五定時抓取全球與亞洲紙業情報快照"
 ```
 
-### 方案 B：GitHub Actions 定時工作流 (雲端自動化)
-可在 `.github/workflows/weekly_news.yml` 中建立定時工作流：
+### 方案 B：GitHub Actions 定時工作流 (雲端自動化 · 已部署)
+已於 `.github/workflows/weekly_news.yml` 正式建置，每週五自動執行 v8.0 情報聚合並提交快照與資料庫更新（搭配 `.github/workflows/weekly_newsletter.yml` 每週五 07:00 UTC+8 發信）：
 
 ```yaml
-name: Weekly Paper News Aggregation
+name: Paperluz Weekly Automated News & Regulatory Radar
 
 on:
   schedule:
-    # 每週五 UTC 08:00 (台北時間 16:00) 自動觸發
-    - cron: '0 8 * * 5'
+    # 每週五 UTC 07:30 (台北時間 15:30) 與每週四 UTC 22:00 (台北時間週五 06:00 發信前) 自動觸發
+    - cron: '0 22 * * 4'
+    - cron: '30 7 * * 5'
   workflow_dispatch:
-
-jobs:
-  aggregate-news:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Run News Aggregation Engine
-        run: |
-          python search_paper_news.py --save --quiet
-      - name: Commit & Push News Snapshots
-        run: |
-          git config --global user.name "Paperluz News Bot"
-          git config --global user.email "bot@paperluz.internal"
-          git add Reports/data/news_snapshots/
-          git commit -m "chore: auto-update weekly paper news snapshot [skip ci]" || exit 0
-          git push
 ```
 
 ---

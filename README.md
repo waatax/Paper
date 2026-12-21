@@ -4,7 +4,7 @@
 > 官方即時入口網站：[https://waatax.github.io/Paper/](https://waatax.github.io/Paper/) ｜ [English Edition](https://waatax.github.io/Paper/EN/)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online%20Active-brightgreen.svg)](https://waatax.github.io/Paper/)
-[![Weekly Issues](https://img.shields.io/badge/Weekly%20Reports-Issue%20001--019%20Published-blue.svg)](./Reports/)
+[![Weekly Issues](https://img.shields.io/badge/Weekly%20Reports-Issue%20001--021%20Published-blue.svg)](./Reports/)
 [![Formats](https://img.shields.io/badge/Formats-HTML%20%7C%20Markdown%20%7C%20A4%20PDF-orange.svg)](./Reports/)
 [![Bilingual](https://img.shields.io/badge/Language-繁體中文%20%7C%20English-purple.svg)](./EN/)
 [![Zero-Gap PDF](https://img.shields.io/badge/PDF-A4%20Zero--Gap%20Print-success.svg)](./Reports/)
@@ -30,7 +30,7 @@
    - 支援即時關鍵字搜尋與分類標籤過濾。
    - 內建 In-App Modal Reader，一鍵在線閱讀 HTML 完整報告、下載 A4 Zero-Gap 專業 PDF 或檢視 Markdown 原文。
 5. **大宗產業鏈六大核心連續動態雷達 (Continuous Market Radar)**：
-   - 連續時序追蹤涵蓋：1. 國際紙漿價格與長短纖價差走勢 (Suzano 12月全球漲價 +$20~$50 × PT RAPP 停工：12/3 NBSK 4,950 / BHKP 4,683 / SP2701 回挫 4,628 元 / 價差 267 元 / 港存 212.7 萬噸)、2. 全球紙品價格與原料利差 ($845 極值 × IP 12/3 拍板 0.359357 ADS 換股比、12/7 SMDS 上市 × 玖龍/理文/榮成/五洲 12/5–10 分批漲牛瓦 +50 元)、3. 地緣能源與台廠蒸氣成本 (美庫存激增壓回 Brent $92.94 / WTI $84.36 / 秦煤 CCI5500 1,017 元 / 台廠 SRF 50.4% 鎖蒸氣 NT$732)、4. 全球海運運價指數 (12/3 BDI 飆破 3,229 點逾兩月高 × SCFI 守 3,569.5 點且歐線 PSS 強漲)、5. 核心外匯匯率走勢 (USD/TWD 32.940, USD/CNY 6.6600, EUR/USD 1.0820, USD/BRL 週升 5.6% 至 5.6000)、6. 台灣四大紙廠月營收與財報 (榮成 12/3 提前完成第 30 次庫藏股 1,000 萬股、四雄靜待 12/10 公布 11 月正式營收)。
+   - 連續時序追蹤涵蓋：1. 國際紙漿價格與長短纖價差走勢 (W50 針闊價差縮至極窄 50 元 → W51 12/18 NBSK 彈至 4,800 / BHKP 4,683 / SP2701 4,570 元 / 價差 117 元 / 港存 212.7 萬噸)、2. 全球紙品價格與原料利差 (北美 $845 極值 × IP 12/7 完成 DS Smith 分拆 × 12/18 上期所全球首個瓦楞原紙期貨/期權 CM2705 首秀大漲 4.73% 收 2,702 元、成交 30.46 億、國廢飆至 1,626 元)、3. 地緣能源與台廠蒸氣成本 (Brent 12/18 重返 $90.01 / WTI $81.25 / 秦煤 CCI5500 創三年高 1,069 元 / 永豐餘與華紙 12/17 動土逾 3 億台東沼氣電廠推升台廠 SRF 至 50.6%、鎖蒸氣 NT$732)、4. 全球海運運價指數 (12/18 SCFI 連四漲衝破 3,812.91 點 × BDI 3,172 續居三千高檔)、5. 核心外匯匯率走勢 (USD/TWD 33.115, USD/CNY 6.7060, EUR/USD 1.0704, USD/BRL 5.6800)、6. 台灣四大紙廠 11 月官方營收與財報 (正隆 39.78 億 +9.03%、永豐餘 63.29 億 +6.04%、華紙 15.52 億 +4.53%、榮成前 11 月稅前大賺 6.07 億 EPS 0.47 轉盈並啟動第 31 次 2 萬張庫藏股)。
 6. **毛利敏感度動態試算器 (Sensitivity Simulator)**：
    - 即時模擬美廢進價、工紙售價與每噸蒸汽能耗成本對毛利率的影響。
 7. **全球法規倒數雷達 (Regulatory Milestones)**：
@@ -48,22 +48,23 @@ Paperluz/
 ├── .github/
 │   └── workflows/
 │       ├── deploy.yml                       ← GitHub Actions Pages 自動部署工作流
-│       └── weekly_newsletter.yml            ← 每週五自動派送電子報工作流 (定時/手動)
+│       ├── weekly_news.yml                  ← 每週五自動聚合全球紙業新聞與法規快照工作流 (v8.0)
+│       └── weekly_newsletter.yml            ← 每週五自動派送雙語電子報工作流 (v3.0 定時/手動)
 ├── .nojekyll                                ← 確保 GitHub Pages 繞過 Jekyll 靜態建置
 ├── index.html                               ← 繁體中文官方門戶首頁 (含電子報訂閱專區)
 ├── 404.html                                 ← 自訂 404 頁面 (支援雙語與暗色主題)
 ├── README.md                                ← 專案主說明文件
 ├── paperluz.md                              ← Paperluz 系統架構與業務規格書
 ├── convert_pdf.py                           ← 統一 Markdown / HTML 至 A4 PDF 轉檔引擎
-├── search_paper_news.py                     ← 全球與亞洲紙業新聞每週自動聚合引擎 (支援 --save / --quiet)
+├── search_paper_news.py                     ← 全球與亞洲紙業新聞/法規自動聚合引擎 v8.0 (17 軌 46 源 · --save / --since / --until)
 ├── EN/
 │   └── index.html                           ← 英文官方門戶首頁 (English Edition)
 └── Reports/
     ├── README.md                            ← 報告規範與標準範本規格
-    ├── SOP_Weekly_News_Aggregation.md       ← 全球與亞洲紙業情報每週自動聚合標準作業程序 (SOP v2.0)
+    ├── SOP_Weekly_News_Aggregation.md       ← 全球與亞洲紙業情報每週自動聚合標準作業程序 (SOP v4.0)
     ├── Paperluz_Newsletter_Template_Spec.md ← 視覺排版規格書 (v14.0，登錄食品包裝專欄與 12 大章節標準架構)
     ├── build_report.py                      ← 週報產製管線主腳本
-    ├── send_newsletter.py                   ← 雙語電子報自動派送引擎 (支援 SMTP/Dry-run)
+    ├── send_newsletter.py                   ← 雙語電子報自動派送引擎 v3.0 (全動態解析 + 法規雷達 + SMTP/Dry-run)
     ├── build_pdf.py                         ← Edge 無頭列印 PDF 產製器
     ├── templates/
     │   ├── report_template.html             ← 黃金 HTML 模板
@@ -111,7 +112,11 @@ Paperluz/
     ├── PaperLuz-018_2026-11-27.{html,md,pdf}
     ├── PaperLuz-018_2026-11-27_EN.{html,md,pdf}
     ├── PaperLuz-019_2026-12-04.{html,md,pdf}
-    └── PaperLuz-019_2026-12-04_EN.{html,md,pdf}
+    ├── PaperLuz-019_2026-12-04_EN.{html,md,pdf}
+    ├── PaperLuz-020_2026-12-11.{html,md,pdf}
+    ├── PaperLuz-020_2026-12-11_EN.{html,md,pdf}
+    ├── PaperLuz-021_2026-12-18.{html,md,pdf}
+    └── PaperLuz-021_2026-12-18_EN.{html,md,pdf}
 ```
 
 ---
@@ -120,6 +125,8 @@ Paperluz/
 
 | 期數 | 出刊日期 | 中文版 (HTML / PDF / MD) | 英文版 (HTML / PDF / MD) | 主題焦點 |
 |:---:|:---:|:---:|:---:|:---|
+| **021** | 2026-12-18 | [HTML](./Reports/PaperLuz-021_2026-12-18.html) · [PDF](./Reports/PaperLuz-021_2026-12-18.pdf) · [MD](./Reports/PaperLuz-021_2026-12-18.md) | [HTML](./Reports/PaperLuz-021_2026-12-18_EN.html) · [PDF](./Reports/PaperLuz-021_2026-12-18_EN.pdf) · [MD](./Reports/PaperLuz-021_2026-12-18_EN.md) | 全球首個瓦楞原紙期貨/期權 12/18 上期所掛牌（CM2705 首秀大漲 4.73% 收 2,702 元、成交 30.46 億、現貨瓦楞 2,778、國廢 1,626）× Stora Enso 12/15 股東會拍板分拆 120 萬公頃瑞典林地（Bergslagets Skogar 2027 上市 ＋ 18 年供木約）× 歐盟 12/18 公布 2027 非 OECD 廢紙出口清單（保留台灣/印度/東協）並啟動 PPWR 2030 徵詢 × 永豐餘與華紙砸逾 3 億台東沼氣電廠 12/17 動土（年產 1,200 萬度、SRF 50.6%）× 印尼普拉博沃查逾 50 萬噸紙漿出口差額 × Brent 重返 $90.01、秦煤 1,069 創三年高、SCFI 連四漲破 3,813 × EUDR 最後 12 天 |
+| **020** | 2026-12-11 | [HTML](./Reports/PaperLuz-020_2026-12-11.html) · [PDF](./Reports/PaperLuz-020_2026-12-11.pdf) · [MD](./Reports/PaperLuz-020_2026-12-11.md) | [HTML](./Reports/PaperLuz-020_2026-12-11_EN.html) · [PDF](./Reports/PaperLuz-020_2026-12-11_EN.pdf) · [MD](./Reports/PaperLuz-020_2026-12-11_EN.md) | IP 12/7 完成 DS Smith (SMDS) 倫敦/紐約分拆上市 × 台灣四雄 11 月官方營收全揭曉（正隆 39.78 億 +9.03%、永豐餘 63.29 億 +6.04%、華紙 15.52 億 +4.53%、榮成前 11 月稅前賺 6.07 億轉盈並啟動第 31 次 2 萬張庫藏股）× 中國 NBSK 4,750 vs. BHKP 4,700 壓出歷史極窄 50 元價差 × 國廢單週飆漲 +10.6% 至 1,622、上期所 12/11 核定 8 家瓦楞期貨交割庫 × 博匯 96.05% 通過停建 80 萬噸線並 7.02 億售廠予廣西金桂 × Brent 回落 $84.77、SCFI 跳升至 3,716 × Suzano 首獲 CDP Triple A |
 | **019** | 2026-12-04 | [HTML](./Reports/PaperLuz-019_2026-12-04.html) · [PDF](./Reports/PaperLuz-019_2026-12-04.pdf) · [MD](./Reports/PaperLuz-019_2026-12-04.md) | [HTML](./Reports/PaperLuz-019_2026-12-04_EN.html) · [PDF](./Reports/PaperLuz-019_2026-12-04_EN.pdf) · [MD](./Reports/PaperLuz-019_2026-12-04_EN.md) | Suzano 12 月全球闊葉漿提漲（歐美 +$50 / 中國 +$20 / 其餘亞洲 +$30）共振 PT RAPP 停工（12/3 NBSK 4,950 / BHKP 4,683，惟 SP2701 重挫 2.61% 收 4,628 元、港存 212.7 萬噸）× 中國玖龍/理文/榮成/五洲 12/5–10 分批漲牛瓦 +50 元（國廢止穩 1,466、白卡橫盤 3,700、博匯 12/7 表決 7.02 億售廠）× 12/3 BDI 飆破 3,229 點創逾兩月高、SCFI 守 3,569.5 點、美原油庫存激增壓回 Brent $92.94 × IP 12/3 確認 DS Smith 換股比 (0.359357 ADS) 12/7 SMDS 倒數 3 天 × 歐盟 12/1 達成 PPWR (<1噸豁免) 與 CBAM 417 品協議 × 榮成 12/3 完畢第 30 次庫藏股 1,000 萬股 × EUDR 最後 26 天 |
 | **018** | 2026-11-27 | [HTML](./Reports/PaperLuz-018_2026-11-27.html) · [PDF](./Reports/PaperLuz-018_2026-11-27.pdf) · [MD](./Reports/PaperLuz-018_2026-11-27.md) | [HTML](./Reports/PaperLuz-018_2026-11-27_EN.html) · [PDF](./Reports/PaperLuz-018_2026-11-27_EN.pdf) · [MD](./Reports/PaperLuz-018_2026-11-27_EN.md) | IP 董事會拍板分拆 DS Smith 並鎖定 $20 億減債 × 山鷹國際獲白衣騎士 3.66 億溢價 28% 要約解圍 11/26 漲停 × APRIL 捍衛營運、生意社 11/26 針葉漿強彈至 4,867 元 / 闊葉漿 4,640 元 × BDI 破三千收 3,107 點、布蘭特原油彈至 $94.61 × Copec 淨利 +45.6% / Arauco $4.7 億售林 × 正隆與永豐餘奪 TCSA/BSI 淨零大獎（台廠 SRF 首破 50.2%）× 歐盟 EUDR 最後 33 天倒數 |
 | **017** | 2026-11-20 | [HTML](./Reports/PaperLuz-017_2026-11-20.html) · [PDF](./Reports/PaperLuz-017_2026-11-20.pdf) · [MD](./Reports/PaperLuz-017_2026-11-20.md) | [HTML](./Reports/PaperLuz-017_2026-11-20_EN.html) · [PDF](./Reports/PaperLuz-017_2026-11-20_EN.pdf) · [MD](./Reports/PaperLuz-017_2026-11-20_EN.md) | 印尼震撼撤銷 APRIL 旗下 PT RAPP 338,536 公頃林地許可（針闊價差急縮至 205 元）× 巴西 Klabin 35 萬噸牛皮紙廠鍋爐爆炸急停工 × 正隆越南平陽廠突破百萬噸產能里程碑 × 永豐餘/華紙聯合法說警示大陸工紙無漲價空間 × 山鷹國際跌破 1 元緊急停牌 × CMPC 巴西廠 $6.7 億竣工、Arauco $4.7 億售林 × SCFI 美東失守 $9,000 |
@@ -170,11 +177,11 @@ python convert_pdf.py Reports/PaperLuz-004_2026-08-21.html
 Paperluz 支援將最新發布之產業情報自動寄送至訂閱者信箱（分流中文與英文雙名冊）：
 
 ```bash
-# 本地 Dry-Run 模擬生成 HTML 預覽與檢查派送名冊 (不發送郵件)
-python Reports/send_newsletter.py --issue 019 --dry-run
+# 本地 Dry-Run 模擬生成 HTML 預覽與檢查派送名冊 (不發送郵件，自動偵測最新第 021 期)
+python Reports/send_newsletter.py --issue 021 --dry-run
 
 # 單一信箱測試寄送
-python Reports/send_newsletter.py --issue 019 --test-email user@example.com --lang zh
+python Reports/send_newsletter.py --issue 021 --email user@example.com --lang zh
 
 # 檢視目前資料庫訂閱者名冊
 python Reports/data/manage_db.py list-subscribers
@@ -183,7 +190,9 @@ python Reports/data/manage_db.py list-subscribers
 python Reports/data/manage_db.py add-subscriber --email user@example.com --lang zh --company "正隆"
 ```
 
-- **定時自動出刊**：已內建 [`.github/workflows/weekly_newsletter.yml`](./.github/workflows/weekly_newsletter.yml)，每週五上午 07:00 (UTC+8) 自動執行出刊發信管線。
+- **每週五自動化雙工作流**：
+  - [`.github/workflows/weekly_news.yml`](./.github/workflows/weekly_news.yml)：每週五自動執行 `search_paper_news.py --save --quiet`（v8.0 46 源法規與產業情報引擎），歸檔當週快照並同步 SQLite 與 `latest_intelligence.json`。
+  - [`.github/workflows/weekly_newsletter.yml`](./.github/workflows/weekly_newsletter.yml)：每週五上午 07:00 (UTC+8) 自動執行 `send_newsletter.py` v3.0 雙語電子報出刊發信管線。
 - **發信服務憑證**：於 GitHub 倉庫 `Settings -> Secrets -> Actions` 配置 `SMTP_SERVER`、`SMTP_PORT`、`SMTP_USERNAME`、`SMTP_PASSWORD` 與 `SENDER_EMAIL` 即可無縫啟用。
 
 ---

@@ -1,364 +1,1013 @@
 {
-  "engine_version": "Paperluz Engine v7.0 (Institutional Multi-Tier Gate, Hard Noise Blocker & Portal Sync Edition)",
-  "fetch_time": "2026-12-04 10:32:05",
-  "date": "2026-12-04",
+  "engine_version": "Paperluz Engine v8.0 (Comprehensive Regulatory Radar, Direct Industry RSS & Executive Synthesis Edition)",
+  "fetch_time": "2026-12-21 09:54:04",
+  "date": "2026-12-18",
   "quality_gate_stats": {
-    "raw_fetched": 158,
-    "expired_dropped": 30,
-    "noise_dropped": 39,
-    "duplicates_merged": 7,
-    "clean_signals": 82
+    "raw_fetched": 355,
+    "expired_dropped": 176,
+    "noise_dropped": 63,
+    "feeds_total": 46,
+    "duplicates_merged": 22,
+    "clean_signals": 94
   },
   "supply_chain_breakdown": {
-    "🧪 上中游・木漿/廢紙/木片": 8,
-    "🏭 中游・造紙與箱板紙廠": 57,
-    "⚖️ 政策・全球法規與合規": 14,
-    "🍱 下游・食品包裝與替塑容器": 3
+    "⚖️ 政策・全球法規與合規": 29,
+    "🧪 上中游・木漿/廢紙/木片": 12,
+    "🏭 中游・造紙與箱板紙廠": 45,
+    "🚢 總經・能源與海運物流": 6,
+    "🍱 下游・食品包裝與替塑容器": 2
   },
-  "total_articles": 82,
+  "total_articles": 94,
   "top_signals": [
     {
-      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Arauco Chile / CMPC / Suzano)",
-      "source": "Google News (Arauco Chile & CMPC & Suzano Pulp)",
-      "publisher": "Fordaq",
+      "region": "⚖️ 全球紙業法規、禁塑、碳費與貿易關稅 (Global Regulations: EUDR / PPWR / CBAM / EPR / 台灣碳費)",
+      "source": "Google News (台灣碳費 環境部減塑 資源循環 紙容器法規)",
+      "publisher": "中央社 CNA",
       "tier": "Tier 1 (權威一手)",
-      "title": "CMPC completes over US$670 million modernization at Brazil pulp mill - Fordaq",
-      "headline": "CMPC completes over US$670 million modernization at Brazil pulp mill",
-      "pub_date": "Mon, 23 Nov 2026 05:08:41 GMT",
-      "iso_date": "2026-11-23",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBramdnVmgzam5BVmJWNUdaZWp1OTN4eDZhR3hHRi1VRHRZaTdScHJnbEVNYWhzUFJfam5FV3pGbFVvNnkzYWZOeW5ZYlRSMDFhTFMxMUNmaWtEZzRBSUpUV2V6WG4zdGFpSW1XUjVXbXgwMVBKSDJudURrbEFBZw?oc=5",
+      "title": "永豐餘台東建置沼氣發電設施年產1200萬度綠電| 全球中央 - 中央社 CNA",
+      "headline": "永豐餘台東建置沼氣發電設施年產1200萬度綠電| 全球中央",
+      "pub_date": "Fri, 18 Dec 2026 09:20:00 GMT",
+      "iso_date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBazVER1RkU21NUDM2UENuOGJzRm1WZFQtZVM1eG5IMFhscmVuUUtkbjVtVnBWYjJlUHRVNTBfRVFFVVpvRFhNM1FoNjVwTzNSNkRtSGhKaVlJeDJocWtlZ2FnR0VRdw?oc=5",
       "entities": [
-        "🏢 CMPC"
+        "🏢 永豐餘 (1907)"
       ],
       "topics": [
-        "產能與營運",
-        "大宗木片與原料"
+        "綠色法規與ESG",
+        "能源與海運物流"
+      ],
+      "regulatory_pillars": [
+        "🇹🇼 台灣碳費、減塑與資源循環"
       ],
       "numbers": [
-        "$670 million"
+        "1200萬"
       ],
-      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
-      "signal_type": "🟣 產能與工廠動態",
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
       "score": 10.0,
-      "corroboration_count": 3
-    },
-    {
-      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Arauco Chile / CMPC / Suzano)",
-      "source": "Google News (Arauco Chile & CMPC & Suzano Pulp)",
-      "publisher": "CPG Click Oil and Gas",
-      "tier": "Tier 2 (主流專業)",
-      "title": "CMPC completes $670 million upgrade at Guaíba pulp mill in Rio Grande do Sul, boosting Line 2 by 350,000 metric tons annually and reducing Line 1 costs by 21% - CPG Click Oil and Gas",
-      "headline": "CMPC completes $670 million upgrade at Guaíba pulp mill in Rio Grande do Sul, boosting Line 2 by 350,000 metric tons annually and reducing Line 1 costs by 21%",
-      "pub_date": "Sat, 21 Nov 2026 16:29:00 GMT",
-      "iso_date": "2026-11-21",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOY2RpRVRYbFF2N1o0SWxlNElaTzlFZV9uU3ZfYzFONGEwak5qZ3A4dzR2YWkwcW9tRUFTNjhHNEUwYzR3UlN0cEh0c3U1X3c2REhyalczanl4Nl9IaGg2OGpaWWNiMFdfRkpvZzdKdTFoUWdiSjAyYWlUXzVONVpieGN0ZmdPRUU4eXcwZmZuY0MxQnY3R29VaWRjeTF1cE54WHpXOWU5NU5ncnJsUml6N3phdE9JNTdsVHZhRC04X1VtNm0zWE4wTERxV0VhZGlfYVNlNUJfemhmNmVJRF80SkhveVFpeXB2WjRaSk5mVDA5dk1jRVJDaEhHTmI2Z09fQzVhX2JTTQ?oc=5",
-      "entities": [
-        "🏢 CMPC"
-      ],
-      "topics": [
-        "產能與營運",
-        "大宗木片與原料"
-      ],
-      "numbers": [
-        "$670 million",
-        "21%"
-      ],
-      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
-      "signal_type": "🟣 產能與工廠動態",
-      "score": 8.8,
-      "corroboration_count": 1
-    },
-    {
-      "region": "🇺🇸 北美造紙與包裝巨頭 (US Paper & Packaging: IP / Smurfit Westrock / PCA)",
-      "source": "Yahoo Finance (International Paper - IP)",
-      "publisher": "Yahoo Finance (International Paper - IP)",
-      "tier": "Tier 2 (主流專業)",
-      "title": "International Paper Approves DS Smith Spin-Off, Targets $2 Billion Debt Reduction",
-      "headline": "International Paper Approves DS Smith Spin-Off, Targets $2 Billion Debt Reduction",
-      "pub_date": "Mon, 23 Nov 2026 22:12:15 +0000",
-      "iso_date": "2026-11-23",
-      "link": "https://www.marketbeat.com/instant-alerts/event-international-paper-approves-ds-smith-spin-off-targets-2-billion-debt-reduction-2026-11-23/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "entities": [
-        "🏢 International Paper",
-        "🏢 DS Smith (SMDS)"
-      ],
-      "topics": [
-        "財報與併購"
-      ],
-      "numbers": [
-        "$2 Billion"
-      ],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🟢 財報與資本運作",
-      "score": 8.7,
-      "corroboration_count": 1
-    },
-    {
-      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Arauco Chile / CMPC / Suzano)",
-      "source": "Google News (Arauco Chile & CMPC & Suzano Pulp)",
-      "publisher": "TradingView",
-      "tier": "Tier 2 (主流專業)",
-      "title": "Brazil's Suzano to raise pulp prices globally in December, source says - TradingView",
-      "headline": "Brazil's Suzano to raise pulp prices globally in December, source says",
-      "pub_date": "Tue, 01 Dec 2026 15:21:26 GMT",
-      "iso_date": "2026-12-01",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeERGc0VVdklmWVZZSmFSX1lZcUg1ZDBvLVNuRW16MzE3c1Y3OHZ2NEFtbXFBQVBsVjZ1MTdSZG0yRmJoQ1Jlb1FTLXA2eWJyeGVUNi1yQkhRU3RTSVg2Q0pOSVZncnpEbUN6aFNDTURubmlNQmJ4RkNad2xfZlhxeHJicjZ6MlhVRWNSa3ZSNE9ldjJMdFFLekhUTUJIOHFrRTFmUkR3dGRtbHBobUw5RE82Q0F6RVYzYUxUb3FyVXRNUWZqZHdaZ21rRGRxcV9KT19YUnRn?oc=5",
-      "entities": [
-        "🏢 Suzano"
-      ],
-      "topics": [
-        "價格與調幅",
-        "大宗木片與原料"
-      ],
-      "numbers": [],
-      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
-      "signal_type": "🔴 價格與利差信號",
-      "score": 8.5,
-      "corroboration_count": 1
-    },
-    {
-      "region": "🪵 全球木片、廢紙與纖維原料鏈 (Woodchips, OCC & Global Fiber)",
-      "source": "Google News (Global Woodchips & Pulpwood Trade)",
-      "publisher": "Wood Central",
-      "tier": "Tier 1 (權威一手)",
-      "title": "Up to 20 More US Paper Mills Could Shut as Pulp Moves Overseas - Wood Central",
-      "headline": "Up to 20 More US Paper Mills Could Shut as Pulp Moves Overseas",
-      "pub_date": "Sun, 29 Nov 2026 15:19:20 GMT",
-      "iso_date": "2026-11-29",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52UWFrc21FUHBHLWNZSUNQMlA3UDZwMGNqSngwTGZuYTVMMmNNZkdZTzZaZEF0Y001NWhEQTBITGZEY0RkYzNvZUV5ZTR5cTlVdnFVNlJkZTgwazJsRVBJ?oc=5",
-      "entities": [],
-      "topics": [
-        "產能與營運",
-        "大宗木片與原料"
-      ],
-      "numbers": [],
-      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
-      "signal_type": "🟣 產能與工廠動態",
-      "score": 7.9,
-      "corroboration_count": 1
-    },
-    {
-      "region": "🇺🇸 北美造紙與包裝巨頭 (US Paper & Packaging: IP / Smurfit Westrock / PCA)",
-      "source": "Google News (US Containerboard & Packaging)",
-      "publisher": "Packaging Dive",
-      "tier": "Tier 1 (權威一手)",
-      "title": "Smurfit Westrock, known for corrugated, invests in consumer packaging plant - Packaging Dive",
-      "headline": "Smurfit Westrock, known for corrugated, invests in consumer packaging plant",
-      "pub_date": "Wed, 02 Dec 2026 16:14:52 GMT",
-      "iso_date": "2026-12-02",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQW41aC0xUGVhc0l1QW5ZMkF5NG5EZm5TYnBkcFdralJPZzREcHNULUp1RG5kTmF3ZnR2WWFkRkpBRE9fUzlDb0c5RlhWbHpycWRvZVl5elR0V01yVGM5SW1NNUpXZWd6cGR2akl4dDhlZGtaUC1jMGl1R01wNUc1WE5nRzg4N0Nvc1BfcnVoeF9CNEQxam12MlBzNGJFQV9xcGRYX0MtTzItT1lMbFZkb1VLRzFjckpJNVV5cVNKQWdjbVhC?oc=5",
-      "entities": [
-        "🏢 Smurfit Westrock"
-      ],
-      "topics": [
-        "產能與營運"
-      ],
-      "numbers": [],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🟣 產能與工廠動態",
-      "score": 7.8,
       "corroboration_count": 2
     },
     {
-      "region": "🇹🇼 台灣造紙四大廠 (Taiwan Paper: 正隆 榮成 永豐餘 華紙)",
-      "source": "Google News (台灣紙業: 正隆 榮成 永豐餘 華紙)",
-      "publisher": "工商時報",
-      "tier": "Tier 1 (權威一手)",
-      "title": "正隆越南平陽廠工紙產能破百萬噸董座鄭人銘：一條龍全力搶攻東南亞市場- 產業 - 工商時報",
-      "headline": "正隆越南平陽廠工紙產能破百萬噸董座鄭人銘：一條龍全力搶攻東南亞市場- 產業",
-      "pub_date": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "iso_date": "2026-11-20",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wLXUzZjF0X2U2cm1BMXNmenBBclpSWkJINk9nY1FoNVQ1NWtfcVlscklxNlVPd3Itd3ZUTmVjSEw3WDZEeUF0SEVfZzJsUEVLVEcwdjAzQ0VVYmY3SXNr?oc=5",
+      "region": "⚖️ 全球紙業法規、禁塑、碳費與貿易關稅 (Global Regulations: EUDR / PPWR / CBAM / EPR / 台灣碳費)",
+      "source": "Google News (台灣碳費 環境部減塑 資源循環 紙容器法規)",
+      "publisher": "鉅亨網",
+      "tier": "Tier 2 (主流專業)",
+      "title": "永豐餘於華紙台東廠建置沼氣發電設施 年發電量達1200萬度 - 鉅亨網",
+      "headline": "永豐餘於華紙台東廠建置沼氣發電設施 年發電量達1200萬度",
+      "pub_date": "Thu, 17 Dec 2026 10:11:20 GMT",
+      "iso_date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40MUFWUTVOTm1JcDhOcHlid2NKVWwwcTBWdUlqb1dvZ2NJV0dpazFTM1U3LVFkWXNYcmJGSU5lclBHTFRzVm5oT3JXUWFyOGs?oc=5",
       "entities": [
-        "🏢 正隆 (1904)"
+        "🏢 永豐餘 (1907)",
+        "🏢 華紙 (1905)"
       ],
       "topics": [
-        "產能與營運"
+        "綠色法規與ESG",
+        "能源與海運物流"
+      ],
+      "regulatory_pillars": [
+        "🇹🇼 台灣碳費、減塑與資源循環"
+      ],
+      "numbers": [
+        "1200萬"
+      ],
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 10.0,
+      "corroboration_count": 2
+    },
+    {
+      "region": "⚖️ 全球紙業法規、禁塑、碳費與貿易關稅 (Global Regulations: EUDR / PPWR / CBAM / EPR / 台灣碳費)",
+      "source": "Google News (台灣碳費 環境部減塑 資源循環 紙容器法規)",
+      "publisher": "民報",
+      "tier": "Tier 2 (主流專業)",
+      "title": "永豐餘推循環經濟再下一城 華紙台東廠沼氣發電拚明年上路 - 民報",
+      "headline": "永豐餘推循環經濟再下一城 華紙台東廠沼氣發電拚明年上路",
+      "pub_date": "Thu, 17 Dec 2026 04:08:43 GMT",
+      "iso_date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ReDJqcV9nUnk3aUZrVnc5dkt6TUdXVHhvYklGUHdyanlIeXgyN2E2b0Y1YmZmX3JDSzNVREdkdGNsem92X25yeW15QnJnbUpqWDNpT29wREVfMnpVSms0TGk5bGE?oc=5",
+      "entities": [
+        "🏢 永豐餘 (1907)",
+        "🏢 華紙 (1905)"
+      ],
+      "topics": [
+        "綠色法規與ESG",
+        "能源與海運物流"
+      ],
+      "regulatory_pillars": [
+        "🇹🇼 台灣碳費、減塑與資源循環"
       ],
       "numbers": [],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🟣 產能與工廠動態",
-      "score": 7.8,
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 10.0,
       "corroboration_count": 1
     },
     {
-      "region": "🇺🇸 北美食品包裝與速食連鎖紙袋容器 (US Food Packaging: Paper Bags / Cups / Molded Fiber)",
-      "source": "Google News (US Food Packaging & Paper Bags)",
-      "publisher": "TradingView",
+      "region": "⚖️ 全球紙業法規、禁塑、碳費與貿易關稅 (Global Regulations: EUDR / PPWR / CBAM / EPR / 台灣碳費)",
+      "source": "Google News (台灣碳費 環境部減塑 資源循環 紙容器法規)",
+      "publisher": "信傳媒",
       "tier": "Tier 2 (主流專業)",
-      "title": "Karat Packaging Expands Buyback Authorization to $25 Million, Reports New Chain Wins - TradingView",
-      "headline": "Karat Packaging Expands Buyback Authorization to $25 Million, Reports New Chain Wins",
-      "pub_date": "Mon, 30 Nov 2026 21:13:00 GMT",
-      "iso_date": "2026-11-30",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbGZ0bkpQMGV6bTNkeFpTVXRZMUpEMXJWWmZHYURmVDlLUnNGYnhiWWN2OWtVRUREazlCcXAtelF2VFN3WUR6cDM1SGl2aHNJaXhOaHJtSXlEMm9BQkU0cmd5ZVJtSEJIZWR1YWY3cURwNF9ocGtvYWU3Q0Q0dmpFb3dTWnBxMlVaMC0wTUVlaGRDMGh4aVhaQ3pHTjc1RDhYdWFGN0ZaSkVPSlE2QktPdldSUW8taEdYWkZabHNEeklmaWNSekk5bUszRTVLcjd1VWJ5Q2hRSjFWRmQ2?oc=5",
+      "title": "永豐餘於華紙台東廠新設「沼氣發電」機組 新當選縣長吳秀華出席動土典禮 - 信傳媒",
+      "headline": "永豐餘於華紙台東廠新設「沼氣發電」機組 新當選縣長吳秀華出席動土典禮",
+      "pub_date": "Thu, 17 Dec 2026 23:27:44 GMT",
+      "iso_date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TbURDeVNhUHlQazY5eDF3b01UX1dOWGFzRU9sUktFNGJEdHpiUTdmNGlZQ1JBTk1WQnhqMEFCYjZUSDJUREIzSEJyOWFuQU9wWTB4Q1FJZW5nUQ?oc=5",
       "entities": [
-        "🏢 Karat Packaging"
+        "🏢 永豐餘 (1907)",
+        "🏢 華紙 (1905)"
       ],
       "topics": [
-        "產能與營運"
+        "產能與營運",
+        "綠色法規與ESG",
+        "能源與海運物流"
       ],
-      "numbers": [
-        "$25 Million"
+      "regulatory_pillars": [
+        "🇹🇼 台灣碳費、減塑與資源循環"
       ],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🟣 產能與工廠動態",
-      "score": 7.6,
+      "numbers": [],
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 10.0,
       "corroboration_count": 1
     },
     {
-      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Arauco Chile / CMPC / Suzano)",
-      "source": "Google News (Arauco Chile & CMPC & Suzano Pulp)",
-      "publisher": "PapNews",
-      "tier": "Tier 2 (主流專業)",
-      "title": "BNDES approves BRL 97.9 million for 47 Suzano research projects - PapNews",
-      "headline": "BNDES approves BRL 97.9 million for 47 Suzano research projects",
-      "pub_date": "Tue, 24 Nov 2026 14:18:43 GMT",
-      "iso_date": "2026-11-24",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRVThaN1VUZmZBdzUwZ1dnYjQ1YXpMbHdiSk9FYnIwdW55X3hueGxEM1lueUU3M0U2SmRUT1YzMEtPX1BaT01lWm0za044QUZCamZsR0t6bGlPcThaZ1o5SXlGZHVOeXFEN3c?oc=5",
+      "region": "🇪🇺 歐洲紙業與生物材料龍頭 (Europe Leaders: UPM / Stora Enso / Mondi / DS Smith / Metsä)",
+      "source": "Google News (Europe Pulp & Packaging: UPM / Stora Enso / Mondi / Billerud / DS Smith)",
+      "publisher": "Packaging Insights",
+      "tier": "Tier 1 (權威一手)",
+      "title": "Arla Foods, Stora Enso & Blue Ocean Closures target fiber-based dairy lids - Packaging Insights",
+      "headline": "Arla Foods, Stora Enso & Blue Ocean Closures target fiber-based dairy lids",
+      "pub_date": "Thu, 17 Dec 2026 08:04:14 GMT",
+      "iso_date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2NoVzdvU29mbTB0N0ZVVnBUaVhvcVJNNGhnT1M3NkttQWF2OGJQa2RtQWNGazhaeXF0UEZRdmNNQVNxSE8zUjZ0Y0MtWUlTLXFMUldLczZWVldKUDhaVG5OU0l3X1doZmVGemZXRzhEVU1DXzF3cExpeFh0QTNUaWRB?oc=5",
       "entities": [
-        "🏢 Suzano"
+        "🏢 Stora Enso",
+        "🏢 Blue Ocean Closures"
       ],
       "topics": [
-        "產能與營運"
+        "產能與營運",
+        "食品包裝與容器",
+        "紙模塑與植纖餐具",
+        "包裝禁塑法規與認證"
       ],
-      "numbers": [
-        "97.9 million"
-      ],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🟣 產能與工廠動態",
-      "score": 7.6,
+      "regulatory_pillars": [],
+      "numbers": [],
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 10.0,
       "corroboration_count": 1
     },
     {
-      "region": "🇪🇺 歐洲紙業與生物材料龍頭 (Europe Leaders: UPM / Stora Enso / Mondi / PPWR)",
-      "source": "Google News (EU Packaging Regulations: PPWR / EUDR / PFHxA)",
-      "publisher": "Packaging Gateway",
-      "tier": "Tier 2 (主流專業)",
-      "title": "Pharma packaging costs & PPWR: What’s driving 2026 prices - Packaging Gateway",
-      "headline": "Pharma packaging costs & PPWR: What’s driving 2026 prices",
-      "pub_date": "Tue, 24 Nov 2026 12:40:16 GMT",
-      "iso_date": "2026-11-24",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXF2UGFSVkxCS19qYkpXUDdOZURYNXZxSjRWRXd3OWZHTjd1OEpySWltMEhka3BWZnF5TDBraVdka1d6d3hvSk5JODFmbHhTelktT0dZVEtYOE1iU3pqNFJTN2l1QnJST1JvUmJlcVRCWGlIQWVtUFBDZVJaSnQ4MkFpbTdzekdOSmowS245aTlqQS1pMTZrRUtNZ1Q4dw?oc=5",
-      "entities": [],
+      "region": "🇹🇼 台灣造紙四大廠 (Taiwan Paper: 正隆 榮成 永豐餘 華紙)",
+      "source": "Google News (台灣紙業: 正隆 榮成 永豐餘 華紙 營收/綠電/產能)",
+      "publisher": "工商時報",
+      "tier": "Tier 1 (權威一手)",
+      "title": "永豐餘華紙打造台東沼氣發電設施創造三大綠電紅利- 產業 - 工商時報",
+      "headline": "永豐餘華紙打造台東沼氣發電設施創造三大綠電紅利- 產業",
+      "pub_date": "Thu, 17 Dec 2026 03:47:00 GMT",
+      "iso_date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0VXYtUUJPVVFlZmt5ZklDN2dzQklzRmFmcjBOWUU3QnNXeEZqTEdybkxTSV8wRDRaOC1vVWxKV1J5QkJUdUxQM2pHeVRJMkxPa3lYSFhMenBraXB0ZUtV?oc=5",
+      "entities": [
+        "🏢 永豐餘 (1907)",
+        "🏢 華紙 (1905)"
+      ],
       "topics": [
-        "價格與調幅",
-        "綠色法規與ESG"
+        "綠色法規與ESG",
+        "能源與海運物流"
+      ],
+      "regulatory_pillars": [
+        "🇹🇼 台灣碳費、減塑與資源循環"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 10.0,
+      "corroboration_count": 1
+    },
+    {
+      "region": "⚖️ 全球紙業法規、禁塑、碳費與貿易關稅 (Global Regulations: EUDR / PPWR / CBAM / EPR / 台灣碳費)",
+      "source": "Google News (中國 GB 4806 / 環保限塑 / 雙碳造紙政策)",
+      "publisher": "纸业网",
+      "tier": "Tier 1 (權威一手)",
+      "title": "瓦楞原纸期货首批交割厂库出炉，玖龙、山鹰等8 家企业入选 - 纸业网",
+      "headline": "瓦楞原纸期货首批交割厂库出炉，玖龙、山鹰等8 家企业入选",
+      "pub_date": "Mon, 14 Dec 2026 02:25:05 GMT",
+      "iso_date": "2026-12-14",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoQmFaNFBnN0I5XzViWnhDMnFKalRLSEpiRUpFZjFRajdVWHRNNHZhWk1HOEpERFdZT01vRlJVcjVNLWFYTkh3Ylh5LTZOMnhfb3ZHc1JUOHgzVVhocHNhbW85MjU3Z09qSTV1UE9ua3ZNZw?oc=5",
+      "entities": [
+        "🏢 玖龍紙業 (Nine Dragons)",
+        "🏢 山鷹國際 (Shanying)"
+      ],
+      "topics": [
+        "價格與調幅"
+      ],
+      "regulatory_pillars": [
+        "🇨🇳 中國 GB 4806 / 雙碳與期貨監管"
       ],
       "numbers": [],
       "supply_chain_stage": "⚖️ 政策・全球法規與合規",
       "signal_type": "🔴 價格與利差信號",
-      "score": 7.1,
+      "score": 10.0,
       "corroboration_count": 1
     },
     {
-      "region": "🇹🇼 台灣食品包裝與容器 (Taiwan Food Packaging: 紙袋/紙杯/紙模塑/紙盒/非塑容器)",
-      "source": "Google News (華紙 益利疊 非塑食安 正隆 食品包裝)",
-      "publisher": "MoneyDJ",
-      "tier": "Tier 2 (主流專業)",
-      "title": "正隆平陽廠產能逾百萬噸 寧平紙器廠估明年H1投產 - MoneyDJ",
-      "headline": "正隆平陽廠產能逾百萬噸 寧平紙器廠估明年H1投產",
-      "pub_date": "Fri, 20 Nov 2026 08:32:00 GMT",
-      "iso_date": "2026-11-20",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3RoR1Y3dTdFWk95ZS16NFpMN0ZlQjJmMV9zQlZNWFV2MFFHRWpsWmVTaGdPakJUaU55LXRBenpySmtfWnJocGExYUhDVUl4X25WZ2pUSXQ2c0lId2RzMXE3a0F3UE1xdkF0c2lQRFNEdExqSmpIR2NaUU1wWGJmRktLT1Z6cUJFcDUxWEg0VnQ4dw?oc=5",
-      "entities": [
-        "🏢 正隆 (1904)"
-      ],
-      "topics": [
-        "產能與營運"
-      ],
-      "numbers": [],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🟣 產能與工廠動態",
-      "score": 6.8,
-      "corroboration_count": 1
-    },
-    {
-      "region": "🇹🇼 台灣造紙四大廠 (Taiwan Paper: 正隆 榮成 永豐餘 華紙)",
-      "source": "Google News (台灣紙業: 正隆 榮成 永豐餘 華紙)",
-      "publisher": "經濟日報",
+      "region": "🇨🇱/🇧🇷 南美主要漿廠 (South America Pulp Giants: Suzano / Arauco / CMPC / Eldorado / Klabin)",
+      "source": "Google News (Suzano / Arauco / CMPC / Eldorado / Klabin Pulp)",
+      "publisher": "PULPAPERnews.com",
       "tier": "Tier 1 (權威一手)",
-      "title": "正隆連兩年獲淨零產業競爭力獎肯定 工紙碳排強度年減5.63% - 經濟日報",
-      "headline": "正隆連兩年獲淨零產業競爭力獎肯定 工紙碳排強度年減5.63%",
-      "pub_date": "Tue, 24 Nov 2026 06:50:47 GMT",
-      "iso_date": "2026-11-24",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1idWJJTFMtcUdlRXNhS0dTZzlqeDl6X0VYdk5OdXc1NWhnVjgzSWJtTUFOWkZxNHZXbjIwWnJaSjdFamMtUVZ0RzdjQWh0XzBZRDJXMWlIQk42d9IBX0FVX3lxTE4zX250TlFnNGc0U2lOXzRoRDQybk5xVzN3OTNWbzFkblNZQi1jZTd2d3pjX2lVbGtuY3lzcmZFLTNITTdRUzR6UTJZVkdjZkk0UEpRaVU3b0FvbEdqVnJr?oc=5",
+      "title": "14 years in, Eldorado's pulp mill runs 20% above its nameplate - PULPAPERnews.com",
+      "headline": "14 years in, Eldorado's pulp mill runs 20% above its nameplate",
+      "pub_date": "Tue, 15 Dec 2026 12:49:28 GMT",
+      "iso_date": "2026-12-15",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1FnLVJTWDRtOVFob0lIbW9KYkxXNlRyV3BkOWdQMXF3MlZmRnFQSVY2NEdtaGRZYnBzVm5uaW5PTmUtWEVkTGlfTGFseE1rS3FmcFhRQllvb2RXUU9IQmJFN3BKTl85WGVTbEZyNEFuT01XUFg2YTFlQk5TMlVvdkRpYTIwZTNveEptWnhwOTZkVl9jMk53X2s5QXZIWldMWWc?oc=5",
       "entities": [
-        "🏢 正隆 (1904)"
+        "🏢 Eldorado Brasil"
       ],
-      "topics": [],
+      "topics": [
+        "產能與營運",
+        "大宗木片與原料"
+      ],
+      "regulatory_pillars": [],
       "numbers": [
-        "5.63%"
+        "20%"
       ],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🔵 新材與包裝轉型",
-      "score": 6.7,
+      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 9.9,
       "corroboration_count": 1
     },
     {
-      "region": "🇪🇺 歐洲紙業與生物材料龍頭 (Europe Leaders: UPM / Stora Enso / Mondi / PPWR)",
-      "source": "Yahoo Finance (Stora Enso - SEOAY)",
-      "publisher": "Yahoo Finance (Stora Enso - SEOAY)",
-      "tier": "Tier 2 (主流專業)",
-      "title": "Stora Enso Oyj (HLSE:STERV) Keeps Central European Mills On Undervalued View Faces A Fresh Test",
-      "headline": "Stora Enso Oyj (HLSE:STERV) Keeps Central European Mills On Undervalued View Faces A Fresh Test",
-      "pub_date": "Mon, 23 Nov 2026 11:11:06 +0000",
-      "iso_date": "2026-11-23",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stora-enso-oyj-hlse-sterv-111106923.html?.tsrc=rss",
+      "region": "🇪🇺 歐洲紙業與生物材料龍頭 (Europe Leaders: UPM / Stora Enso / Mondi / DS Smith / Metsä)",
+      "source": "Google News (Europe Pulp & Packaging: UPM / Stora Enso / Mondi / Billerud / DS Smith)",
+      "publisher": "Lesprom Network",
+      "tier": "Tier 1 (權威一手)",
+      "title": "Stora Enso shareholders approve spin-off of Swedish forests into Bergslagets Skogar - Lesprom Network",
+      "headline": "Stora Enso shareholders approve spin-off of Swedish forests into Bergslagets Skogar",
+      "pub_date": "Wed, 16 Dec 2026 17:46:39 GMT",
+      "iso_date": "2026-12-16",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0k1aS1XRWVqRHJud1htbldFblNXSUUxeWl4UEdLX2tHVlJ1RnEtVlV1RUYwVlVhNUZxNm9rOXJXZzBzdmgtVWlHdnRiMnNXWmpUbHFYYW9oNDhvRXRycmVkdzY0cDdwUm5ERGxkQ29hcUZHYWZOZURpT3RRM29mWC1KWTE1TTNSdXB2WmpHVDZGQXpNOGxzbGEtM2NLVjc1YTJCQ1Z0TzVzVHRnRjFWbTZ0MExUUFJrMUFaUmFhZDQ?oc=5",
       "entities": [
-        "🏢 Stora Enso"
+        "🏢 Stora Enso",
+        "🏢 Bergslagets Skogar (Stora Enso林地)"
       ],
       "topics": [
-        "產能與營運"
+        "財報與併購"
       ],
+      "regulatory_pillars": [],
       "numbers": [],
       "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
+      "signal_type": "🟢 財報與資本運作",
+      "score": 9.6,
+      "corroboration_count": 2
+    },
+    {
+      "region": "⚖️ 全球紙業法規、禁塑、碳費與貿易關稅 (Global Regulations: EUDR / PPWR / CBAM / EPR / 台灣碳費)",
+      "source": "Google News (台灣碳費 環境部減塑 資源循環 紙容器法規)",
+      "publisher": "財訊",
+      "tier": "Tier 2 (主流專業)",
+      "title": "永豐餘擴大沼氣發電布局 吳秀華看好台東廚餘轉綠電 - 財訊",
+      "headline": "永豐餘擴大沼氣發電布局 吳秀華看好台東廚餘轉綠電",
+      "pub_date": "Fri, 18 Dec 2026 06:37:40 GMT",
+      "iso_date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZSWdUNUtFeVg0VjdEMDV1UDYtNjdHNzJfbGdDSm5pTU1lWkhFd0FyenAxX1JRYlFjZWJNYTViT0ZWUFhqQTltdkFNTEE0allFSm5MQzhENjRzZEFQOUdzQzljMnJyUU1xX2g4UGVVeUhDelZhd3RrMThxVQ?oc=5",
+      "entities": [
+        "🏢 永豐餘 (1907)"
+      ],
+      "topics": [
+        "綠色法規與ESG",
+        "能源與海運物流"
+      ],
+      "regulatory_pillars": [
+        "🇹🇼 台灣碳費、減塑與資源循環"
+      ],
+      "numbers": [],
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 9.4,
+      "corroboration_count": 2
+    },
+    {
+      "region": "📰 權威紙業垂直媒體直連通道 (Direct Tier-1 Pulp, Paper & Packaging Media)",
+      "source": "Packaging Dive (Direct RSS)",
+      "publisher": "Packaging Dive (Direct RSS)",
+      "tier": "Tier 1 (權威一手)",
+      "title": "Smurfit Westrock leans on its MRFs for recovered fiber amid high OCC prices",
+      "headline": "Smurfit Westrock leans on its MRFs for recovered fiber amid high OCC prices",
+      "pub_date": "Thu, 17 Dec 2026 10:58:00 -0500",
+      "iso_date": "2026-12-17",
+      "link": "https://www.packagingdive.com/news/smurfit-westrock-marietta-mrf-fiber-occ-sourcing-recycling-mills/886025/",
+      "entities": [
+        "🏢 Smurfit Westrock"
+      ],
+      "topics": [
+        "價格與調幅",
+        "大宗木片與原料"
+      ],
+      "regulatory_pillars": [],
+      "numbers": [],
+      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
+      "signal_type": "🔴 價格與利差信號",
+      "score": 9.2,
+      "corroboration_count": 3
+    },
+    {
+      "region": "💹 全球木漿、期貨、廢紙與箱板紙報價動態 (Pulp / Futures / OCC / Paperboard Pricing)",
+      "source": "Google News (Global Pulp NBSK/BHKP/OCC Price & Fastmarkets)",
+      "publisher": "MET Magazine",
+      "tier": "Tier 1 (權威一手)",
+      "title": "Suzano Raises Pulp Prices Across All Markets in December - MET Magazine",
+      "headline": "Suzano Raises Pulp Prices Across All Markets in December",
+      "pub_date": "Fri, 18 Dec 2026 15:15:04 GMT",
+      "iso_date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVnJiRVdfLVA1OGRzdlNtOGlueENFQmE0a2FhXzFxd3FZQnhUUGFhc1FRMWpoZGotZnEtTDBlbzlOUFBZdE5pdHBwZWpnUkY3QWRhNm1wQURNVjVQc2hmT2dySTVJcGVoWk93cGl2ZHpnLU5DNDdLRjZsSnQ1QW14eDNEZW1PY252c3huTWM5RG91Zw?oc=5",
+      "entities": [
+        "🏢 Suzano"
+      ],
+      "topics": [
+        "價格與調幅",
+        "大宗木片與原料"
+      ],
+      "regulatory_pillars": [],
+      "numbers": [],
+      "supply_chain_stage": "🧪 上中游・木漿/廢紙/木片",
+      "signal_type": "🔴 價格與利差信號",
+      "score": 9.2,
+      "corroboration_count": 2
+    },
+    {
+      "region": "🚢 能源、煤炭與海運物流雷達 (Energy, Coal, SCFI, BDI & Forestry Logistics)",
+      "source": "Google News (BDI / SCFI / Pulp & Forestry Rail/Port Logistics)",
+      "publisher": "Wood Central",
+      "tier": "Tier 1 (權威一手)",
+      "title": "Pulp Mills Turn Railway Builders in Brazil’s Eucalyptus Heartland - Wood Central",
+      "headline": "Pulp Mills Turn Railway Builders in Brazil’s Eucalyptus Heartland",
+      "pub_date": "Fri, 18 Dec 2026 11:52:53 GMT",
+      "iso_date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBycmFkLTZXdzU2NG95NmtHNUw1T2ZaRC1vdGw5Z0M1aHVsN0lCRkZoME5xZ2JFamJ3cnNhVlJWczVNOG9PN09IYk9WTXdBVkhiTF9OWjdzMGVEVk5MMUJQRkVoM1ZDQWo0cUFrNlpMdGM?oc=5",
+      "entities": [],
+      "topics": [
+        "產能與營運",
+        "能源與海運物流",
+        "大宗木片與原料"
+      ],
+      "regulatory_pillars": [],
+      "numbers": [],
+      "supply_chain_stage": "🚢 總經・能源與海運物流",
       "signal_type": "🟣 產能與工廠動態",
-      "score": 6.6,
+      "score": 9.1,
       "corroboration_count": 2
     },
     {
       "region": "🪵 全球木片、廢紙與纖維原料鏈 (Woodchips, OCC & Global Fiber)",
       "source": "Google News (亞洲木片 紙漿 長纖 短纖 美廢 OCC)",
-      "publisher": "TechNews 科技新報",
+      "publisher": "富聯網",
       "tier": "Tier 2 (主流專業)",
-      "title": "永豐餘前三季獲利飆新高！業外投資大進補，無懼中國造紙「內捲」逆風 - TechNews 科技新報",
-      "headline": "永豐餘前三季獲利飆新高！業外投資大進補，無懼中國造紙「內捲」逆風",
-      "pub_date": "Sun, 22 Nov 2026 08:00:00 GMT",
-      "iso_date": "2026-11-22",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUExLeWwyczBtUUdzYkp2b1E0NDJNVjlMSjZMeDh2c0x5MERLWWNpaGJKVm14WVhKcHlJaWxoX0Z1V2dJSGV3QmRxSHUwVWhMQ2JKNWd4Q0hGRDR2Uy1zcHVKUEN5RW1OTkI4WGRmYkxDTmlmY3loRFhsUF8zemJyY0JoNDZ6SVU1cGNqTkF5ZjVHcms?oc=5",
+      "title": "《造紙股》廚餘變綠電！華紙台東廠動土年發1200萬度電 明年10月完工 - 富聯網",
+      "headline": "《造紙股》廚餘變綠電！華紙台東廠動土年發1200萬度電 明年10月完工",
+      "pub_date": "Thu, 17 Dec 2026 04:53:00 GMT",
+      "iso_date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa2dONVpxVkgzM1VNOU1GWEo5bTcxMjE2aUJBSEpZZWRhbUVfazJkejUyMFotOXJ6LVJzWUNvcWEyUlZlOEhmLXhwTjJ5TUdXT0xyU2FFQ3dKMm5kRzAzQ1ZQdjlyeV9XZ0Q5VElNWEZxQm1nMFREbnhHc3FoWmhqZ3lkS0gtMFpL?oc=5",
       "entities": [
-        "🏢 永豐餘 (1907)"
+        "🏢 華紙 (1905)"
       ],
       "topics": [
-        "財報與併購"
+        "產能與營運",
+        "能源與海運物流"
       ],
-      "numbers": [],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🟢 財報與資本運作",
-      "score": 6.3,
-      "corroboration_count": 2
+      "regulatory_pillars": [],
+      "numbers": [
+        "1200萬"
+      ],
+      "supply_chain_stage": "🚢 總經・能源與海運物流",
+      "signal_type": "🟣 產能與工廠動態",
+      "score": 8.9,
+      "corroboration_count": 1
     },
     {
-      "region": "🇹🇼 台灣造紙四大廠 (Taiwan Paper: 正隆 榮成 永豐餘 華紙)",
-      "source": "Google News (台灣紙業: 正隆 榮成 永豐餘 華紙)",
-      "publisher": "行銷人",
-      "tier": "Tier 2 (主流專業)",
-      "title": "正隆越南工紙年產能破百萬噸，寧平紙器廠2027年上半年投產 - 行銷人",
-      "headline": "正隆越南工紙年產能破百萬噸，寧平紙器廠2027年上半年投產",
-      "pub_date": "Sun, 22 Nov 2026 21:35:09 GMT",
-      "iso_date": "2026-11-22",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNQ1BWV3lCaGhLWDhjQVNfdWdsMGhEbG0weTdRbGRzZ3J1bzQ3RWd1amNpZlM1NTdQZnI3YjI0eUg1SkxxNDktRjhwalduZ2VVamEwVHA0aF9laDVMME11NzRFTkRad3NycWx4WHFval9LdzR2blJYTEJqNGg5TGVsN1VSMXNkVUxzT1ZrQlhsc2dwMXFsT1NwMHRPY3VqR09tNHdzRkNyUW1VbkFuQVJRZTZjajFMcEJiQXhJYXdvaC12UnJfLUFyVHRocG83RjhDUHNzNG1WM0Z4OGZXakRrbk5EeWNPRHhoeE5sWTFJMW1GcUdKaEVLVzJHMEFWUjdMVzh2Yk5fTTlpUXhiLVpmWlowblNDcGxGcGhYYnpVNGZ6VmR0dGp5X2FOM2U2RUtGa050aTRlTEh4ZEgxT3hKNjFiQmRFdTVTb1I1OUtqdENPcE15LTlETVlWWXFkZEl5?oc=5",
-      "entities": [
-        "🏢 正隆 (1904)"
-      ],
+      "region": "🪵 全球木片、廢紙與纖維原料鏈 (Woodchips, OCC & Global Fiber)",
+      "source": "Google News (Global Woodchips, Pulpwood & Recovered Paper)",
+      "publisher": "EUWID Pulp and Paper",
+      "tier": "Tier 1 (權威一手)",
+      "title": "European Commission publishes list of non-OECD destinations for recovered paper exports - EUWID Pulp and Paper",
+      "headline": "European Commission publishes list of non-OECD destinations for recovered paper exports",
+      "pub_date": "Fri, 18 Dec 2026 09:44:00 GMT",
+      "iso_date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3N2bXc0WnNlaFJrTkRpUmpSSmdrMGw1UWQwSTNYa1ZxNXk5UmJpV3NLeWRNQVRjQjBIR1I4U2pfZGF0N2xVbEdSWjBoanpraEEzTW1QLTk0Rm1pcnEzZFh3ajUtZDFNbHJUbXdpYUdJRGVpbmxsellhbFNhRlZMMVN6TjctU1p4V2NRNU5ud3NPaTFFVFk1OFVIWHZIS1g0eE1NQ2luVjIwRG13TUZJc3cxbVByOF9SSWtjdTlRNlMybVBYMzZBbGF3Q3dEMGVfQnc?oc=5",
+      "entities": [],
       "topics": [
-        "產能與營運"
+        "綠色法規與ESG",
+        "大宗木片與原料"
+      ],
+      "regulatory_pillars": [
+        "🇪🇺 EU 廢紙出口與循環規範 (WSR / End-of-Waste)"
       ],
       "numbers": [],
-      "supply_chain_stage": "🏭 中游・造紙與箱板紙廠",
-      "signal_type": "🟣 產能與工廠動態",
-      "score": 6.3,
-      "corroboration_count": 2
+      "supply_chain_stage": "⚖️ 政策・全球法規與合規",
+      "signal_type": "🟠 法規與合規預警",
+      "score": 8.8,
+      "corroboration_count": 1
+    }
+  ],
+  "regulatory_radar": {
+    "🇹🇼 台灣碳費、減塑與資源循環": [
+      {
+        "headline": "永豐餘台東建置沼氣發電設施年產1200萬度綠電| 全球中央",
+        "iso_date": "2026-12-18",
+        "publisher": "中央社 CNA",
+        "score": 10.0,
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBazVER1RkU21NUDM2UENuOGJzRm1WZFQtZVM1eG5IMFhscmVuUUtkbjVtVnBWYjJlUHRVNTBfRVFFVVpvRFhNM1FoNjVwTzNSNkRtSGhKaVlJeDJocWtlZ2FnR0VRdw?oc=5"
+      },
+      {
+        "headline": "永豐餘於華紙台東廠建置沼氣發電設施 年發電量達1200萬度",
+        "iso_date": "2026-12-17",
+        "publisher": "鉅亨網",
+        "score": 10.0,
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40MUFWUTVOTm1JcDhOcHlid2NKVWwwcTBWdUlqb1dvZ2NJV0dpazFTM1U3LVFkWXNYcmJGSU5lclBHTFRzVm5oT3JXUWFyOGs?oc=5"
+      },
+      {
+        "headline": "永豐餘推循環經濟再下一城 華紙台東廠沼氣發電拚明年上路",
+        "iso_date": "2026-12-17",
+        "publisher": "民報",
+        "score": 10.0,
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ReDJqcV9nUnk3aUZrVnc5dkt6TUdXVHhvYklGUHdyanlIeXgyN2E2b0Y1YmZmX3JDSzNVREdkdGNsem92X25yeW15QnJnbUpqWDNpT29wREVfMnpVSms0TGk5bGE?oc=5"
+      },
+      {
+        "headline": "永豐餘於華紙台東廠新設「沼氣發電」機組 新當選縣長吳秀華出席動土典禮",
+        "iso_date": "2026-12-17",
+        "publisher": "信傳媒",
+        "score": 10.0,
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TbURDeVNhUHlQazY5eDF3b01UX1dOWGFzRU9sUktFNGJEdHpiUTdmNGlZQ1JBTk1WQnhqMEFCYjZUSDJUREIzSEJyOWFuQU9wWTB4Q1FJZW5nUQ?oc=5"
+      },
+      {
+        "headline": "永豐餘華紙打造台東沼氣發電設施創造三大綠電紅利- 產業",
+        "iso_date": "2026-12-17",
+        "publisher": "工商時報",
+        "score": 10.0,
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0VXYtUUJPVVFlZmt5ZklDN2dzQklzRmFmcjBOWUU3QnNXeEZqTEdybkxTSV8wRDRaOC1vVWxKV1J5QkJUdUxQM2pHeVRJMkxPa3lYSFhMenBraXB0ZUtV?oc=5"
+      },
+      {
+        "headline": "永豐餘擴大沼氣發電布局 吳秀華看好台東廚餘轉綠電",
+        "iso_date": "2026-12-18",
+        "publisher": "財訊",
+        "score": 9.4,
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZSWdUNUtFeVg0VjdEMDV1UDYtNjdHNzJfbGdDSm5pTU1lWkhFd0FyenAxX1JRYlFjZWJNYTViT0ZWUFhqQTltdkFNTEE0allFSm5MQzhENjRzZEFQOUdzQzljMnJyUU1xX2g4UGVVeUhDelZhd3RrMThxVQ?oc=5"
+      }
+    ],
+    "🇨🇳 中國 GB 4806 / 雙碳與期貨監管": [
+      {
+        "headline": "瓦楞原纸期货首批交割厂库出炉，玖龙、山鹰等8 家企业入选",
+        "iso_date": "2026-12-14",
+        "publisher": "纸业网",
+        "score": 10.0,
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoQmFaNFBnN0I5XzViWnhDMnFKalRLSEpiRUpFZjFRajdVWHRNNHZhWk1HOEpERFdZT01vRlJVcjVNLWFYTkh3Ylh5LTZOMnhfb3ZHc1JUOHgzVVhocHNhbW85MjU3Z09qSTV1UE9ua3ZNZw?oc=5"
+      },
+      {
+        "headline": "太阳纸业：子公司获瓦楞原纸期货首批交割厂库资质",
+        "iso_date": "2026-12-13",
+        "publisher": "东方财富网",
+        "score": 8.2,
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Hczh4LVRyNGFsMHRvQm9HQ05xeFI0dVRFMTlqR3lvdE5LekVpd3FqZnY3cGFDTlBFVTY0NF9pbzBMdzR0MEl6NmpTdWQ0V2pneUpBMzJoSDdFRS03TXVmQQ?oc=5"
+      },
+      {
+        "headline": "五洲特纸(605007):五洲特种纸业集团股份有限公司关于子公司成为瓦楞原纸期货首批交割厂库暨“白犀”品牌入选首批可交割商品品牌- CFi.CN 中财网",
+        "iso_date": "2026-12-14",
+        "publisher": "中财网",
+        "score": 7.9,
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NQUJoR0ZFbi1XUExJTWlsQm5vNHFXbkZoVEc3Z0N0ZWF3ZzN5QklIcC11dG1YcElzb3d0Y3FqQlUzVnhRMHRoX2c4MGJ5TndZU3FmMDNB?oc=5"
+      },
+      {
+        "headline": "瓦楞原纸期货及期权在上期所挂牌交易",
+        "iso_date": "2026-12-18",
+        "publisher": "中国新闻网",
+        "score": 5.8,
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92RXZKVW5jT05QYTRIOHdSY1ZUeHRYN0tLTFowdmI0Rk1scXBsc3cxYlJLUzA4OGd5dzVydHpjX1VfcXZNS0Vpc21JWThYdGNIRVdpeF9OOHpQR2hnZWhFMGxOZ1VNemVI?oc=5"
+      },
+      {
+        "headline": "瓦楞原纸期货及期权在上期所上市，浆纸产业链再增风险管理工具",
+        "iso_date": "2026-12-18",
+        "publisher": "ThePaper.cn",
+        "score": 5.8,
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiNXVtaDJBUjdmdGUwNWhkZEF2NW82UGhGX2w3VmFvaFpiMlpNclRTSlpvejAyQ29nY2xTbVhGeUVLSEdjclNUX1ljSVc4TWdZRlhwVXYwR1dqd0FkaG03Nw?oc=5"
+      }
+    ],
+    "🇪🇺 EU 廢紙出口與循環規範 (WSR / End-of-Waste)": [
+      {
+        "headline": "European Commission publishes list of non-OECD destinations for recovered paper exports",
+        "iso_date": "2026-12-18",
+        "publisher": "EUWID Pulp and Paper",
+        "score": 8.8,
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3N2bXc0WnNlaFJrTkRpUmpSSmdrMGw1UWQwSTNYa1ZxNXk5UmJpV3NLeWRNQVRjQjBIR1I4U2pfZGF0N2xVbEdSWjBoanpraEEzTW1QLTk0Rm1pcnEzZFh3ajUtZDFNbHJUbXdpYUdJRGVpbmxsellhbFNhRlZMMVN6TjctU1p4V2NRNU5ud3NPaTFFVFk1OFVIWHZIS1g0eE1NQ2luVjIwRG13TUZJc3cxbVByOF9SSWtjdTlRNlMybVBYMzZBbGF3Q3dEMGVfQnc?oc=5"
+      }
+    ],
+    "🇪🇺 EU PPWR 包裝與包裝廢棄物法規": [
+      {
+        "headline": "Commission seeks evidence on certain single-use packaging restrictions that apply from 2030 onwards",
+        "iso_date": "2026-12-18",
+        "publisher": "https://environment.ec.europa.eu/index_en",
+        "score": 8.3,
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1NlNUs5UVA4b01PZFNLYm5rZTljbDJEdjZkcG01dHpyY0JnU0ZjMUhiaDIyUVFhNEV4c0FGV1VFWnFxV0NTMzdFNFdOWW0wYkVnNnVlR2I0WWpRV3RJZElkVGpqY19XMnZ3YXJkWTRmUUdiSW9SQ01NTnNpZ1hWcUZMc3VvQzZBRnZqNjRENEFiR1hUWEFMbTJ3NlpYRmJOS2dOc0pfQ1NPNTk3?oc=5"
+      },
+      {
+        "headline": "Blog series on sustainability and products: unpacking the packaging regulation (PPWR)",
+        "iso_date": "2026-12-18",
+        "publisher": "Stibbe",
+        "score": 7.9,
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcWZmMngwV3BBLS1HV05Lb0VEaS1icFBJVUVzVmgwV2FXRjFRQ3J4M2Y4VWVGbHB1Tld5S3lKUFRETGZxM25MdzlWYnMzY2lFRjdtaWFBMGs0bk5ZUC1jaFNnQUhTamNVU2xnZmxPcDBTdjQ3LTl1WmsyVDZJWDlCU1dMOS1lMExjaHlYNU81cl9wU3BzVWFITzh4U21JbHNfWlNKWncwU0VmOHN1Zk5XSFptUzJ5UQ?oc=5"
+      },
+      {
+        "headline": "Henkel hosts first Flexible Packaging Experience Day focused on PPWR",
+        "iso_date": "2026-12-17",
+        "publisher": "Packaging Europe",
+        "score": 7.3,
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVU1mSnVJM0NaWEExaXQtU2pRaTh5ZHk4SmUwbThMUXlsenJjZDlHWndrSmh0MURCQlVNNGo0STBBQkV6NkZDaG95MHlIcW1vU0c2eXVDTXlySEtmbVNVWW9RQW9jcTlzWmF1ZzNNVGJsQ3JodlhmQVk0NFBMZVVicHV0bDFlR3lWMHZFcGl1djhKZ01hWkZueGg2eVg0TTkzTzYw?oc=5"
+      },
+      {
+        "headline": "Shipping air: Rising costs and PPWR squeeze oversized e-commerce packaging",
+        "iso_date": "2026-12-15",
+        "publisher": "Packaging Insights",
+        "score": 7.3,
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbU5hSFB4ZldKeGZSYm5MVUt5Ri1wM1Bzd2JOa2xqSnpKNzRabmUyNjdDYWxweGdPakJQVUgtWEJHNFJ6dGUyWmRRVURJZnh6U2RzSE1uVEJ2YTk4aHprQk1GR3psSFFTZnBHeTBsaHNVLTZXUHptbTVrWklQaFhMQ3NtclVaUS1kS0E?oc=5"
+      },
+      {
+        "headline": "\"Protect what's in the box\": IKEA, RISE and Holmen on getting ready for PPWR",
+        "iso_date": "2026-12-15",
+        "publisher": "PULPAPERnews.com",
+        "score": 7.3,
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR05HdV90c0FxbFZJWllqajk3d2NqM0FxdmozR2xVeUNMcWNIUEYxWWxfZXNWTnNiWGRjdVhneldUVnhCODRiN09ybVZtRDVRdVEweDhkOVBPYzN6emQ0b0g1Uy0yRXI3bjFFUm13cTh1SjlHSy1hMFJ4SmVuZ1BzSjV5UkpLVlFzcmFKdm82Tk1VN1hvZUpnYmJtY3pOUUMyZVMw?oc=5"
+      },
+      {
+        "headline": "Sealpac targets PPWR compliance with flexible machinery",
+        "iso_date": "2026-12-14",
+        "publisher": "Packaging Insights",
+        "score": 7.3,
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmU4Rks1N29RQ1lpRXp5MG41YjFJc2k0VlVibE9mb1J4NVRaQ3d3SlBKSXhsZGx0X19hR0FldVgyWEd0TUVZQTZsc1ZjYmk3LXBoaXJ5MHVoQjRzQ3g2Y0plX01XdFR4YU9MUG5JcVJEVm9wdWFCbzZlWDdfUmhDa0w0cE9SNXVEc3ZPcUt2aG9IY2s?oc=5"
+      },
+      {
+        "headline": "The European Commission is looking for public feedback on single-use packaging restrictions",
+        "iso_date": "2026-12-18",
+        "publisher": "Open Access Government",
+        "score": 6.8,
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS0lkVjFUd2tXZkpzNDh6WWZ1WVRyQ3gydUtSeDZETTlxaU4wazdKZUs5Y25lM0xUWkxMTURzS282dUJzOGE2WV96NGRBaFF4Y29fZnJJYXdVdzBkZjA2dU54SWlOZ2h5T3FQdUpjekl6aWZtOE5TZzY2cERNWk1wZlhXMXNqbW4zbV9CZDJfUkRCb2NFMzBZcWxnaXhudmRIazZVTzdEeTVqbTlyVHBOdk9jamZOZjl5TkZRbk9YVHFUdlI2STIyTkpoeFcwSlVzNlE?oc=5"
+      },
+      {
+        "headline": "PPWR 2030: How to Prepare Your Packaging for the New Requirements",
+        "iso_date": "2026-12-17",
+        "publisher": "PrintIndustry.news",
+        "score": 5.8,
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUJwRjNYVUlNaUFtZS1SWlRpNUNaZE9uVXNfYl82NWtLSUpCSnZoVS1XamM0ZWxRVEZJM2VHUnVpcDZCandSYXU2bjFkbm9yZ0JQWFFQT1k5U25VZDIzeTdFT3FmUDYtX0dCTkp5dnRwQzdDMm5nVnN2eFNmUjZzQmR2ZGZaYXkzTFY4blJMWUlNSVd3MGZYX0hHcWdEZ3EtRlBtT1F3Y3NOQVU?oc=5"
+      },
+      {
+        "headline": "Designing out waste: Practical paths to PPWR packaging minimization in medical packaging",
+        "iso_date": "2026-12-14",
+        "publisher": "MedTech Dive",
+        "score": 5.8,
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU2VaRGM5MGRGUEZuOS1adnlCZVdHYkpTT0VpeEN4UVVJckJ5Z1dxdDlwc3VLZ0R2N190b0xsbjlINkxLaGs1Q2RYa3ZPRVRuUkhvaDdReWc0bjBmVWh3MnJ5bVJDa1VBRU9qTGI4cHVCQl95Q0VLNnlENV9UMzAxREhZbHlqVDZTQjBiOGJ1LUxQU0JVSE8zaUtBY2t4cE4yamNXcWUxVDNqYmpDOE04QmtVRkhXejg?oc=5"
+      },
+      {
+        "headline": "Rethink packaging for PPWR, 2030 and beyond: brand owners urged to act now",
+        "iso_date": "2026-12-14",
+        "publisher": "Cision News",
+        "score": 5.8,
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNalQxRml0ZmFqc0x2XzZabmdqSFRLaWwyRE1kVVEta3prd3ZqMnpzUzk2bmJZTE9sWG9aekRQdDFlMkFXOVY4d0RveFVELUNESlJlZU95c0sySUdfc0NueUp2RDhhalNaaE1IN1VFQld1RkFEU2Rwenc3SU51ckJmd2JkQkdnS3lZd3JPckJWVHNJVUpEY2tqM2ZQTzVmS3BJRDNFY3gxRFFPV2ZHZ25YbTJ5a1RTbi1vV2RCRHJ4Y2g1c0xwUkJtbXd1cXoxRWdG?oc=5"
+      },
+      {
+        "headline": "EU packaging rules: what they mean for global businesses",
+        "iso_date": "2026-12-15",
+        "publisher": "Packaging Gateway",
+        "score": 4.5,
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVXhaS015NlRLRlAtbi1LcU42TWsyaFBuNTBGOUMyLWV4Z0VFeVFNV1Y4Y0JReGpXd1B3TTlDQnhyU25EMXRBVnFjT3RNOXM0SHllWGR5bnNyOVhfc2E2RWN5T2tvbFhnaFh3NHZvQkJpSXp6TEtyNlRmU1VoUTFQMm11bS1iOUpKc0hlUTZEeFdtWWVfanhUVXpreU1MUlZo?oc=5"
+      },
+      {
+        "headline": "EU considers flexibility for small businesses under new packaging rules",
+        "iso_date": "2026-12-14",
+        "publisher": "Hortidaily",
+        "score": 4.5,
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEYwY2MyQ2tTdU1yaGM2ak9vRHpjNmQtSzdFbmNiYTVmaTF6Z0ZpZDVwaVlucXVPVmVvNkZ6NlIySTE0eDB4ei1HN1E2N1dNR3ZJUDZRRUoyR2NiSVBRX3o2VWZ6VFVBSlNhTDZGaWYtN0FqelNZVTlWYUZNQWM0WjRsYVdVN0VQdzNjSmp5Y3FYbFQwNUI1SlVYc010U3U0ODFlMWtVaU1Vc0oyd0pNNHR6bmJndw?oc=5"
+      }
+    ],
+    "🌐 國際貿易關稅、FTA 與反傾銷": [
+      {
+        "headline": "Prabowo alleges pulp export under-invoicing as shipment records diverge over 500,000-ton",
+        "iso_date": "2026-12-14",
+        "publisher": "Indonesia Business Post",
+        "score": 7.8,
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQenE4amhPVk83eXh3aEdnQTQxRGJTZU8ydUpOWUFaX0ZCaUQ0Vng2OXpCV28tRFE0NGZydXJjTy16NDZsbGZBQWo3WUJyb2NTSkM1ZUs0ZWpMbUwyR2FobW1rMHNheHROVl9uSnRKNzFuUDFpMTRaMnBwZC0zRWJpS3Y5cWo5OUVKT3plQm84YmlYY3JnLXhqd1lmVzRhaDFmRWVORVFROWtVcjE2Uk1QcE5lR3FlYXVOT3lSd0MzWGVISjN4QnRiblM4dnFjUkVub1RHaHQzSXZ0MW9M?oc=5"
+      },
+      {
+        "headline": "India-EU FTA to boost demand for value-added paper, packaging products: JK Paper CMD",
+        "iso_date": "2026-12-17",
+        "publisher": "India's News.Net",
+        "score": 7.1,
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeU50bFJGdS0tRXppcVNtRGNFS2hZVHdRM3VwTjN5VHVoS1FtczYxNVhaRUpsNVN3VGl3MVlrY3FkOG5qTmlaVHU4ejZ3eTJxcFpuMTRMVndjajNDNFRSaG44a2ltNXFOVC1IeGNPcEtVRGNrWVFQa2hJOFo0MjZHM2ZQSWk3dTBpalhMSWpGMGh6d3gybHB0ZGpGM1dXaWVKby14Mktjc0drMHhWdWlqZl9qMnExWTRQaGpuVXFLc0lvdw?oc=5"
+      }
+    ],
+    "🇺🇸 美國 EPR (SB 54) 與 FDA 包裝法規": [
+      {
+        "headline": "EU Circular Economy Act divides industry over recycled material demand and EPR",
+        "iso_date": "2026-12-16",
+        "publisher": "Packaging Insights",
+        "score": 7.3,
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFZ4R1N1cTRGRW0yRUxETWlkU1JNeVJfaGFmbTZyZ0g4dHZDMWFMaS1VRjNYX2FNMTZzeG5fUUlESThiYnB3TXNqYnloZ0lERGtod2hOeUY2MVVWRkF3dWxaUVFFQ2ZVLTB5QTY4bHpQbVRpQXhPTThCa0xEMDZScTNLT29KajFzZmgyRXhzUVNpemxTa0xZTFF0QQ?oc=5"
+      }
+    ],
+    "🧪 全球 PFAS / PFHxA 無氟禁令": [
+      {
+        "headline": "Magnaplate Introduces PFAS-Free, Corrosion-Resistant Coating for Food Processing Equipment",
+        "iso_date": "2026-12-14",
+        "publisher": "Food Safety Magazine",
+        "score": 7.3,
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHkxY1NKUW11bFVXeUJ0bm83UnlxRVFxNWcxRDU3cVdnWjUzc2VMcnE1T0ZFZjBRdW16cllnXy0wV3hZdW5IYjF1NG9ZUE81ZUR3bnNLdXFpX2g3NWNyLXZveUYyOUZxR0c5aHVEQlVQR1E4bXJ6NkFMSUlQS2NPQl9RUXZrYXNpWm5MenN4SmFSQk5hREFSMjRpVHhqRzMtSDZpeWJ1eENVWF92Rkd5MWZfZzk4bVBqZWZYMkR4T0lodU10ZHUtVzRZaGY?oc=5"
+      }
+    ]
+  },
+  "sector_summaries": {
+    "⚖️ 法規、禁塑與關稅動態": {
+      "count": 28,
+      "highlights": [
+        {
+          "iso_date": "2026-12-18",
+          "score": 10.0,
+          "headline": "永豐餘台東建置沼氣發電設施年產1200萬度綠電| 全球中央",
+          "publisher": "中央社 CNA",
+          "numbers": [
+            "1200萬"
+          ],
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBazVER1RkU21NUDM2UENuOGJzRm1WZFQtZVM1eG5IMFhscmVuUUtkbjVtVnBWYjJlUHRVNTBfRVFFVVpvRFhNM1FoNjVwTzNSNkRtSGhKaVlJeDJocWtlZ2FnR0VRdw?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "永豐餘於華紙台東廠建置沼氣發電設施 年發電量達1200萬度",
+          "publisher": "鉅亨網",
+          "numbers": [
+            "1200萬"
+          ],
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40MUFWUTVOTm1JcDhOcHlid2NKVWwwcTBWdUlqb1dvZ2NJV0dpazFTM1U3LVFkWXNYcmJGSU5lclBHTFRzVm5oT3JXUWFyOGs?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "永豐餘推循環經濟再下一城 華紙台東廠沼氣發電拚明年上路",
+          "publisher": "民報",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ReDJqcV9nUnk3aUZrVnc5dkt6TUdXVHhvYklGUHdyanlIeXgyN2E2b0Y1YmZmX3JDSzNVREdkdGNsem92X25yeW15QnJnbUpqWDNpT29wREVfMnpVSms0TGk5bGE?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "永豐餘於華紙台東廠新設「沼氣發電」機組 新當選縣長吳秀華出席動土典禮",
+          "publisher": "信傳媒",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TbURDeVNhUHlQazY5eDF3b01UX1dOWGFzRU9sUktFNGJEdHpiUTdmNGlZQ1JBTk1WQnhqMEFCYjZUSDJUREIzSEJyOWFuQU9wWTB4Q1FJZW5nUQ?oc=5"
+        }
+      ]
+    },
+    "🧪 木漿、廢紙與上游木片": {
+      "count": 15,
+      "highlights": [
+        {
+          "iso_date": "2026-12-15",
+          "score": 9.9,
+          "headline": "14 years in, Eldorado's pulp mill runs 20% above its nameplate",
+          "publisher": "PULPAPERnews.com",
+          "numbers": [
+            "20%"
+          ],
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1FnLVJTWDRtOVFob0lIbW9KYkxXNlRyV3BkOWdQMXF3MlZmRnFQSVY2NEdtaGRZYnBzVm5uaW5PTmUtWEVkTGlfTGFseE1rS3FmcFhRQllvb2RXUU9IQmJFN3BKTl85WGVTbEZyNEFuT01XUFg2YTFlQk5TMlVvdkRpYTIwZTNveEptWnhwOTZkVl9jMk53X2s5QXZIWldMWWc?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 9.2,
+          "headline": "Smurfit Westrock leans on its MRFs for recovered fiber amid high OCC prices",
+          "publisher": "Packaging Dive (Direct RSS)",
+          "numbers": [],
+          "link": "https://www.packagingdive.com/news/smurfit-westrock-marietta-mrf-fiber-occ-sourcing-recycling-mills/886025/"
+        },
+        {
+          "iso_date": "2026-12-18",
+          "score": 9.2,
+          "headline": "Suzano Raises Pulp Prices Across All Markets in December",
+          "publisher": "MET Magazine",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVnJiRVdfLVA1OGRzdlNtOGlueENFQmE0a2FhXzFxd3FZQnhUUGFhc1FRMWpoZGotZnEtTDBlbzlOUFBZdE5pdHBwZWpnUkY3QWRhNm1wQURNVjVQc2hmT2dySTVJcGVoWk93cGl2ZHpnLU5DNDdLRjZsSnQ1QW14eDNEZW1PY252c3huTWM5RG91Zw?oc=5"
+        },
+        {
+          "iso_date": "2026-12-18",
+          "score": 9.1,
+          "headline": "Pulp Mills Turn Railway Builders in Brazil’s Eucalyptus Heartland",
+          "publisher": "Wood Central",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBycmFkLTZXdzU2NG95NmtHNUw1T2ZaRC1vdGw5Z0M1aHVsN0lCRkZoME5xZ2JFamJ3cnNhVlJWczVNOG9PN09IYk9WTXdBVkhiTF9OWjdzMGVEVk5MMUJQRkVoM1ZDQWo0cUFrNlpMdGM?oc=5"
+        }
+      ]
+    },
+    "🏭 造紙產能、箱板紙與報價": {
+      "count": 30,
+      "highlights": [
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "永豐餘於華紙台東廠新設「沼氣發電」機組 新當選縣長吳秀華出席動土典禮",
+          "publisher": "信傳媒",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TbURDeVNhUHlQazY5eDF3b01UX1dOWGFzRU9sUktFNGJEdHpiUTdmNGlZQ1JBTk1WQnhqMEFCYjZUSDJUREIzSEJyOWFuQU9wWTB4Q1FJZW5nUQ?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "Arla Foods, Stora Enso & Blue Ocean Closures target fiber-based dairy lids",
+          "publisher": "Packaging Insights",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2NoVzdvU29mbTB0N0ZVVnBUaVhvcVJNNGhnT1M3NkttQWF2OGJQa2RtQWNGazhaeXF0UEZRdmNNQVNxSE8zUjZ0Y0MtWUlTLXFMUldLczZWVldKUDhaVG5OU0l3X1doZmVGemZXRzhEVU1DXzF3cExpeFh0QTNUaWRB?oc=5"
+        },
+        {
+          "iso_date": "2026-12-14",
+          "score": 10.0,
+          "headline": "瓦楞原纸期货首批交割厂库出炉，玖龙、山鹰等8 家企业入选",
+          "publisher": "纸业网",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoQmFaNFBnN0I5XzViWnhDMnFKalRLSEpiRUpFZjFRajdVWHRNNHZhWk1HOEpERFdZT01vRlJVcjVNLWFYTkh3Ylh5LTZOMnhfb3ZHc1JUOHgzVVhocHNhbW85MjU3Z09qSTV1UE9ua3ZNZw?oc=5"
+        },
+        {
+          "iso_date": "2026-12-15",
+          "score": 9.9,
+          "headline": "14 years in, Eldorado's pulp mill runs 20% above its nameplate",
+          "publisher": "PULPAPERnews.com",
+          "numbers": [
+            "20%"
+          ],
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1FnLVJTWDRtOVFob0lIbW9KYkxXNlRyV3BkOWdQMXF3MlZmRnFQSVY2NEdtaGRZYnBzVm5uaW5PTmUtWEVkTGlfTGFseE1rS3FmcFhRQllvb2RXUU9IQmJFN3BKTl85WGVTbEZyNEFuT01XUFg2YTFlQk5TMlVvdkRpYTIwZTNveEptWnhwOTZkVl9jMk53X2s5QXZIWldMWWc?oc=5"
+        }
+      ]
+    },
+    "🍱 食品包裝、紙袋與無氟替塑": {
+      "count": 4,
+      "highlights": [
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "Arla Foods, Stora Enso & Blue Ocean Closures target fiber-based dairy lids",
+          "publisher": "Packaging Insights",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2NoVzdvU29mbTB0N0ZVVnBUaVhvcVJNNGhnT1M3NkttQWF2OGJQa2RtQWNGazhaeXF0UEZRdmNNQVNxSE8zUjZ0Y0MtWUlTLXFMUldLczZWVldKUDhaVG5OU0l3X1doZmVGemZXRzhEVU1DXzF3cExpeFh0QTNUaWRB?oc=5"
+        },
+        {
+          "iso_date": "2026-12-14",
+          "score": 7.3,
+          "headline": "Magnaplate Introduces PFAS-Free, Corrosion-Resistant Coating for Food Processing Equipment",
+          "publisher": "Food Safety Magazine",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHkxY1NKUW11bFVXeUJ0bm83UnlxRVFxNWcxRDU3cVdnWjUzc2VMcnE1T0ZFZjBRdW16cllnXy0wV3hZdW5IYjF1NG9ZUE81ZUR3bnNLdXFpX2g3NWNyLXZveUYyOUZxR0c5aHVEQlVQR1E4bXJ6NkFMSUlQS2NPQl9RUXZrYXNpWm5MenN4SmFSQk5hREFSMjRpVHhqRzMtSDZpeWJ1eENVWF92Rkd5MWZfZzk4bVBqZWZYMkR4T0lodU10ZHUtVzRZaGY?oc=5"
+        },
+        {
+          "iso_date": "2026-12-16",
+          "score": 5.8,
+          "headline": "Torraspapel unveils cup with bio-based plastic-free barrier coating",
+          "publisher": "Packaging Europe",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObU9LNUx3ZTJIZ1FJb1RvLUNyeTZ3RG45ZlhqM0RaX25yUXB4cG11QW9CM1J4bHFqak1kRVRINk8wT0p0NEJhU3pmTDVTUU1jYkF6U3JEOWoteWUyVjF0bDhBVjdRbGx5TFkxdHNhT19PVkVSaXdKUy1Va2hQcG5LdlN0cUNjUEh0clVLcmRLRzJ0UWhDLWZmcmJmeGZvd0pBU1E?oc=5"
+        },
+        {
+          "iso_date": "2026-12-13",
+          "score": 4.3,
+          "headline": "The Next Step in Fiber-Based Packaging",
+          "publisher": "Sustainable Packaging News",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBneXVhcE9KdGYzbHY5SEpzVTNLZVR3SGFiZTdwUzB0RVROaFBHVjg3ZW9ZVlQ2TFhmekljdG8yT2hUZEhIclFXa3JMNTlHZEdvV3Bsem9vaTAyLTNwdzcxNmFybkpJNklubFHSAXRBVV95cUxQTUplTDFIMG1vdk13OVpfZGljYURQMUdCczVOblltRWV4ZHVmTktiWmlmNTYwU2lkanRoUER5RlF6UUVnMkx4VUExczFhM3R1d3VBX0VvN3o1bzUtQ1B2azdJd2RRY19Vblh0ZW5XdllzX3hvbw?oc=5"
+        }
+      ]
+    },
+    "🏢 企業財報、分拆與併購佈局": {
+      "count": 7,
+      "highlights": [
+        {
+          "iso_date": "2026-12-16",
+          "score": 9.6,
+          "headline": "Stora Enso shareholders approve spin-off of Swedish forests into Bergslagets Skogar",
+          "publisher": "Lesprom Network",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0k1aS1XRWVqRHJud1htbldFblNXSUUxeWl4UEdLX2tHVlJ1RnEtVlV1RUYwVlVhNUZxNm9rOXJXZzBzdmgtVWlHdnRiMnNXWmpUbHFYYW9oNDhvRXRycmVkdzY0cDdwUm5ERGxkQ29hcUZHYWZOZURpT3RRM29mWC1KWTE1TTNSdXB2WmpHVDZGQXpNOGxzbGEtM2NLVjc1YTJCQ1Z0TzVzVHRnRjFWbTZ0MExUUFJrMUFaUmFhZDQ?oc=5"
+        },
+        {
+          "iso_date": "2026-12-16",
+          "score": 7.8,
+          "headline": "UPM Kymmene Oyj : Finnish Tax Administration published guidance regarding the determination of the acquisition cost of UPM-Kymmene Corporation and WISA Group Plc shares for Finnish income tax purposes",
+          "publisher": "www.marketscreener.com",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeW1SYTlvQVM2dnpYeGY5WXpIUW5WVXN0WHNfdk5TRmEzOEE5NURsNnBPOWd0TjRyYkhBc0VZVXBpZ19HdzJrbGk5SzlGMHpaWmhJN3BkUGRQam5IR052TlpLM2lBbFRHUjRpek52VWtMZ1RhSmJqTmhvdGg1MURlQlFaZlNNX1VOeGZYeUxqMDRSaC1BY0czazlncURhTTZBanY3eWNPZkhwVmhpcjBWTTJYM09MaFhDbDVpTmNjLWttdHlfeHBvd0dGVm9ydG5XVVFDdUJlT3VOWXFfY3VoX0lRMlJzdw?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 7.7,
+          "headline": "Stora Enso shareholders back forest split, with an 18-year wood deal",
+          "publisher": "PULPAPERnews.com",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEtnRGQyUlRodWFnUFNxVktWX3JfNWFPR2dMRnUyU2FoWk1aRmlJVHRpQTNPM0RyQ0xmVWV1Q2JQNHo2eFRCaUxLOU1LXy1RX0cwQUZGZ0xZcWJpX3Y0RHlJUEJndlk1TE9CcGt1a2N0TjZWNFhoOXdJNkV2eHNRM1pqRVJ3UG5wTjBaZ1dfdjl0NnQxTHFCVDluaHlkSE1VVnZUTUhR?oc=5"
+        },
+        {
+          "iso_date": "2026-12-15",
+          "score": 7.0,
+          "headline": "Stora Enso Oyj (STEAV) Shareholders Approve Cross-Border Partial Demerger",
+          "publisher": "TradingView",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnZZQVFDVVZFeEdnZ1RfM0ZVWmJ5NndoQ3Q5ZkpRYjRsU1lWZXh2LVFEZ3M5eU1RMkhpOHNweWQ0U2Y1SS1LYnN2dmx4S0xsWEJwcTU4MnFCNFROZzVSVFRJQmx4aVNjb3BqQW5DOU84ZzYwSUZRdHd2ZzhIdEt3akRfazBSZWFLb3J6Qk9PNXlyaGo1dENGTUxEZl92NkwwQzluZzRLelA5dERaRFJfRUU1TlhJd3dMeTBRTGhRM0tCbG4xQmE0YjNtRVE1Zw?oc=5"
+        }
+      ]
+    },
+    "🚢 能源、煤炭與海運物流": {
+      "count": 12,
+      "highlights": [
+        {
+          "iso_date": "2026-12-18",
+          "score": 10.0,
+          "headline": "永豐餘台東建置沼氣發電設施年產1200萬度綠電| 全球中央",
+          "publisher": "中央社 CNA",
+          "numbers": [
+            "1200萬"
+          ],
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBazVER1RkU21NUDM2UENuOGJzRm1WZFQtZVM1eG5IMFhscmVuUUtkbjVtVnBWYjJlUHRVNTBfRVFFVVpvRFhNM1FoNjVwTzNSNkRtSGhKaVlJeDJocWtlZ2FnR0VRdw?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "永豐餘於華紙台東廠建置沼氣發電設施 年發電量達1200萬度",
+          "publisher": "鉅亨網",
+          "numbers": [
+            "1200萬"
+          ],
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40MUFWUTVOTm1JcDhOcHlid2NKVWwwcTBWdUlqb1dvZ2NJV0dpazFTM1U3LVFkWXNYcmJGSU5lclBHTFRzVm5oT3JXUWFyOGs?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "永豐餘推循環經濟再下一城 華紙台東廠沼氣發電拚明年上路",
+          "publisher": "民報",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ReDJqcV9nUnk3aUZrVnc5dkt6TUdXVHhvYklGUHdyanlIeXgyN2E2b0Y1YmZmX3JDSzNVREdkdGNsem92X25yeW15QnJnbUpqWDNpT29wREVfMnpVSms0TGk5bGE?oc=5"
+        },
+        {
+          "iso_date": "2026-12-17",
+          "score": 10.0,
+          "headline": "永豐餘於華紙台東廠新設「沼氣發電」機組 新當選縣長吳秀華出席動土典禮",
+          "publisher": "信傳媒",
+          "numbers": [],
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TbURDeVNhUHlQazY5eDF3b01UX1dOWGFzRU9sUktFNGJEdHpiUTdmNGlZQ1JBTk1WQnhqMEFCYjZUSDJUREIzSEJyOWFuQU9wWTB4Q1FJZW5nUQ?oc=5"
+        }
+      ]
+    }
+  },
+  "quant_highlights": [
+    {
+      "iso_date": "2026-12-18",
+      "score": 10.0,
+      "numbers": [
+        "1200萬"
+      ],
+      "headline": "永豐餘台東建置沼氣發電設施年產1200萬度綠電| 全球中央",
+      "publisher": "中央社 CNA",
+      "stage": "⚖️ 政策・全球法規與合規"
+    },
+    {
+      "iso_date": "2026-12-17",
+      "score": 10.0,
+      "numbers": [
+        "1200萬"
+      ],
+      "headline": "永豐餘於華紙台東廠建置沼氣發電設施 年發電量達1200萬度",
+      "publisher": "鉅亨網",
+      "stage": "⚖️ 政策・全球法規與合規"
+    },
+    {
+      "iso_date": "2026-12-15",
+      "score": 9.9,
+      "numbers": [
+        "20%"
+      ],
+      "headline": "14 years in, Eldorado's pulp mill runs 20% above its nameplate",
+      "publisher": "PULPAPERnews.com",
+      "stage": "🧪 上中游・木漿/廢紙/木片"
+    },
+    {
+      "iso_date": "2026-12-17",
+      "score": 8.9,
+      "numbers": [
+        "1200萬"
+      ],
+      "headline": "《造紙股》廚餘變綠電！華紙台東廠動土年發1200萬度電 明年10月完工",
+      "publisher": "富聯網",
+      "stage": "🚢 總經・能源與海運物流"
+    },
+    {
+      "iso_date": "2026-12-15",
+      "score": 8.4,
+      "numbers": [
+        "4年"
+      ],
+      "headline": "日本製紙が旭川で新聞用紙を代替生産 熊本地震の被災で4年半ぶり",
+      "publisher": "朝日新聞",
+      "stage": "🏭 中游・造紙與箱板紙廠"
+    },
+    {
+      "iso_date": "2026-12-14",
+      "score": 8.3,
+      "numbers": [
+        "6,000 tons"
+      ],
+      "headline": "Fairmont mill swaps pulp for copy paper, targets 6,000 tons a month",
+      "publisher": "PULPAPERnews.com",
+      "stage": "🧪 上中游・木漿/廢紙/木片"
+    },
+    {
+      "iso_date": "2026-12-17",
+      "score": 6.9,
+      "numbers": [
+        "$130 million"
+      ],
+      "headline": "Graphic Packaging to build $130 million water plant",
+      "publisher": "mymcr.net",
+      "stage": "🏭 中游・造紙與箱板紙廠"
+    },
+    {
+      "iso_date": "2026-12-18",
+      "score": 6.6,
+      "numbers": [
+        "3億",
+        "1200萬"
+      ],
+      "headline": "廚餘養豬退場！永豐餘砸逾3億元在台東建沼氣電廠，年發1200萬度",
+      "publisher": "ESG遠見",
+      "stage": "🏭 中游・造紙與箱板紙廠"
+    },
+    {
+      "iso_date": "2026-12-16",
+      "score": 6.5,
+      "numbers": [
+        "39%"
+      ],
+      "headline": "Imports of pulpwood to Finland increase 39% in September",
+      "publisher": "Lesprom Network",
+      "stage": "🧪 上中游・木漿/廢紙/木片"
+    },
+    {
+      "iso_date": "2026-12-13",
+      "score": 6.5,
+      "numbers": [
+        "500,000 Ton"
+      ],
+      "headline": "Chinese Paper Firm Seeks 500,000 Tonnes of Vietnam Woodchips a Month",
+      "publisher": "Wood Central",
+      "stage": "🧪 上中游・木漿/廢紙/木片"
+    },
+    {
+      "iso_date": "2026-12-16",
+      "score": 5.8,
+      "numbers": [
+        "0.93%"
+      ],
+      "headline": "波罗的海干散货运价指数跌0.93%",
+      "publisher": "东方财富",
+      "stage": "🚢 總經・能源與海運物流"
+    },
+    {
+      "iso_date": "2026-12-16",
+      "score": 5.3,
+      "numbers": [
+        "$36.4 million"
+      ],
+      "headline": "Packaging manufacturer plans $36.4 million Lexington facility, looks to bring 100 jobs",
+      "publisher": "WKYT",
+      "stage": "🏭 中游・造紙與箱板紙廠"
+    },
+    {
+      "iso_date": "2026-12-16",
+      "score": 5.3,
+      "numbers": [
+        "$30 million"
+      ],
+      "headline": "Paper Chase secures $30 million for recycled kraft mill in Abu Dhabi",
+      "publisher": "Webull",
+      "stage": "🏭 中游・造紙與箱板紙廠"
+    },
+    {
+      "iso_date": "2026-12-18",
+      "score": 5.1,
+      "numbers": [
+        "2026年"
+      ],
+      "headline": "裕同科技：关于召开2026年第五次临时股东会的通知",
+      "publisher": "Moomoo",
+      "stage": "🏭 中游・造紙與箱板紙廠"
+    },
+    {
+      "iso_date": "2026-12-12",
+      "score": 5.1,
+      "numbers": [
+        "32%"
+      ],
+      "headline": "シモジマ、中間期の通販部門32%増収 会員稼働と価格改定が寄与（日本ネット経済新聞）",
+      "publisher": "Yahoo!ニュース",
+      "stage": "🏭 中游・造紙與箱板紙廠"
     }
   ]
 }

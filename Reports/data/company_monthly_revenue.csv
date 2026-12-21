@@ -47,3 +47,7 @@ ticker,company,market,year_month,revenue_thousand_twd,mom_pct,yoy_pct,cum_yoy_pc
 1905,華紙,TWSE,2026-10,1479000,-2.73,-2.90,-3.19,https://tw.stock.yahoo.com/quote/1905.TW/revenue
 1907,永豐餘,TWSE,2026-10,6206468,-6.71,-0.68,4.30,https://tw.stock.yahoo.com/quote/1907.TW/revenue
 1909,榮成,TWSE,2026-10,4536175,-5.31,10.29,15.61,https://tw.stock.yahoo.com/quote/1909.TW/revenue
+1904,正隆,TWSE,2026-11,3978341,-3.56,9.03,10.04,https://tw.stock.yahoo.com/quote/1904.TW/revenue
+1905,華紙,TWSE,2026-11,1552035,4.95,4.53,-2.52,https://tw.stock.yahoo.com/quote/1905.TW/revenue
+1907,永豐餘,TWSE,2026-11,6328973,1.97,6.04,4.46,https://tw.stock.yahoo.com/quote/1907.TW/revenue
+1909,榮成,TWSE,2026-11,4042169,-10.89,-6.69,13.26,https://tw.stock.yahoo.com/quote/1909.TW/revenue

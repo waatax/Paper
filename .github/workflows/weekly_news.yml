@@ -1,0 +1,54 @@
+name: Paperluz Weekly Automated News & Regulatory Radar
+
+on:
+  schedule:
+    # 每週五上午 06:00 (UTC+8 台灣時間) = 每週四 22:00 UTC（週五電子報出刊前自動刷新情報）
+    - cron: '0 22 * * 4'
+    # 每週五下午 15:30 (UTC+8 台灣時間) = 每週五 07:30 UTC（收盤後補齊當週完整快照）
+    - cron: '30 7 * * 5'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: '回溯抓取天數 (預設 7 天)'
+        required: false
+        default: '7'
+      out_date:
+        description: '指定快照輸出日期 (YYYY-MM-DD，留空為當日)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  aggregate_news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Run Paperluz Intelligence Engine v8.0
+        run: |
+          ARGS="--save --quiet"
+          if [ -n "${{ inputs.days }}" ]; then
+            ARGS="$ARGS --days ${{ inputs.days }}"
+          fi
+          if [ -n "${{ inputs.out_date }}" ]; then
+            ARGS="$ARGS --out-date ${{ inputs.out_date }}"
+          fi
+          echo "Running: python search_paper_news.py $ARGS"
+          python search_paper_news.py $ARGS
+
+      - name: Commit & Push Weekly Intelligence Snapshots
+        run: |
+          git config --global user.name "Paperluz News Bot"
+          git config --global user.email "bot@paperluz.internal"
+          git add Reports/data/news_snapshots/ Reports/data/latest_intelligence.json Reports/data/paperluz.db
+          git diff --cached --quiet && echo "No changes to commit" && exit 0
+          git commit -m "chore: auto-update weekly paper news & regulatory radar snapshot [skip ci]"
+          git push

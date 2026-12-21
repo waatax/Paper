@@ -1,0 +1,1186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Paperluz Pulp &amp; Paper Intelligence Weekly | Issue 021 (2026-12-18)</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #0f172a;
+    --muted: #475569;
+    --line: #cbd5e1;
+    --soft: #f8fafc;
+    --card-bg: #ffffff;
+    --accent: #1e40af;
+    --accent-light: #dbeafe;
+    --warn: #b45309;
+    --warn-light: #fef3c7;
+    --danger: #b91c1c;
+    --danger-light: #fee2e2;
+    --ok: #047857;
+    --ok-light: #d1fae5;
+    --c1: #2563eb;
+    --c2: #d97706;
+    --c3: #059669;
+    --c4: #7c3aed;
+    --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --line: #334155;
+      --soft: #1e293b;
+      --card-bg: #1e293b;
+      --accent: #60a5fa;
+      --accent-light: #1e3a8a;
+      --warn: #fbbf24;
+      --warn-light: #78350f;
+      --danger: #f87171;
+      --danger-light: #7f1d1d;
+      --ok: #34d399;
+      --ok-light: #064e3b;
+      --c1: #60a5fa;
+      --c2: #fbbf24;
+      --c3: #34d399;
+      --c4: #a78bfa;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 28px 20px;
+    font-size: 14.5px;
+  }
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  header {
+    border-bottom: 2px solid var(--fg);
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+  }
+  .brand {
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: .18em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 8px 0 10px;
+    color: var(--fg);
+    letter-spacing: -.02em;
+    font-weight: 800;
+    line-height: 1.3;
+  }
+  .meta {
+    font-size: 13.5px;
+    color: var(--muted);
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .theme-box {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    padding: 12px 16px;
+    margin-top: 14px;
+    font-size: 14.5px;
+    font-weight: 600;
+    border-radius: 0 8px 8px 0;
+    color: var(--fg);
+  }
+
+  /* 3x2 KPI Grid (Balanced Top Cards) */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 22px 0 26px;
+  }
+  @media (max-width: 768px) {
+    .kpi-grid {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+  }
+  .kpi-card {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  }
+  .kpi-card .k-title {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .kpi-card .k-val {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 4px 0 6px;
+    letter-spacing: -.03em;
+    font-variant-numeric: tabular-nums;
+  }
+  .kpi-card .k-desc {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  h2 {
+    font-size: 19px;
+    border-bottom: 2px solid var(--fg);
+    padding-bottom: 6px;
+    margin: 36px 0 16px;
+    color: var(--fg);
+    font-weight: 800;
+    letter-spacing: -.01em;
+  }
+  h3 {
+    font-size: 15.5px;
+    margin: 24px 0 12px;
+    color: var(--fg);
+    border-left: 4px solid var(--accent);
+    padding-left: 10px;
+    font-weight: 700;
+  }
+
+  /* Tables */
+  .scroll { overflow-x: auto; margin: 14px 0 20px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    text-align: left;
+  }
+  th, td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  th {
+    background: var(--soft);
+    font-weight: 700;
+    color: var(--fg);
+    white-space: nowrap;
+  }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:hover td { background: rgba(241,245,249,.6); }
+  td.hot { font-weight: 800; color: var(--danger); }
+
+  /* Badges & Alerts */
+  /* Badges & Alerts */
+  .badge {
+    display: inline-block;
+    padding: 2.5px 8px;
+    border-radius: 5px;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+  .badge-red { background: var(--danger-light); color: var(--danger); }
+  .badge-amber { background: var(--warn-light); color: var(--warn); }
+  .badge-green { background: var(--ok-light); color: var(--ok); }
+  .badge-blue { background: var(--accent-light); color: var(--accent); }
+  .badge-purple { background: #ede9fe; color: var(--c4); }
+
+  .lede {
+    background: var(--soft);
+    border-left: 4px solid var(--accent);
+    padding: 14px 18px;
+    margin: 18px 0;
+    border-radius: 0 8px 8px 0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .note {
+    border-left: 4px solid var(--warn);
+    background: var(--soft);
+    padding: 12px 16px;
+    margin: 16px 0;
+    font-size: 13.5px;
+    border-radius: 0 8px 8px 0;
+  }
+  .gap {
+    border-left: 4px solid var(--danger);
+    background: var(--soft);
+    padding: 12px 16px;
+    margin: 16px 0;
+    font-size: 13.5px;
+    border-radius: 0 8px 8px 0;
+  }
+
+  /* Forecast Section Components */
+  .forecast-box {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 18px 0;
+    background: var(--soft);
+    box-shadow: var(--shadow);
+  }
+  .forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 14px 0;
+  }
+  @media (max-width: 768px) {
+    .forecast-grid { grid-template-columns: 1fr; }
+  }
+  .forecast-card {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px 14px;
+    box-shadow: var(--shadow);
+  }
+  .forecast-card .f-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .forecast-card .f-tag { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+  .forecast-card .f-val { font-size: 17px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+  .forecast-card .f-sub { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+
+  ol.sum { padding-left: 22px; margin: 14px 0; }
+  ol.sum li { margin: 10px 0; line-height: 1.65; }
+
+  /* Chart Container */
+  .chart {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px;
+    margin: 22px 0;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+  }
+  .chart figcaption {
+    font-size: 13px;
+    color: var(--fg);
+    padding-top: 10px;
+    line-height: 1.6;
+    border-top: 1px solid var(--line);
+    margin-top: 8px;
+  }
+  .chart svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 0 0 10px;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .sw {
+    width: 14px;
+    height: 4px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+
+  .grid-line { stroke: var(--line); stroke-width: 1; stroke-dasharray: 4 4; opacity: 0.7; }
+  .axis-line { stroke: var(--muted); stroke-width: 1.2; }
+  .lbl { fill: var(--muted); font-size: 11px; font-family: inherit; }
+  .vlbl { fill: var(--fg); font-size: 11px; font-family: inherit; font-variant-numeric: tabular-nums; font-weight: 700; }
+
+  /* TOC */
+  .toc {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 22px 0;
+    background: var(--soft);
+    box-shadow: var(--shadow);
+  }
+  .toc h4 {
+    margin: 0 0 12px;
+    font-size: 12.5px;
+    letter-spacing: .2em;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: 800;
+  }
+  .toc ol {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    columns: 2;
+    column-gap: 36px;
+  }
+  .toc li { margin: 0 0 8px; font-size: 14px; break-inside: avoid; }
+  .toc a { text-decoration: none; color: var(--fg); font-weight: 600; transition: color 0.15s ease; }
+  .toc a:hover { color: var(--accent); }
+  .toc .n { display: inline-block; min-width: 2.2em; color: var(--accent); font-weight: 800; }
+
+  /* Timeline Flow Box */
+  .flow-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 18px 0;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .flow-step {
+    flex: 1;
+    min-width: 160px;
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 10px 12px;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .flow-step .f-title { font-size: 11px; color: var(--muted); font-weight: 700; text-transform: uppercase; }
+  .flow-step .f-name { font-size: 13.5px; font-weight: 700; margin: 3px 0; color: var(--fg); }
+  .flow-step .f-lag { font-size: 11.5px; color: var(--accent); font-weight: 700; }
+
+  footer {
+    margin-top: 40px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12.5px;
+    text-align: center;
+  }
+  a { color: var(--accent); }
+
+  /* ── A4 Print & PDF Styles (Strict No-Blank-Gap Optimization) ── */
+  @media print {
+    body {
+      background: #fff !important;
+      color: #000 !important;
+      padding: 0 !important;
+      font-size: 9pt;
+      line-height: 1.52;
+    }
+    .wrap { max-width: 100% !important; margin: 0 !important; }
+    header { margin-bottom: 10pt; padding-bottom: 8pt; border-bottom-width: 1.2pt; }
+    h1 { font-size: 18pt; margin: 4pt 0 6pt; }
+    .brand { font-size: 8pt; }
+    .meta { font-size: 8pt; gap: 10pt; }
+    .theme-box { font-size: 9pt; padding: 6pt 10pt; margin-top: 6pt; }
+    
+    .kpi-grid { gap: 6pt; margin: 10pt 0 12pt; }
+    .kpi-card { padding: 7pt 9pt; border-radius: 4pt; box-shadow: none !important; }
+    .kpi-card .k-val { font-size: 14.5pt; margin: 1pt 0; }
+    .kpi-card .k-title { font-size: 7.5pt; }
+    .kpi-card .k-desc { font-size: 7.5pt; line-height: 1.35; }
+
+    h2 {
+      font-size: 11.5pt;
+      margin: 12pt 0 5pt;
+      padding-bottom: 3pt;
+      border-bottom: 1.4pt solid #0f172a;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    h3 {
+      font-size: 9.5pt;
+      margin: 8pt 0 3pt;
+      padding-left: 5pt;
+      border-left: 2.2pt solid var(--accent);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    table { font-size: 8pt; margin: 6pt 0; break-inside: avoid; page-break-inside: avoid; }
+    th, td { padding: 3.8pt 5pt; }
+    th { background: #f1f5f9 !important; color: #0f172a !important; font-weight: 700; }
+    
+    /* Avoid Component Slice, but Allow Continuous Flow (No Forced Page-Break Whitespace) */
+    .chart, .toc, .lede, .note, .gap, .flow-box, .forecast-box, .forecast-card, .forecast-grid {
+      break-inside: avoid;
+      page-break-inside: avoid;
+      box-shadow: none !important;
+    }
+    .chart { padding: 8pt; margin: 8pt 0; }
+    .chart svg { max-height: 80mm; }
+    .legend { padding-bottom: 4pt; font-size: 7.5pt; }
+    .forecast-box { padding: 6pt 8pt; margin: 6pt 0; }
+    .forecast-grid { gap: 5pt; margin: 5pt 0; }
+    .forecast-card { padding: 5pt 7pt; }
+    
+    footer { margin-top: 10pt; padding-top: 6pt; border-top: 1pt solid #0f172a; font-size: 7.5pt; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">Paperluz Intelligence · Global Industry Weekly</div>
+  <h1>Paperluz Industry Intelligence Weekly　Issue 021</h1>
+  <div class="meta">
+    <span><b>Intelligence Period</b>: 2026-12-12 ～ 2026-12-18 (2026 Week 51 · Official Friday Release)</span>
+    <span><b>Published</b>: 2026-12-18</span>
+    <span><b>Publisher</b>: Luznet Information ∕ Paperluz Intelligence</span>
+  </div>
+  <div class="theme-box">
+    <b>Key Highlights</b>　Historic Milestone! Shanghai Futures Exchange (SHFE) Launches World-First Corrugated Medium Futures &amp; Options Dec 18 (Base RMB 2,580), With Main Contract CM2705 Surging +4.73% on Debut to Close RMB 2,702 ($403) on RMB 3.05B Turnover—Propelling Spot Medium to RMB 2,778 ($414) &amp; China OCC to RMB 1,626 × Pulp Spread Rebound &amp; Upstream Fiber Race: Dec 18 SunSirs NBSK Rebounds +RMB 50 to RMB 4,800 ($716) vs. BHKP RMB 4,683 ($698) as Spread Recovers to RMB 117 ($17), SP2701 Settles 4,570 &amp; Ports Hold 2.127M MT; China Mill Eyes 500k MT/Mo Vietnam Woodchips, Finland Pulpwood Imports Surge +39%, Brazil Pulp Mills Build Private Railways &amp; Eldorado Runs +20% Above Nameplate × Nordic &amp; Global Mill Restructuring: Stora Enso EGM Approves Dec 15 Spin-Off of 1.2M-Ha Swedish Forests Into Bergslagets Skogar AB With 18-Yr Wood Deal; UPM Receives WISA Tax Guidance; Smurfit Westrock Relies on Owned MRFs Amid High OCC; Graphic Packaging Plans $130M Water Plant; Nippon Paper Abandons Quake-Hit Yatsushiro Paper Line (310 Transfers) × Energy &amp; Freight Rally: Mideast Tanker Attacks Send Brent Surging +$5.24 Back to $90.01 (WTI $81.25), Winter Cold Snap Drives QHD 5500 Coal Up +RMB 41 to 3-Yr High of RMB 1,069 ($159.4) &amp; SCFI Posts 4th Straight Weekly Gain Past 3,812.91 pts (BDI 3,172) × EU Dec 18 Dual Regulatory Shock &amp; Taiwan Green Power Milestone: European Commission Publishes May 2027 Non-OECD Recovered Paper Export List (Retaining Taiwan &amp; ASEAN) &amp; Opens PPWR 2030 Single-Use Restriction Consultation as EU EUDR Hits Final 12 Days Amid Indonesia's 500k-MT Pulp Under-Invoicing Probe; YFY &amp; CHP Break Ground Dec 17 on &gt;NT$300M Taitung Biogas Plant (12M kWh/yr) 14 Days Ahead of Taiwan Carbon Fee; Arla × Stora Enso Target Fiber Dairy Lids &amp; Torraspapel Debuts Bio-Based Plastic-Free Cup
+  </div>
+</header>
+
+<!-- 6 KPI Grid -->
+<div class="kpi-grid">
+  <div class="kpi-card">
+    <div class="k-title">SHFE Medium Futures Surge +4.73%</div>
+    <div class="k-val" style="color:var(--c3)">CM2705 2,702 · Spot 2,778</div>
+    <div class="k-desc">Dec 18 SHFE corrugated futures debut (base 2,580) logs RMB 3.05B turnover; spot medium hits RMB 2,778 &amp; OCC 1,626</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">NBSK Rebounds · Spread RMB 117</div>
+    <div class="k-val" style="color:var(--c1)">NBSK 4,800 · BHKP 4,683</div>
+    <div class="k-desc">Dec 18 NBSK $716 (+50) / BHKP $698 (-17); SP2701 4,570, ports 2.127M MT; Brazil rail boom &amp; Eldorado +20% above nameplate</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">Brent Reclaims $90 · Coal 3-Yr High</div>
+    <div class="k-val" style="color:var(--danger)">Brent $90.01 · Coal 1,069</div>
+    <div class="k-desc">Tanker attacks lift Brent +$5.24 (WTI $81.25); cold snap sends QHD 5500 coal to 3-yr high (RMB 1,069) &amp; SCFI past 3,813</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">Stora Enso 1.2M-Ha Forest Spin-Off</div>
+    <div class="k-val" style="color:var(--c4)">Dec 15 Approved · 18-Yr Deal</div>
+    <div class="k-desc">Bergslagets Skogar AB slated for early 2027; SW leans on owned MRFs, GPK $130M water plant &amp; NPI exits Yatsushiro paper</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">YFY/CHP NT$300M Taitung Biogas</div>
+    <div class="k-val" style="color:var(--c2)">12M kWh/yr · Carbon Fee 14d</div>
+    <div class="k-desc">Dec 17 groundbreaking (1,800 kW, -11.5k MT CO₂/yr, online Oct 2027) lifts Taiwan SRF/biogas to 50.6% (NT$732 steam)</div>
+  </div>
+  <div class="kpi-card">
+    <div class="k-title">EU Dec 18 Dual Rules · EUDR T-12d</div>
+    <div class="k-val" style="color:var(--c3)">EUDR 12d · Non-OECD List</div>
+    <div class="k-desc">EU retains Taiwan &amp; ASEAN for May 2027 OCC exports &amp; opens PPWR 2030 SUP consultation; Indonesia probes 500k-MT pulp gap</div>
+  </div>
+</div>
+
+<!-- SECTION 1 -->
+<h2 id="s1">1. Executive Summary &amp; Key Strategic Insights</h2>
+<ol style="margin-left:20px; line-height:1.75; font-size:14.5px;">
+  <li><span class="badge badge-green">Historic Debut</span> <b>SHFE Launches Corrugated Medium Futures &amp; Options Dec 18, With Main Contract CM2705 Surging +4.73% to RMB 2,702/MT ($403)</b>: Becoming China's third pulp &amp; paper futures contract (after pulp and offset printing paper), CM2705 opened at RMB 2,660 off its <b>RMB 2,580</b> listing base and rallied +RMB 122 to close at <b>RMB 2,702/MT</b> on 18.8k lots (<b>RMB 3.046B turnover</b>)—propelling SunSirs spot corrugated medium up +RMB 40 to <b>RMB 2,778/MT ($414)</b>, China OCC to <b>RMB 1,626/MT ($242)</b>, and FBB steady at <b>RMB 3,736.67/MT</b>.</li>
+  <li><span class="badge badge-blue">Pulp Rebound</span> <b>SunSirs Dec 18 NBSK Rebounds +RMB 50 to RMB 4,800 ($716) vs. BHKP RMB 4,683 ($698), Widening Spread to RMB 117 ($17) Amid Upstream Fiber Scramble</b>: Triggered by prior week's extreme RMB 50 spread, NBSK bounced while SHFE <b>SP2701</b> settled <b>RMB 4,570/MT ($681)</b> (ports 2.127M MT). Upstream competition intensified as a Chinese mill sought <b>500k MT/month of Vietnam woodchips</b> (Wood Central Dec 13), Finland's Sept pulpwood imports jumped <b>+39%</b> (Lesprom Dec 16), Brazilian mills built dedicated railways (Dec 18), and <b>Eldorado Brasil</b> ran <b>20% above nameplate</b> at year 14 (Dec 15).</li>
+  <li><span class="badge badge-purple">Nordic Split</span> <b>Stora Enso EGM Approves Dec 15 Spin-Off of 1.2M-Ha Swedish Forests Into Bergslagets Skogar AB With 18-Year Wood Supply Deal</b>: Targeted for early 2027 standalone listing, the demerger unlocks forest valuation while securing long-term wood fiber; Finland's tax authority also issued <b>UPM-Kymmene / WISA Group</b> acquisition-cost guidance Dec 16.</li>
+  <li><span class="badge badge-red">EU Dual Rules</span> <b>European Commission Issues Twin Dec 18 Milestones: May 2027 Non-OECD Recovered Paper Export List (Retaining Taiwan &amp; ASEAN) &amp; PPWR 2030 SUP Call for Evidence</b>: EUWID reported Dec 18 that <b>Taiwan, India, Indonesia, Malaysia, Vietnam, and Thailand</b> remain eligible in principle for EU recovered paper exports starting May 21, 2027 (subject to strict destination compliance), while Brussels opened public consultation on 2030 PPWR single-use packaging restrictions.</li>
+  <li><span class="badge badge-red">EUDR T-12 Days</span> <b>EU EUDR Enters Final 12-Day Countdown (Mandatory Dec 30, No Delay) as Indonesia's President Alleges 500k-MT Pulp Export Under-Invoicing</b>: President Prabowo flagged >500,000-ton shipment discrepancies Dec 14; while Indonesian authorities confirmed <b>APRIL's Riau mill continues operating</b> during forestry transition, customs scrutiny on ASEAN virgin pulp hits peak intensity.</li>
+  <li><span class="badge badge-amber">Energy Surge</span> <b>Mideast Tanker Attacks Lift Brent +$5.24 Back to $90.01/bbl (WTI $81.25) While Cold Snap Sends QHD 5500 Coal to 3-Year High of RMB 1,069 ($159.4)</b>: Reversing last week's drop, oil reclaimed $90 while surging winter power burn and mine safety checks drove Qinhuangdao 5500 thermal coal up +RMB 41 WoW to a three-year peak.</li>
+  <li><span class="badge badge-red">Freight Rally</span> <b>Pre-LNY Shipping Rush Drives SCFI to 4th Consecutive Weekly Gain (+97.28 pts / +2.62%) Past 3,812.91 pts While BDI Eases to 3,172 pts</b>: Strong EU/Med lanes paired with rebounding USWC/USEC rates pushed SCFI sharply higher; BDI drifted -2.3% (-75 pts) yet held firmly above 3,100 pts.</li>
+  <li><span class="badge badge-green">Taiwan Biogas</span> <b>YFY &amp; CHP Break Ground Dec 17 on &gt;NT$300M Taitung Biogas Power Plant (12M kWh/yr, -11.5k MT CO₂e/yr) 14 Days Ahead of Taiwan Carbon Fee</b>: Integrating paper wastewater with 60 MT/day of local organic food waste, the 1,800 kW plant (completing Oct 2027) cuts mill sludge 60% and lifts Taiwan's SRF/biogas substitution to <b>50.6%</b> (locking steam at NT$732/MT).</li>
+  <li><span class="badge badge-blue">US &amp; Japan Moves</span> <b>Smurfit Westrock Leans on Owned MRFs Amid High OCC (Dec 17) &amp; Graphic Packaging Plans $130M Water Plant; Nippon Paper Abandons Yatsushiro Paper Line (310 Transfers)</b>: Packaging Dive highlighted SW's Marietta MRF vertical fiber moat defending $845/ST spreads; Nippon Paper permanently exited quake-damaged Yatsushiro paper production while shifting newsprint output to Asahikawa.</li>
+  <li><span class="badge badge-purple">Food Packaging</span> <b>Arla Foods × Stora Enso × Blue Ocean Closures Target Fiber Dairy Lids (Dec 17) × Torraspapel Unveils Bio-Based Plastic-Free Cup (Dec 16) × India–EU FTA Catalyst</b>: Dry-molded fiber dairy lids and bio-barrier cups expand plastic substitution as JK Paper flags India–EU FTA upside and Abu Dhabi's Paper Chase secures $30M for a recycled kraft mill.</li>
+</ol>
+
+<!-- SECTION 2 -->
+<h2 id="s2">2. Key Indicators Dashboard</h2>
+
+<h3>2.1 Raw Materials (Pulp Market)</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Indicator</th>
+      <th>Latest Quote (USD-First / Local Currency)</th>
+      <th>Date</th>
+      <th>Change</th>
+      <th>Market Dynamics &amp; Structural Trends</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>China Imported NBSK Spot Price</td>
+      <td><b>USD 716 / ton (RMB 4,800)</b></td>
+      <td>2026-12-18</td>
+      <td>+RMB 50 (WoW)</td>
+      <td>Rebounds off prior week's extreme RMB 50 spread; Finland Sept pulpwood imports jump +39%</td>
+    </tr>
+    <tr>
+      <td>China Imported BHKP Spot Price</td>
+      <td><b>USD 698 / ton (RMB 4,683)</b></td>
+      <td>2026-12-18</td>
+      <td>-RMB 17 (WoW)</td>
+      <td>Consolidates at RMB 4,683.33 as Suzano Dec hikes execute while Indonesia confirms APRIL continues operating</td>
+    </tr>
+    <tr>
+      <td>SHFE Pulp Futures Main Contract (SP2701)</td>
+      <td><b>USD 681 / ton (RMB 4,570)</b></td>
+      <td>2026-12-18</td>
+      <td>-RMB 12 (WoW)</td>
+      <td>Range-bound 4,540–4,590 nearing Jan delivery, widening spot NBSK premium to +RMB 230/MT</td>
+    </tr>
+    <tr>
+      <td>China Main Port Pulp Sample Inventory</td>
+      <td><b>2.127 Million MT</b></td>
+      <td>2026-12-18</td>
+      <td>Elevated Draw</td>
+      <td>Holds ~2.127M MT mid-Dec; Indonesia's 500k-MT export invoice probe clouds Q1 ASEAN arrivals</td>
+    </tr>
+    <tr>
+      <td>Softwood–Hardwood Spread (BSKP–BHKP)</td>
+      <td><b>USD 17 / ton (RMB 117)</b></td>
+      <td>2026-12-18</td>
+      <td>+RMB 67 (WoW)</td>
+      <td>Recovers from RMB 50 trough to RMB 117/MT—still far below RMB 500 norm, sustaining NBSK value</td>
+    </tr>
+    <tr>
+      <td>Europe BHKP Reference List Price (CIF)</td>
+      <td><b>USD 1,460 / ton</b></td>
+      <td>2026-12-18</td>
+      <td>High Firm</td>
+      <td>Suzano Dec hikes active; Eldorado runs +20% above nameplate &amp; Brazil mills build private rail lines</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.2 Recovered Fiber (Waste Paper Market)</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Indicator</th>
+      <th>Latest Quote (USD-First / Local Currency)</th>
+      <th>Date</th>
+      <th>Change</th>
+      <th>Market Analysis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US OCC #11 Export Price (USWC FAS)</td>
+      <td><b>USD 129–131 / ST (~RMB 872)</b></td>
+      <td>2026-12-18</td>
+      <td>Flat</td>
+      <td>Anchors $130/ST; Smurfit Westrock leans on owned MRFs (Dec 17) to hedge tight domestic OCC</td>
+    </tr>
+    <tr>
+      <td>US OCC #11 Export Price (USEC FAS)</td>
+      <td><b>USD 131–133 / ST (~RMB 885)</b></td>
+      <td>2026-12-18</td>
+      <td>Flat</td>
+      <td>EU publishes May 2027 non-OECD OCC export list Dec 18, keeping Taiwan, India &amp; ASEAN eligible</td>
+    </tr>
+    <tr>
+      <td>US Linerboard–OCC Raw Spread</td>
+      <td><b>USD 845 / ST</b></td>
+      <td>2026-12-18</td>
+      <td>Peak Locked</td>
+      <td>US linerboard holds $975/ST peak margin; Graphic Packaging unveils $130M water plant Dec 17</td>
+    </tr>
+    <tr>
+      <td>China Domestic OCC Benchmark (Grade A)</td>
+      <td><b>USD 242 / ton (RMB 1,626)</b></td>
+      <td>2026-12-18</td>
+      <td>+RMB 4 (WoW)</td>
+      <td>Climbs to RMB 1,626 (+RMB 160 MTD off early-Dec low) on pre-LNY buying &amp; futures debut</td>
+    </tr>
+    <tr>
+      <td>China Corrugated Spot / SHFE CM2705</td>
+      <td><b>USD 414 / ton (Spot 2,778 · Fut 2,702)</b></td>
+      <td>2026-12-18</td>
+      <td>Futures +4.73%</td>
+      <td>Historic Dec 18 launch! CM2705 jumps +4.73% to 2,702 (RMB 3.05B turnover), lifting spot +RMB 40</td>
+    </tr>
+    <tr>
+      <td>Taiwan Domestic OCC Mill-Gate Price</td>
+      <td><b>USD 123.8 / ton (NT$ 4,100)</b></td>
+      <td>2026-12-18</td>
+      <td>Flat</td>
+      <td>Holds NT$4,100/MT; Taiwan's retention on EU May 2027 non-OECD OCC list secures overseas fiber</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.3 Paperboard &amp; Pricing Actions</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Region</th>
+      <th>Grade</th>
+      <th>Pricing Action / Move (USD-First)</th>
+      <th>Effective Date</th>
+      <th>Strategic Impact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>China</td>
+      <td>Corrugated Medium Futures</td>
+      <td><b>SHFE Launches CM Futures &amp; Options Dec 18! CM2705 Surges +4.73% to RMB 2,702 ($403)</b></td>
+      <td>2026-12-18 Live</td>
+      <td>RMB 3.05B Day-1 turnover lifts spot medium to RMB 2,778, launching financial board hedging</td>
+    </tr>
+    <tr>
+      <td>Nordics / EU</td>
+      <td>Forestry Demerger</td>
+      <td><b>Stora Enso EGM Approves 1.2M-Ha Bergslagets Skogar Spin-Off + 18-Yr Wood Deal</b></td>
+      <td>2026-12-15 Passed</td>
+      <td>Early-2027 listing unlocks forest value; UPM receives Finnish WISA tax guidance Dec 16</td>
+    </tr>
+    <tr>
+      <td>Taiwan</td>
+      <td>Green Power &amp; Carbon Fee</td>
+      <td><b>YFY / CHP Break Ground on &gt;NT$300M Taitung Biogas Plant (12M kWh/yr)</b></td>
+      <td>2026-12-17 Groundbreaking</td>
+      <td>1,800 kW plant cuts 11.5k MT CO₂e/yr (online Oct 2027), locking Taiwan Carbon Fee upside</td>
+    </tr>
+    <tr>
+      <td>Japan / MENA</td>
+      <td>Mill Exit &amp; New Capacity</td>
+      <td><b>Nippon Paper Abandons Yatsushiro Paper Line (310 Transfers) · Abu Dhabi $30M Kraft Mill</b></td>
+      <td>2026-12-15~18</td>
+      <td>NPI shifts newsprint to Asahikawa; Paper Chase funds UAE mill &amp; Tieling starts high-strength medium</td>
+    </tr>
+    <tr>
+      <td>EU</td>
+      <td>Waste Trade &amp; PPWR 2030</td>
+      <td><b>EU Publishes May 2027 Non-OECD OCC List (Taiwan/ASEAN In) &amp; Opens PPWR 2030 Call</b></td>
+      <td>2026-12-18 Notice</td>
+      <td>Removes Asian OCC cliff risk while initiating formal 2030 single-use packaging ban evidence review</td>
+    </tr>
+    <tr>
+      <td>LatAm / Indonesia</td>
+      <td>Mill Scale &amp; Export Audit</td>
+      <td><b>Eldorado +20% Above Nameplate · Brazil Rail Buildout · Indonesia 500k-MT Invoice Probe</b></td>
+      <td>2026-12-14~18</td>
+      <td>Brazil widens cost moat via rail; Indonesia confirms APRIL stays open but intensifies export audits</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.4 Energy, FX &amp; Maritime Freight Radar</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Benchmark Indicator</th>
+      <th>Latest Quote (USD-First)</th>
+      <th>Trend / Move</th>
+      <th>Financial &amp; Operational Implications</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Energy</b></td>
+      <td>ICE Brent Crude Futures</td>
+      <td><b>$90.01 / bbl</b></td>
+      <td>+$5.24 WoW</td>
+      <td>Mideast tanker attacks push Brent back to $90, re-inflating PE resin &amp; chemical input curves</td>
+    </tr>
+    <tr>
+      <td><b>Energy</b></td>
+      <td>NYMEX WTI Crude Futures</td>
+      <td><b>$81.25 / bbl</b></td>
+      <td>+$4.05 WoW</td>
+      <td>Reclaims $81 handle, widening cost advantage of aqueous plastic-free paper coatings</td>
+    </tr>
+    <tr>
+      <td><b>FX</b></td>
+      <td>USD / TWD Spot Rate</td>
+      <td><b>33.115</b></td>
+      <td>TWD -0.035</td>
+      <td>Trades 33.11–33.12 Dec 18, supporting export margins for Taiwan paper &amp; barrier converters</td>
+    </tr>
+    <tr>
+      <td><b>FX</b></td>
+      <td>USD / CNY Onshore Rate</td>
+      <td><b>6.7060</b></td>
+      <td>CNY -0.026</td>
+      <td>PBOC central parity at 6.7060 cushions Chinese paper exports amid firm US dollar</td>
+    </tr>
+    <tr>
+      <td><b>FX</b></td>
+      <td>EUR / USD Reference Rate</td>
+      <td><b>1.0704</b></td>
+      <td>-0.0101 WoW</td>
+      <td>ECB reference slips to 1.0704, aiding Nordic pulp &amp; standalone SMDS USD-zone competitiveness</td>
+    </tr>
+    <tr>
+      <td><b>FX</b></td>
+      <td>USD / BRL Spot Rate</td>
+      <td><b>5.6800</b></td>
+      <td>BRL +0.060</td>
+      <td>BCB PTAX firms to 5.680, reinforcing LatAm pulp pricing discipline</td>
+    </tr>
+    <tr>
+      <td><b>Freight</b></td>
+      <td>Shanghai Containerized Freight (SCFI)</td>
+      <td><b>3,812.91 pts (USD)</b></td>
+      <td>+97.28 (+2.62%)</td>
+      <td>4th consecutive weekly gain past 3,812 as pre-LNY cargo surges lift EU/Med &amp; US lanes</td>
+    </tr>
+    <tr>
+      <td><b>Freight</b></td>
+      <td>Baltic Dry Index (BDI)</td>
+      <td><b>3,172 pts</b></td>
+      <td>-75 pts (-2.3%)</td>
+      <td>Mild drift yet firmly above 3,100 pts; Brazilian pulp mills invest in private rail links</td>
+    </tr>
+    <tr>
+      <td><b>Energy</b></td>
+      <td>Taiwan Mill Cogen Steam Cost</td>
+      <td><b>NT$ 732 / ton (USD 22.1)</b></td>
+      <td>SRF 50.6%</td>
+      <td>YFY/CHP Taitung 12M-kWh biogas groundbreaking bolsters baseload green energy (Carbon Fee T-14d)</td>
+    </tr>
+    <tr>
+      <td><b>Energy</b></td>
+      <td>China Thermal Coal (QHD CCI 5500)</td>
+      <td><b>USD 159.4 / ton (RMB 1,069)</b></td>
+      <td>+RMB 41 (3-Yr High)</td>
+      <td>Winter cold snap &amp; tight port stocks propel QHD 5500 coal to 3-year peak of RMB 1,069/MT</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2.5 Food-Grade Paperboard, Barrier Coating &amp; Molded Fiber Radar</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Segment</th>
+      <th>Specification &amp; Application</th>
+      <th>Latest Quote (USD-First / Local)</th>
+      <th>Trend</th>
+      <th>Supply-Demand &amp; Market Context</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Food-Grade FBB</b></td>
+      <td>230–350g High-Barrier Cup/Carton Stock</td>
+      <td><b>USD 605–622 / ton (RMB 4,060–4,170)</b></td>
+      <td>FBB Steady 3,737</td>
+      <td>Commodity FBB holds RMB 3,736.67 while $90 oil &amp; holiday gifting support food cupstock</td>
+    </tr>
+    <tr>
+      <td><b>PFAS-Free Greaseproof</b></td>
+      <td>40–60g KIT 8–9 (Plastic-Free Cups/Wraps)</td>
+      <td><b>USD 1,295–1,345 / ton (NT$ 42,900)</b></td>
+      <td>Bio-Cup Launch</td>
+      <td>Torraspapel unveils bio-based plastic-free barrier cup Dec 16; EU PFHxA hits 2-month mark (Day 61)</td>
+    </tr>
+    <tr>
+      <td><b>Extensible Kraft Bag Paper</b></td>
+      <td>70–90g High-Burst (E-Commerce &amp; Retail Bags)</td>
+      <td><b>USD 890–925 / ton (NT$ 29,600)</b></td>
+      <td>PPWR Right-Sizing</td>
+      <td>Rising freight &amp; PPWR squeeze oversized parcels; IKEA, RISE &amp; Holmen push right-sized fiber packs</td>
+    </tr>
+    <tr>
+      <td><b>Fiber Dairy Lids &amp; Cold Board</b></td>
+      <td>Dry-Molded Fiber Dairy Lids / Liquid Cartons</td>
+      <td><b>USD 1,210–1,290 / ton</b></td>
+      <td>Dairy Giant Pivot</td>
+      <td>Arla Foods, Stora Enso &amp; Blue Ocean Closures team up Dec 17 to replace plastic dairy lids</td>
+    </tr>
+    <tr>
+      <td><b>Bleached Bagasse / Bamboo Pulp</b></td>
+      <td>Core Fiber for Molded Food &amp; Takeout Trays</td>
+      <td><b>USD 600–628 / ton (RMB 4,025–4,210)</b></td>
+      <td>FTA &amp; EU Catalyst</td>
+      <td>JK Paper sees India–EU FTA lifting value-added fiber packaging; EU starts 2030 SUP consultation</td>
+    </tr>
+    <tr>
+      <td><b>Molded Fiber Clamshells</b></td>
+      <td>850ml PFAS-Free Heat-Resistant Box (FOB)</td>
+      <td><b>USD 0.063–0.070 / unit</b></td>
+      <td>Steady Visibility</td>
+      <td>Shimojima e-commerce +32% (Dec 12) &amp; Japan cartons scrap plastic overwrap (-15 MT/yr)</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- SECTION 3 -->
+<h2 id="s3">3. Price Volatility &amp; Structural Trend Charts (5 SVG Radars)</h2>
+
+<!-- Chart 1 -->
+<figure class="chart">
+  <figcaption>Chart 1 ｜ China NBSK Rebounds +RMB 50 to 4,800 vs. BHKP 4,683 as Spread Recovers to RMB 117 ($17) (2026-12-18)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="30" x2="760" y2="30" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="80" x2="760" y2="80" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="130" x2="760" y2="130" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="180" x2="760" y2="180" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="210" x2="760" y2="210" stroke="var(--fg)"/>
+    <text x="50" y="35" font-size="11" text-anchor="end" fill="var(--muted)">5200</text>
+    <text x="50" y="85" font-size="11" text-anchor="end" fill="var(--muted)">4900</text>
+    <text x="50" y="135" font-size="11" text-anchor="end" fill="var(--muted)">4600</text>
+    <text x="50" y="185" font-size="11" text-anchor="end" fill="var(--muted)">4300</text>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,60 155,95 235,93 315,86 395,78 465,68 535,88 595,86 650,72 700,105 750,97"/>
+    <polyline fill="none" stroke="#d97706" stroke-width="3" points="80,140 155,165 235,166 315,159 395,152 465,143 535,133 595,123 650,116 700,113 750,116"/>
+    <rect x="742" y="97" width="16" height="19" fill="rgba(124,58,237,0.38)" rx="2"/>
+    <circle cx="750" cy="97" r="5" fill="#2563eb"/>
+    <text x="745" y="50" font-size="11" font-weight="800" text-anchor="end" fill="#2563eb">NBSK USD 716 (RMB 4,800 · +50 WoW · SP2701 4,570)</text>
+    <circle cx="750" cy="116" r="5" fill="#d97706"/>
+    <text x="745" y="150" font-size="11" font-weight="800" text-anchor="end" fill="#d97706">BHKP USD 698 (RMB 4,683 · Eldorado +20% · Brazil Rail Boom)</text>
+    <text x="745" y="84" font-size="11" font-weight="800" text-anchor="end" fill="#7c3aed">Spread Rebounds to USD 17 (RMB 117) · Ports 2.127M MT</text>
+    <text x="80" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Jun</text>
+    <text x="235" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Aug 21</text>
+    <text x="395" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Sep 25</text>
+    <text x="535" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Nov 13</text>
+    <text x="650" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Dec 04</text>
+    <text x="700" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Dec 11</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">Dec 18 (W51)</text>
+  </svg>
+</figure>
+
+<!-- Chart 2 -->
+<figure class="chart">
+  <figcaption>Chart 2 ｜ SHFE Corrugated Medium Futures Debut +4.73% (CM2705 2,702) Lifting Spot to 2,778 × US Raw Spread $845/ST (2026-12-18)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="30" x2="760" y2="30" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="90" x2="760" y2="90" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="150" x2="760" y2="150" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="210" x2="760" y2="210" stroke="var(--fg)"/>
+    <text x="50" y="35" font-size="11" text-anchor="end" fill="var(--muted)">$1000</text>
+    <text x="50" y="95" font-size="11" text-anchor="end" fill="var(--muted)">$700</text>
+    <text x="50" y="155" font-size="11" text-anchor="end" fill="var(--muted)">$350</text>
+    <polygon points="90,110 175,92 260,74 345,58 430,45 510,36 580,34 645,34 700,34 750,34 750,189 700,189 645,189 580,186 510,183 430,185 345,186 260,186 175,187 90,188" fill="rgba(37,99,235,0.12)"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3.5" points="90,110 175,92 260,74 345,58 430,45 510,36 580,34 645,34 700,34 750,34"/>
+    <polyline fill="none" stroke="#059669" stroke-width="3" points="90,188 175,187 260,186 345,186 430,185 510,183 580,186 645,189 700,189 750,189"/>
+    <circle cx="750" cy="34" r="5" fill="#2563eb"/>
+    <text x="745" y="22" font-size="11.5" font-weight="800" text-anchor="end" fill="#2563eb">US Linerboard $975 (SW Owned MRFs · GPK $130M Water Plant)</text>
+    <circle cx="750" cy="189" r="5" fill="#059669"/>
+    <text x="745" y="205" font-size="11" font-weight="700" text-anchor="end" fill="#059669">USWC OCC $130/ST · China OCC 1,626 · EU Retains Taiwan/ASEAN</text>
+    <text x="415" y="102" font-size="12" font-weight="800" fill="#7c3aed">Dec 18 SHFE CM2705 Surges +4.73% to 2,702 · Spot Medium 2,778</text>
+    <text x="90" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="260" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">2026-06</text>
+    <text x="430" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Aug 28</text>
+    <text x="580" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Nov 27</text>
+    <text x="700" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Dec 11</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">Dec 18 (W51)</text>
+  </svg>
+</figure>
+
+<!-- Chart 3 -->
+<figure class="chart">
+  <figcaption>Chart 3 ｜ Global Asset &amp; Green Power Realignment: Stora Enso 1.2M-Ha Split × YFY/CHP NT$300M Biogas × NPI Mill Exit (2026-12-18)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="120" x2="760" y2="120" stroke="var(--fg)" stroke-width="1.5"/>
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <text x="50" y="45" font-size="11" text-anchor="end" fill="var(--muted)">High</text>
+    <text x="50" y="125" font-size="11" text-anchor="end" fill="var(--muted)">Neutral</text>
+    <text x="50" y="205" font-size="11" text-anchor="end" fill="var(--muted)">Exit</text>
+    <polyline fill="none" stroke="#059669" stroke-width="3" points="90,115 200,104 315,92 435,80 555,66 645,54 705,46 750,36"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="90,108 200,100 315,90 435,84 555,78 645,68 705,60 750,52"/>
+    <polyline fill="none" stroke="#d97706" stroke-width="2.8" points="90,118 200,126 315,140 435,152 555,168 645,176 705,184 750,192"/>
+    <circle cx="750" cy="36" r="5" fill="#059669"/>
+    <text x="745" y="28" font-size="11" font-weight="800" text-anchor="end" fill="#059669">Stora Enso Approves 1.2M-Ha Bergslagets Skogar Split + UPM WISA</text>
+    <circle cx="750" cy="52" r="5" fill="#2563eb"/>
+    <text x="745" y="74" font-size="11" font-weight="800" text-anchor="end" fill="#2563eb">YFY/CHP NT$300M Taitung Biogas (12M kWh) · Taiwan SRF 50.6%</text>
+    <circle cx="750" cy="192" r="5" fill="#d97706"/>
+    <text x="745" y="176" font-size="11" font-weight="800" text-anchor="end" fill="#d97706">Nippon Paper Exits Quake-Hit Yatsushiro Paper Line (310 Transfers)</text>
+    <text x="90" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q1</text>
+    <text x="200" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q2</text>
+    <text x="315" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Q3</text>
+    <text x="435" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Oct</text>
+    <text x="555" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Nov</text>
+    <text x="705" y="228" font-size="11" text-anchor="middle" fill="var(--muted)">Dec 11</text>
+    <text x="750" y="228" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">Dec 18 (W51)</text>
+  </svg>
+</figure>
+
+<!-- Chart 4 -->
+<figure class="chart">
+  <figcaption>Chart 4 ｜ China OCC 1,626 &amp; Medium 2,778 vs. Arla Fiber Dairy Lids, Torraspapel Bio-Cup &amp; EU PPWR 2030 Call (2026-12-18)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="120" x2="760" y2="120" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--fg)"/>
+    <polyline fill="none" stroke="#2563eb" stroke-width="3" points="80,178 155,158 235,130 315,120 395,88 475,40 550,108 625,146 675,173 715,136 750,130"/>
+    <polyline fill="none" stroke="#7c3aed" stroke-width="3" points="80,190 155,178 235,160 315,145 395,128 475,54 550,42 625,34 675,25 715,20 750,16"/>
+    <circle cx="750" cy="130" r="5" fill="#2563eb"/>
+    <text x="745" y="156" font-size="11" font-weight="800" text-anchor="end" fill="#2563eb">Dec 18 China OCC 1,626 (+160 MTD) · Medium 2,778 · FBB 3,737</text>
+    <circle cx="750" cy="16" r="5" fill="#7c3aed"/>
+    <text x="745" y="34" font-size="11" font-weight="800" text-anchor="end" fill="#7c3aed">Arla×Stora Enso Dairy Lids × Torraspapel Bio-Cup × EU PPWR 2030 Call</text>
+    <text x="80" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="235" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-06</text>
+    <text x="395" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-09</text>
+    <text x="475" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">Oct 30</text>
+    <text x="625" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">Nov 27</text>
+    <text x="715" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">Dec 11</text>
+    <text x="750" y="220" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">Dec 18 (W51)</text>
+  </svg>
+</figure>
+
+<!-- Chart 5 -->
+<figure class="chart">
+  <figcaption>Chart 5 ｜ Brent Reclaims $90.01, QHD Coal Hits 3-Yr High (RMB 1,069) &amp; SCFI Posts 4th Gain Past 3,812.91 (2026-12-18)</figcaption>
+  <svg viewBox="0 0 800 240" width="100%" height="240" style="background:var(--soft);border-radius:6px;">
+    <line x1="60" y1="40" x2="760" y2="40" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="100" x2="760" y2="100" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="160" x2="760" y2="160" stroke="var(--line)" stroke-dasharray="3,3"/>
+    <line x1="60" y1="200" x2="760" y2="200" stroke="var(--fg)"/>
+    <text x="50" y="45" font-size="11" text-anchor="end" fill="var(--muted)">$100</text>
+    <text x="50" y="105" font-size="11" text-anchor="end" fill="var(--muted)">$85</text>
+    <text x="50" y="165" font-size="11" text-anchor="end" fill="var(--muted)">$70</text>
+    <line x1="60" y1="150" x2="760" y2="150" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <text x="745" y="143" fill="#10b981" font-size="11" font-weight="800" text-anchor="end">Taiwan SRF/Biogas 50.6% · Steam NT$732 (QHD Coal 1,069 3-Yr High)</text>
+    <polyline fill="none" stroke="#ef4444" stroke-width="3" points="80,120 165,112 250,114 335,95 420,65 495,145 565,47 625,62 670,68 710,101 750,80"/>
+    <circle cx="750" cy="80" r="5" fill="#ef4444"/>
+    <text x="745" y="114" font-size="11" font-weight="800" text-anchor="end" fill="#ef4444">Brent Rebounds +$5.24 to $90.01 (WTI $81.25)</text>
+    <polyline fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="4,3" points="80,95 165,84 250,76 335,72 420,64 495,86 565,74 625,89 670,70 710,52 750,38"/>
+    <circle cx="750" cy="38" r="4.5" fill="#7c3aed"/>
+    <text x="745" y="30" font-size="11" font-weight="800" text-anchor="end" fill="#7c3aed">SCFI 4th Straight Gain: 3,812.91 (+97.28) · BDI 3,172</text>
+    <text x="80" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-Q1</text>
+    <text x="250" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-07</text>
+    <text x="420" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">2026-10</text>
+    <text x="565" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">Nov 06</text>
+    <text x="710" y="220" font-size="11" text-anchor="middle" fill="var(--muted)">Dec 11</text>
+    <text x="750" y="220" font-size="11" font-weight="700" text-anchor="middle" fill="var(--fg)">Dec 18 (W51)</text>
+  </svg>
+</figure>
+
+<!-- Section 3.6 Forward Outlook -->
+<h3 id="s3-6">3.6 Forward Predictive Matrix (Energy × Pulp × Paper)</h3>
+<div class="forecast-box">
+  <div class="forecast-grid">
+    <div class="forecast-card">
+      <div class="f-title">ICE Brent Crude</div>
+      <div class="f-val" style="color:var(--danger)">$90.01 / bbl</div>
+      <div class="f-desc">1M: $84–96 ｜ 3M: $80–94 ｜ 6M: $78–90<br><b>Trend: Elevated Chop</b> · Tanker attacks rebuild risk premium alongside 3-yr-high QHD coal</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">China Imported NBSK</div>
+      <div class="f-val" style="color:var(--c1)">USD 716 / ton</div>
+      <div class="f-desc">1M: $715–755 ｜ 3M: $720–765 ｜ 6M: $705–750<br><b>Trend: Spread Recovery</b> · RMB 117 spread stays narrow + Finland pulpwood +39% back gains</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">China Imported BHKP</div>
+      <div class="f-val" style="color:var(--c2)">USD 698 / ton</div>
+      <div class="f-desc">1M: $690–725 ｜ 3M: $680–720 ｜ 6M: $655–695<br><b>Trend: Resilient Range</b> · Indonesia audit &amp; EUDR T-12 support floor while ports cap surges</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">SHFE Corrugated (CM2705)</div>
+      <div class="f-val" style="color:var(--c3)">USD 403 / ton (RMB 2,702)</div>
+      <div class="f-desc">1M: RMB 2,680–2,850 ｜ 3M: 2,700–2,920 ｜ 6M: 2,720–2,980<br><b>Trend: Firming Floor</b> · +4.73% debut + RMB 1,626 OCC + RMB 1,069 coal confirm floor</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">US Linerboard Spot</div>
+      <div class="f-val" style="color:var(--c4)">$975 / ST</div>
+      <div class="f-desc">1M: $970–985 ｜ 3M: $965–990 ｜ 6M: $955–990<br><b>Trend: Structural Peak</b> · SW MRF fiber moat sustains $845/ST peak margins into 2027 Q1</div>
+    </div>
+    <div class="forecast-card">
+      <div class="f-title">Food-Grade FBB &amp; Fiber Lids</div>
+      <div class="f-val" style="color:var(--ok)">USD 614 / ton</div>
+      <div class="f-desc">1M: $610–645 ｜ 3M: $625–665 ｜ 6M: $635–685<br><b>Trend: Policy-Led Upside</b> · EU PPWR 2030 SUP consultation &amp; Arla dairy lids unlock demand</div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 4 -->
+<h2 id="s4">4. Raw Materials: Pulp &amp; Recovered Paper</h2>
+<p>Week 51 saw softwood pulp bounce back while upstream wood-fiber competition and regulatory scrutiny accelerated globally. On Dec 18, SunSirs <b>China imported NBSK rebounded +RMB 50 to RMB 4,800.00/MT (USD 716/MT)</b> off prior week's extreme RMB 50 spread while <b>BHKP eased -RMB 17 to RMB 4,683.33/MT (USD 698/MT)</b>, lifting the spread to <b>RMB 117/MT (USD 17)</b>; SHFE <b>SP2701</b> settled <b>RMB 4,570/MT ($681)</b> with main-port stocks at <b>2.127M MT</b>. Upstream, a Chinese papermaker sought <b>500k MT/month of Vietnam woodchips</b> (Wood Central Dec 13), Finland's Sept pulpwood imports jumped <b>+39%</b> (Lesprom Dec 16), <b>Eldorado Brasil</b> ran <b>20% above nameplate</b> at year 14 (Dec 15), and Brazilian pulp majors accelerated private rail construction (Wood Central Dec 18).</p>
+<p>In Southeast Asia, <b>President Prabowo alleged Dec 14 >500,000-ton pulp export under-invoicing discrepancies</b>; although Indonesia confirmed APRIL's Riau mill continues operating during forestry transition, customs scrutiny peaks just <b>12 days before Dec 30 EUDR enforcement</b>. In recovered paper, <b>EUWID reported Dec 18 that the European Commission published its May 21, 2027 non-OECD recovered paper export list—retaining Taiwan, India, Indonesia, Malaysia, Vietnam, and Thailand</b> in principle. China OCC firmed to <b>RMB 1,626/MT ($242)</b>, USWC OCC held <b>$130/ST</b>, Taiwan OCC stayed <b>NT$4,100/MT</b>, and <b>Smurfit Westrock (Dec 17)</b> leaned on owned MRFs to manage high US OCC prices.</p>
+
+<!-- SECTION 5 -->
+<h2 id="s5">5. Finished Paper Markets: Containerboard, Cultural &amp; Specialty</h2>
+<p><b>December 18 marked a watershed moment for Asian containerboard as the Shanghai Futures Exchange launched corrugated medium futures and options!</b> Off a RMB 2,580/MT listing base, main contract <b>CM2705 surged +4.73% (+RMB 122) to close at RMB 2,702/MT ($403)</b> on 18.8k lots (<b>RMB 3.046B turnover</b>), lifting SunSirs spot medium +RMB 40 to <b>RMB 2,778/MT ($414)</b> while FBB held <b>RMB 3,736.67/MT</b>. Meanwhile, Tieling Xingdong launched a high-strength medium line (Dec 16) and Abu Dhabi's Paper Chase raised $30M for a recycled kraft mill.</p>
+<p>In Europe, <b>Stora Enso's Dec 15 EGM approved spinning off 1.2M+ hectares of Swedish forests into Bergslagets Skogar AB</b> (early 2027 listing) backed by an <b>18-year wood supply contract</b>, while Finland's tax office issued <b>UPM / WISA Group</b> tax-basis guidance (Dec 16). In Japan, <b>Nippon Paper formally abandoned paper production at its quake-hit Yatsushiro mill (Dec 15–18)</b>, proposing 310 staff transfers and shifting newsprint to Asahikawa. In North America, <b>Graphic Packaging announced a $130M water plant (Dec 17)</b> as US linerboard held <b>$975/ST</b> ($845 Raw Spread).</p>
+
+<!-- SECTION 6 -->
+<h2 id="s6">6. Special Column: Global &amp; Taiwan Food Packaging Insights (Bags · Cups · Molded Fiber · Cartons)</h2>
+
+<h3>6.1 🇹🇼 Taiwan Deep Dive: YFY &amp; CHP Break Ground Dec 17 on &gt;NT$300M Taitung Biogas Plant (12M kWh/yr)</h3>
+<ul>
+  <li><b>Turning Food Waste Into 24/7 Baseload Green Power</b>: YFY and <b>CHP's Taitung mill</b> broke ground Dec 17 on a &gt;NT$300M, 1,800 kW biogas facility (completing Oct 2027) processing mill wastewater plus 60 MT/day of local organic waste—generating <b>12M kWh/yr</b>, cutting <b>11,500 MT CO₂e/yr</b>, and reducing sludge 60%, lifting Taiwan SRF/biogas substitution to <b>50.6%</b> ahead of Taiwan's Carbon Fee (T-14 days).</li>
+</ul>
+<h3>6.2 🇨🇳 China Scan: Corrugated Futures Empower Packaging Hedging × FBB Holds RMB 3,737</h3>
+<ul>
+  <li>SHFE's CM2705 launch equips Chinese box plants and food-carton converters (including Yuto Tech, convening its 5th EGM Dec 18) with direct 2027 input hedging while $90 oil bolsters FBB demand.</li>
+</ul>
+<h3>6.3 🇯🇵 Japan Scan: Shimojima E-Commerce +32% × Cartons Drop Plastic Overwrap (-15 MT/yr)</h3>
+<ul>
+  <li>Shimojima's online packaging sales jumped +32% (Dec 12) while Japanese beverage carton lines eliminated plastic film overwraps across 7 SKUs, cutting 15 MT of plastic annually.</li>
+</ul>
+<h3>6.4 🇺🇸 North America Scan: SW Owned MRFs × GPK $130M Water Plant × $36.4M Lexington Packaging Facility</h3>
+<ul>
+  <li>Alongside SW's MRF vertical integration and GPK's $130M water project, a US packaging manufacturer unveiled a $36.4M Lexington, KY plant (100 jobs, Dec 16).</li>
+</ul>
+<h3>6.5 🇪🇺 Europe Scan: Arla × Stora Enso Fiber Dairy Lids × Torraspapel Bio-Based Cup × IKEA/Holmen PPWR</h3>
+<ul>
+  <li><b>Arla Foods, Stora Enso &amp; Blue Ocean Closures (Dec 17)</b> partnered on dry-molded fiber dairy lids; <b>Torraspapel (Dec 16)</b> launched a bio-based plastic-free barrier cup; <b>IKEA, RISE &amp; Holmen (Dec 15)</b> tackled PPWR "shipping air" rules.</li>
+</ul>
+<h3>6.6 🌏 APAC &amp; India Scan: India–EU FTA Upside × EU Non-OECD List Secures Regional OCC</h3>
+<ul>
+  <li><b>JK Paper (Dec 17)</b> expects the India–EU FTA to boost value-added fiber packaging exports, while EU's Dec 18 non-OECD OCC list stabilizes Asian recovered fiber supply.</li>
+</ul>
+
+<!-- SECTION 7 -->
+<h2 id="s7">7. Corporate Moves &amp; Global Footprint</h2>
+<ul>
+  <li><b>Stora Enso &amp; UPM</b>: Stora Enso EGM passes 1.2M-ha Bergslagets Skogar split (18-yr wood deal) &amp; joins Arla on dairy lids; UPM gets Finnish WISA tax guidance.</li>
+  <li><b>YFY (1907) &amp; CHP (1905)</b>: Dec 17 groundbreaking on &gt;NT$300M Taitung biogas plant (12M kWh/yr, -11.5k MT CO₂e/yr).</li>
+  <li><b>SHFE Corrugated Futures Cohort</b>: Nine Dragons, Shanying, Sun Paper &amp; Wuzhou inaugurate Dec 18 CM2705 futures (+4.73% to 2,702).</li>
+  <li><b>Eldorado, Suzano &amp; APRIL</b>: Eldorado hits +20% above nameplate &amp; Brazil builds rail; Indonesia probes 500k-MT export gap while confirming APRIL mill continues.</li>
+  <li><b>SW, GPK &amp; Nippon Paper</b>: SW leans on owned MRFs; GPK plans $130M water plant; Nippon Paper exits Yatsushiro paper production (310 transfers).</li>
+</ul>
+
+<!-- SECTION 8 -->
+<h2 id="s8">8. Executive Procurement &amp; Strategic Decision Matrix</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Market Signals &amp; Intelligence</th>
+      <th>Core Assessment</th>
+      <th>Executive Procurement Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Virgin Pulp (NBSK / BHKP)</b></td>
+      <td>Dec 18 NBSK 4,800 / BHKP 4,683 (spread RMB 117); Indonesia 500k-MT export probe</td>
+      <td>NBSK bouncing yet RMB 117 spread stays cheap; Indonesia audit raises certified pulp premium</td>
+      <td><b>Keep high Q1 NBSK furnish mix</b> and prioritize LatAm CDP 3A / Nordic traceable fiber for EU exports.</td>
+    </tr>
+    <tr>
+      <td><b>Containerboard &amp; CM Futures</b></td>
+      <td>Dec 18 CM2705 debuts +4.73% to 2,702; spot medium 2,778, OCC 1,626; EU retains Taiwan OCC</td>
+      <td>Strong futures debut + 3-yr-high coal cement China board floor</td>
+      <td><b>Initiate SHFE CM2705 long-hedge evaluation</b> and finalize pre-LNY board buffers.</td>
+    </tr>
+    <tr>
+      <td><b>FBB &amp; Food Packaging</b></td>
+      <td>FBB 3,737; EU opens PPWR 2030 SUP consultation; Arla fiber lids &amp; Torraspapel bio-cup</td>
+      <td>2030 SUP consultation accelerates dairy-lid &amp; bio-barrier cup adoption</td>
+      <td><b>Submit aqueous-barrier evidence to EU call</b> and qualify cold-chain/bio-cup board specs.</td>
+    </tr>
+    <tr>
+      <td><b>Energy, Coal &amp; Freight</b></td>
+      <td>Brent reclaims $90.01; QHD coal 1,069 (3-yr high); SCFI 4th gain past 3,812.91</td>
+      <td>Synchronized oil, coal &amp; container surge lifts winter landed costs</td>
+      <td><b>Lock Jan container slots on contract rates</b>; scale SRF &amp; biogas to cut coal exposure.</td>
+    </tr>
+    <tr>
+      <td><b>EUDR (T-12) &amp; Carbon Fee (T-14)</b></td>
+      <td>EU EUDR T-12d (Dec 30 firm); Taiwan Carbon Fee T-14d; EU May 2027 non-OECD OCC list</td>
+      <td>Live enforcement starts in under two weeks across both regimes</td>
+      <td><b>Audit all Q1 2027 EU DDS numbers by Dec 25</b> and finalize Taiwan voluntary reduction filings.</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- SECTION 9 -->
+<h2 id="s9">9. Global Packaging Regulations &amp; Sustainability</h2>
+<ul>
+  <li><b>EU Publishes May 21, 2027 Non-OECD Recovered Paper Export List (EUWID Dec 18)</b>: Under the revised Waste Shipment Regulation (WSR), <b>Taiwan, India, Indonesia, Malaysia, Vietnam, and Thailand</b> remain eligible in principle—removing a major Asian fiber cliff risk while tightening grade compliance.</li>
+  <li><b>European Commission Opens PPWR 2030 Single-Use Packaging Consultation (Dec 18, PPWR Day 128)</b>: Formally seeks industry evidence on 2030 SUP restrictions alongside heated EU Circular Economy Act EPR debates.</li>
+  <li><b>EU EUDR Enters Final 12 Days (Mandatory Dec 30, 2026 — No Further Delay; EUTR Repealed)</b>: Indonesia's 500k-MT pulp invoice probe elevates customs DDS audit intensity on Day 1.</li>
+  <li><b>EU PFHxA 2-Month Mark (Day 61) × China GB 4806.10 Day 107 × Taiwan Carbon Fee T-14 Days (Jan 1, 2027)</b>: YFY/CHP's Taitung biogas groundbreaking lifts Taiwan SRF/biogas substitution to <b>50.6%</b>, securing preferential carbon-fee readiness.</li>
+</ul>
+
+<!-- SECTION 10 -->
+<h2 id="s10">10. Strategic Implications for Taiwan's Paper Industry</h2>
+<ol style="margin-left:20px; line-height:1.75; font-size:14.5px;">
+  <li><b>EU Retains Taiwan on Non-OECD OCC List + SHFE Corrugated Futures Launch</b>: Taiwan board majors gain long-term European fiber access plus direct financial hedging for mainland operations.</li>
+  <li><b>YFY/CHP NT$300M Biogas Plant vs. 3-Yr-High China Coal (RMB 1,069) &amp; $90 Brent</b>: Taiwan's 50.6% SRF/biogas moat (NT$732 steam) delivers decisive margin advantage 14 days before Taiwan's Carbon Fee.</li>
+  <li><b>EUDR T-12 Days, PPWR 2030 Consultation &amp; Arla Fiber Dairy Lids</b>: Pair TWD 33.115 FX advantage with EUDR-verified PFAS-free cupstock and cold-chain fiber packaging to capture high-margin EU/Japan orders.</li>
+</ol>
+
+<!-- SECTION 11 -->
+<h2 id="s11">11. Market Transmission Dynamics</h2>
+<ul>
+  <li><b>SHFE CM2705 +4.73% Debut (2,702) + 3-Yr-High QHD Coal (1,069) ➔ Spot Medium Jumps to 2,778 &amp; OCC 1,626</b>: Financial price discovery + winter coal floor end China's November price war through pre-LNY restocking.</li>
+  <li><b>Tanker Attacks (Brent $90.01) + SCFI 4th Gain (3,813) + Indonesia 500k-MT Probe ➔ Triple Cost Shock</b>: Rising fuel, freight, and EUDR compliance lift Q1 2027 EU landed paper pricing while boosting plastic-free barrier economics.</li>
+  <li><b>Stora Enso 1.2M-Ha Split + Brazil Private Rail + 500k MT/Mo Vietnam Woodchip Hunt ➔ Strategic Fiber Assetization</b>: Integrated forest &amp; logistics owners expand valuation moats as non-integrated mills (Bohui Jiangsu, NPI Yatsushiro) exit.</li>
+</ul>
+
+<!-- SECTION 12 -->
+<h2 id="s12">12. Strategic Calendar &amp; Industry Milestones</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>Milestone Event &amp; Regulatory Deadline</th>
+      <th>Strategic Impact &amp; Countermeasure</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>2026-12-13~14</b></td>
+      <td><b>China Mill Eyes 500k MT/Mo Vietnam Chips · Indonesia Probes 500k-MT Pulp Under-Invoicing</b></td>
+      <td>ASEAN fiber supply scrutiny peaks ahead of Dec 30 EUDR deadline</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-15</b></td>
+      <td><b>Stora Enso EGM Approves 1.2M-Ha Bergslagets Skogar Split · Eldorado +20% Above Nameplate</b></td>
+      <td>Early-2027 forest listing + 18-yr wood contract; NPI shifts newsprint to Asahikawa</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-16</b></td>
+      <td><b>UPM WISA Tax Guidance · Torraspapel Bio-Based Cup · Finland Pulpwood Imports +39%</b></td>
+      <td>Nordic spin-off milestone; plastic-free cup competition intensifies</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-17</b></td>
+      <td><b>YFY/CHP NT$300M Taitung Biogas Groundbreaking · SW MRF Strategy · Arla Fiber Dairy Lids</b></td>
+      <td>12M kWh/yr green power ahead of Carbon Fee; GPK $130M water plant</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-18</b></td>
+      <td><b>SHFE Corrugated Futures Launch (+4.73%) · EU Non-OECD OCC List &amp; PPWR 2030 Call</b></td>
+      <td>CM2705 closes 2,702; Taiwan/ASEAN kept on EU OCC list; QHD coal hits 3-yr high</td>
+    </tr>
+    <tr>
+      <td><b>2026-12-30</b></td>
+      <td><b>EU EUDR Mandatory Enforcement for Large &amp; Medium Enterprises (Final 12 Days!)</b></td>
+      <td>EUTR repealed, no delay; 100% plot-level GPS DDS mandatory for EU shipments</td>
+    </tr>
+    <tr>
+      <td><b>2027-01-01</b></td>
+      <td><b>Taiwan 2026 Carbon Fee Filing Era Begins (Final 14 Days!)</b></td>
+      <td>50.6% SRF &amp; Taitung biogas leaders lock preferential carbon-fee tiers</td>
+    </tr>
+    <tr>
+      <td><b>2027-02-02</b></td>
+      <td><b>International Paper (IP) Q4 &amp; FY2026 Earnings Release (First Post-SMDS Annual Print)</b></td>
+      <td>Key read on standalone North America margins &amp; $2B debt-reduction progress</td>
+    </tr>
+    <tr>
+      <td><b>2027-05-21</b></td>
+      <td><b>EU Revised WSR Non-OECD Recovered Paper Export List Takes Legal Effect</b></td>
+      <td>Taiwan, India &amp; ASEAN importers align with updated EU waste shipment compliance</td>
+    </tr>
+  </tbody>
+</table>
+
+<footer>
+  <b>Published</b>: 2026-12-18　·　<b>Engine</b>: Paperluz Engine v14.0 (Food Packaging &amp; Full-Chain Intelligence)　·　<b>Publisher</b>: Luznet Information ∕ Paperluz Intelligence
+</footer>
+
+</div>
+</body>
+</html>
